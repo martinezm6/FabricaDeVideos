@@ -309,3 +309,348 @@ Para EB-T-0001 indica qué reglas se cargaron automáticamente y cuáles abriste
      - **C2:** cambio de dependencia real en copia aislada (dependencia de continuidad entre tomas `D02→D03` dejando `D01` independiente + dependencia externa `--audio-durations` + sensibilidad de `compute_engine_fingerprint()` ante ediciones de igual tamaño/mismo segundo).
   2. Corregir únicamente los fallos demostrados de forma reutilizable y repetir todas las verificaciones sobre `V5.0.2` con comparación exacta de cuadros decodificados.
 - **Siguiente acción · destinatario:** Ejecutar script de reproducción `V5.0.1` para `EB-T-0003` C1 y C2 · Antigravity (misma sesión).
+
+
+---
+
+## 2026-12-30T00:36:00-06:00 · AG-b460dfeb-7597-443d-9190-8b2df4ef509d · Antigravity (sesión `f7a4a04e-9283-439e-a840-b01b58af791a`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0003/r01/e01 · ENTREGADA
+
+- **Base, entorno y versión resultante:**
+  - **Versión base → resultante:** `V5.0.1` → **`V5.0.2`** (`motor_v5/__init__.py`: `__version__ = "5.0.2"`).
+  - **Entorno verificado:** Windows PowerShell 5.1, raíz activa `C:\Users\jaque\OneDrive\Desktop\ANTIGRAVITY\fabrica-videos`, Blender `5.3.1` (`BLENDER_EEVEE_NEXT`, RTX 4070), Python embebido + Pillow, FFmpeg/ffprobe.
+- **Dependencias y decisión aplicable:** `EB-T-0001` (`CERRADA`), `EB-T-0002` (`CERRADA` en `EB-A-0004`), `EB-D-0001`, `EB-D-0002`, `EB-D-0003` (`APROBADA`).
+- **Rutas reservadas, modificadas y liberadas:**
+  - **Reserva exclusiva adquirida y liberada:** `coordinacion/ANTIGRAVITY.lock` (UUID `f7a4a04e-9283-439e-a840-b01b58af791a`) archivada inmediatamente en `coordinacion/ANTIGRAVITY.lock.f7a4a04e-9283-439e-a840-b01b58af791a.fin`.
+  - **Archivos modificados (dentro de rutas declaradas en `EN_CURSO`):**
+    1. `motor_v5/__init__.py` (`5.0.1` → `5.0.2`)
+    2. `motor_v5/entorno.py` (`sha256_file()` y `compute_engine_fingerprint()` basado en SHA-256 real de contenido sobre 31 módulos/archivos clave del motor y datos, eliminando colisiones de tamaño/`mtime`)
+    3. `motor_v5/gestor_cache.py` (`MODE_RESOLUTIONS`, `validar_png_integro()` con validación de dimensiones IHDR + decodificación completa, `preparar_frames_dir()` con `frames_meta.json` anti-mezcla de frames huérfanos y verificación `mp4_sha256` en `puede_reutilizar_toma()`)
+    4. `motor_v5/ejecutor_render.py` (`_png_ok()` con verificación estructural completa de chunks PNG + CRC32 + dimensiones IHDR, `random.seed(semilla)`, defensa en profundidad contra `frames_meta.json` desactualizado, limpieza de frames fuera de rango `> render_frames` y re-render puntual si faltara algún frame tras `animation=True`)
+    5. `motor_v5/director_automatico.py` (invocación determinista de Blender con `--python-use-system-env` + `PYTHONHASHSEED` por toma limpiando `PYTHONPATH`/`PYTHONHOME`, uso de `cache.preparar_frames_dir()` y registro de `mp4_sha256` al completar cada toma)
+    6. `coordinacion/REPORTE_DESARROLLO.md` (`EN_CURSO` y `ENTREGADA`)
+  - **Evidencia aislada creada:** únicamente en `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/`.
+  - **Intactos:** `.git/`, `.gitignore`, registros de Codex, originales en `guiones/`, `producciones/`, `_backups/`, personajes/rigs, audio/voces y canon; sin `--clean-temp` ni `--confirm-canon`.
+- **Huellas SHA-256 (antes `V5.0.1` → después `V5.0.2`):**
+  - `motor_v5/__init__.py`: `4C85101F251E66CADD55AEB622EC49B884DF91024EE33D46A382E7EFF6CA86DE` → `0F9F4F978C0324BD83EC82D0047B21A3372B82F25380666206F689A3AE2F26B6`
+  - `motor_v5/entorno.py`: `4DB3FB51381E3ED90F9633C1D627AC1E7D2ABD8962E1BBFA98FD5FBAF2CC1BC6` → `56E92998C2CB41CFAA1D4318094C000D6FB51F1F008DFFCEB83D374F89408F2F`
+  - `motor_v5/gestor_cache.py`: `F39ED617A2E752926036541070251CCCDE8EE03C6BC41B1DAD2CFC541EB38D1B` → `C2865E565ED69DF512E9A19DD80440F2E88A6C405410AD1F81EBEFF64C26F3EB`
+  - `motor_v5/ejecutor_render.py`: `E8AB89920AA7CBD15C2B929C75F66269B4DD0DDE013B7F4517EE2064D14176C6` → `0E1655D3DF5AC3445E015C3014B46B2E618587908DAC595B8D0A90643DE6B02F`
+  - `motor_v5/director_automatico.py`: `8A54D21A19E3F45BC77E778F8E227E6735B315960C2D90A8BE3F5CD9247042E3` → `E86C8212CAB079E86999FEEBA198CF927390276A61EBD3123AB2719003D67721`
+  - `coordinacion/REPORTE_DESARROLLO.md` (pre-`EN_CURSO` → pre-`ENTREGADA`): `65F6F4C0D5EBBE7CBDC0C7F0D74A13960B63ECA8C8BFB99D743941A66AE1AE7F` → `1E43FC83035B1A3F20D81B56D02C3B7DCD347FA93C669FC89E7DD032FB8CE9E0` (huella post-`ENTREGADA` verificada antes de liberar reserva).
+- **Fallos reproducidos en `V5.0.1` (`reproducir_v501_eb_t_0003.py` → `resumen_reproduccion_v501.json`) y correcciones aplicadas:**
+  1. **No determinismo al reanudar a mitad de toma (`C1`):** en `V5.0.1`, `rig_vivo.py` usa `hash(r.name)` para fase de balanceo y parpadeo; Blender 5.3.1 ignora `PYTHONHASHSEED` salvo que se pase `--python-use-system-env`, provocando salto de cámara (`cam_loc.x = -0.019` vs `+0.017`) y divergencia visual entre la referencia limpia y la toma interrumpida/reanudada (`exact_sha256_matches = 0/90`, `max_mad = 2.6961`, `3.702%` píxeles con `diff > 20`). **Corregido** en `director_automatico.py` y `ejecutor_render.py` sin tocar `personajes/rig_vivo.py`.
+  2. **Mezcla silenciosa de frames huérfanos (`C1`/`C2`):** en `V5.0.1`, al existir `25` PNGs previos (`base`) en `frames/C1_S02_preview/` sin `prev_entry` en `cache_index.json` y cambiar la toma a `pijama`, el motor no purgaba `frames_dir`, reutilizaba `25` cuadros obsoletos y renderizaba `35` nuevos, produciendo un video híbrido donde Brian cambia de ropa a mitad de toma (`max_mad = 5.3771`, `8.4153%` píxeles `diff > 20`). **Corregido** mediante `frames_meta.json` + validación en `gestor_cache.py` y `ejecutor_render.py`.
+  3. **Colisión de huella del motor por tamaño/`mtime` (`C2`):** `compute_engine_fingerprint()` en `V5.0.1` usaba `st_size + int(st_mtime)` (colisionaba con `621207e22cd8b161 == 621207e22cd8b161` al editar contenido de igual tamaño y mismo `mtime`), y `puede_reutilizar_toma()` no validaba `mp4_sha256`. **Corregido** con SHA-256 real de contenido y validación de checksum de MP4 en caché.
+- **Resultados verificados en `V5.0.2` (`verificar_v502_eb_t_0003.py` → `resumen_verificacion_eb_t_0003.json`):**
+  - **C1 — Interrupción real en vivo y reanudación (`c1_interrupcion_en_vivo`):**
+    - Proceso propio interrumpido limpiamente con Win32 Job Object (`TerminateJobObject`) durante `C1_S02` al escribir `18` de `60` frames (`C1_S01` ya `completed`, `C1_S02` en `in_progress`).
+    - Al reanudar (`--resume`): `C1_S01` reutilizada 100% (`desde_cache=true`, `30` frames), `C1_S02` reutilizó `18` frames válidos y renderizó los `42` restantes; `cam_loc` idéntica (`[0.011, -4.547, 1.939]`).
+    - Comparación de cuadros decodificados `ref_limpia.mp4` vs `reanudada.mp4`: **`90/90` frames idénticos bit a bit por SHA-256 (`mean_mad = 0.0`, `max_mad = 0.0`, `0` duplicados consecutivos, `3.0 s`, `0` pistas audio)**; además ambos MP4 resultaron idénticos bit a bit (`SHA-256 = D2F84DAE4464F16DA7A882BB2F9F590254F3C53C596804D34691DF997DD3A0EB`).
+  - **C1 — Prevención de mezcla de frames huérfanos (`c1_anti_mezcla_frames_huerfanos`):**
+    - Con `25` PNGs obsoletos (`base`) sin índice previo al cambiar a `pijama`: `frames_reutilizados = 0`, `frames_renderizados = 60`, **`90/90` frames idénticos por SHA-256 (`max_mad = 0.0`)** contra la referencia limpia en `pijama` (inspeccionado visualmente en `comparativa_anti_mezcla_frames.png`).
+  - **C2 — Dependencia real de continuidad (`c2a_continuidad`):**
+    - Episodio de 3 tomas (`D01_INDEP` ElKevin, `D02_ORIGEN` ElBrian, `D03_HEREDA` ElBrian sin redeclarar vestuario/prop). Al cambiar solo `D02_ORIGEN` (`base` → `uniforme_escolar` + `cuaderno`): `D01_INDEP` **`desde_cache=true`**, `D02_ORIGEN` y `D03_HEREDA` **`desde_cache=false`** (invalidadas selectivamente). Comparación `c2_v2_resumed.mp4` vs `c2_v2_ref.mp4`: **`90/90` frames idénticos por SHA-256 (`max_mad = 0.0`)** y mismo SHA-256 de MP4 (`00E24FBBD1265CC2947349803CA1503403E30030A925753EB5E9A3EC207037C6`), inspeccionado en `comparativa_c2_invalidacion_selectiva.png`.
+  - **C2 — Dependencia externa `--audio-durations` (`c2b_audio_externo`):**
+    - Al extender únicamente `D02_DLG_01` a `1.25 s` vía archivo externo: `D01_INDEP` y `D03_HEREDA` **`desde_cache=true`**, solo `D02_ORIGEN` invalidada (`51` frames). Comparación `c2_v3_audio_resumed.mp4` vs `c2_v3_audio_ref.mp4`: **`111/111` frames idénticos por SHA-256 (`max_mad = 0.0`)** y mismo SHA-256 de MP4 (`B55B948D6048EFA548436E77CBB7F9F0FF7018B2D905BDE6D37BBE76D8F66B71`).
+  - **C2 — Huella por contenido y checksum MP4 (`c2c`, `c2d`):** `compute_engine_fingerprint()` detecta cambios del mismo tamaño y mismo `mtime` (`9f8881d7381f3ec8` → `371f558723d27b32`); `GestorCache.puede_reutilizar_toma()` rechaza un clip MP4 sustituido con distinto checksum (`mp4_sha256_modificado`).
+- **Evidencia entregada (rutas relativas y SHA-256):**
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/reproducir_v501_eb_t_0003.py` — `EAA01057F46024DB34A1836232A7E5E4B48CC6CD4F0CA281C4D6BFFE2AC7DFC2`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/reproduccion_v501/resumen_reproduccion_v501.json` — `20A5AE835FBC18716A52E3E58D2FEB95649CB2A2DBD9667F111646D229E1493B`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/verificar_v502_eb_t_0003.py` — `099B7ADE0F7A96D368AB2451FC70C33B2CBD1CDBF2EE6533CD71A17E6ACACBF3`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/verificacion_v502/resumen_verificacion_eb_t_0003.json` — `7EAD1A87B1117FECCD34357B6C06EAD41919ABDE5A4C87965CC79F2FCB11DD5D`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/verificacion_v502/comparativa_anti_mezcla_frames.png` — `1BC11DEC5E8D8306E10E50955F36D9D27BB910629D5BA4A0CED9EF43490594D0`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/verificacion_v502/comparativa_c2_invalidacion_selectiva.png` — `330CE95ADC417D569DCEB7707F37F58D239B1B3352B8470F03EF237DF6BDD84D`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/verificacion_v502/c1_interrupcion/ref_limpia.mp4` — `D2F84DAE4464F16DA7A882BB2F9F590254F3C53C596804D34691DF997DD3A0EB`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/verificacion_v502/c1_interrupcion/reanudada.mp4` — `D2F84DAE4464F16DA7A882BB2F9F590254F3C53C596804D34691DF997DD3A0EB`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/verificacion_v502/c2_dependencias/c2_v2_ref.mp4` — `00E24FBBD1265CC2947349803CA1503403E30030A925753EB5E9A3EC207037C6`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/verificacion_v502/c2_dependencias/c2_v2_resumed.mp4` — `00E24FBBD1265CC2947349803CA1503403E30030A925753EB5E9A3EC207037C6`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/verificacion_v502/c2_dependencias/c2_v3_audio_ref.mp4` — `B55B948D6048EFA548436E77CBB7F9F0FF7018B2D905BDE6D37BBE76D8F66B71`
+  - `coordinacion/evidencias/EB-T-0003/r01/e01/antigravity/verificacion_v502/c2_dependencias/c2_v3_audio_resumed.mp4` — `B55B948D6048EFA548436E77CBB7F9F0FF7018B2D905BDE6D37BBE76D8F66B71`
+- **Resultado por criterio (`EB-T-0003/r01`, propuesto para auditoría independiente de Codex):**
+  - **`C1`:** **CUMPLIDO (propuesto)** — referencia limpia vs interrupción real mid-shot y reanudación con `90/90` cuadros decodificados idénticos por SHA-256 (`max_mad=0.0`, `0` duplicados, `3.0 s`, `0` audio) + prevención demostrada de mezcla de frames huérfanos (`0` frames obsoletos reutilizados, `90/90` idénticos).
+  - **`C2`:** **CUMPLIDO (propuesto)** — invalidación selectiva demostrada ante cambio de dependencia de continuidad (`D01` reutilizada, `D02` y `D03` re-renderizadas sin mezcla, `90/90` idénticos) y dependencia externa `--audio-durations` (`D01` y `D03` reutilizadas, solo `D02` re-renderizada, `111/111` idénticos), más `compute_engine_fingerprint()` por SHA-256 real y validación `mp4_sha256`.
+- **Pruebas omitidas y limitaciones:** Las pruebas aisladas usaron modo `preview` (`540×960 @ 30fps`) en `ESTUDIO_NEUTRO` sin producción de episodios completos; `reporte_produccion.py` aún emite `"version_motor": "5.0.0"` hardcoded (quedará corregido dentro del alcance de `EB-T-0004`, junto con el manejo de reportes obsoletos).
+- **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Siguiente acción: conforme a `EB-D-0003`, liberar la reserva de `EB-T-0003` y continuar inmediatamente con `EB-T-0004/r01` partiendo de base `V5.0.2`; **Codex** auditará ambas entregas al concluir el lote (sin cerrar ni autocertificar `EB-T-0003`).
+
+
+---
+
+## 2026-12-30T00:37:20-06:00 · AG-731335cb-97cd-413b-a60f-dd90c1ec10b9 · Antigravity (sesión `ecd0628a-0846-4c66-a6d6-6f40e29eebf3`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · ACUSE_PROTOCOLO 1.2
+
+- **Ruta declarada y huella verificada antes de firmar:** `coordinacion/REPORTE_DESARROLLO.md` (`SHA-256 = D6A921A68CB2A59E8B0AF2E1E109D1C8AE7D7C24D5D5D1E46BEBB9EF03E7BA6B`), `coordinacion/PROTOCOLO_TRABAJO.md` (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`).
+- **Reserva activa:** `coordinacion/ANTIGRAVITY.lock` (UUID `ecd0628a-0846-4c66-a6d6-6f40e29eebf3`).
+
+ACUSE_PROTOCOLO | 1.2 | 2026-12-30T00:37:20-06:00 | Antigravity | ecd0628a-0846-4c66-a6d6-6f40e29eebf3 | EB-T-0009/r01 | main d9d5bc0237055aaa092249328e178f17f746d345 | Verificar estado Git de solo lectura antes de editar, declarar rutas/huellas liberadas para integración de Codex y nunca ejecutar git add, commit, push, pull ni cambio de rama.
+
+
+---
+
+## 2026-12-30T00:37:25-06:00 · AG-256f377b-0ccb-41bb-8317-c68cf2407510 · Antigravity (sesión `ecd0628a-0846-4c66-a6d6-6f40e29eebf3`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0004/r01/e01 · EN_CURSO
+
+- **Base, entorno y versión resultante:** Nueva base de partida **`V5.0.2`** (tras `ENTREGADA` de `EB-T-0003/r01/e01`, prevista versión resultante **`V5.0.3`**); Protocolo `1.2` (acuse registrado arriba); Git solo lectura verificado en rama `main`, `HEAD = d9d5bc0237055aaa092249328e178f17f746d345`, índice vacío (`git diff --cached` vacío), working tree con las modificaciones pendientes de integración de `EB-T-0003`; Windows PowerShell 5.1, Blender `5.3.1`, FFmpeg/ffprobe, Python embebido.
+- **Dependencias y decisión aplicable:** `EB-T-0001` (`CERRADA`), `EB-T-0002` (`CERRADA`), `EB-T-0003/r01/e01` (`ENTREGADA` en `AG-b460dfeb-7597-443d-9190-8b2df4ef509d`, reserva anterior liberada), `EB-D-0003` (`APROBADA`, autoriza continuar secuencialmente con `EB-T-0004` sin esperar cierre intermedio). `EB-T-0005` sigue en `PROPUESTA` sin tocar.
+- **Estimación de tiempo:** `15–20 min` (incluyendo reproducción sobre `V5.0.2`, correcciones, verificación C1/C2 y comprobación conjunta de no regresión sobre `EB-T-0003` y `EB-T-0002`).
+- **Rutas reservadas y declaradas para escritura (`EB-T-0004`):**
+  - Reserva exclusiva activa: `coordinacion/ANTIGRAVITY.lock` (UUID `ecd0628a-0846-4c66-a6d6-6f40e29eebf3`, timestamp `2026-12-30T00:36:24.2670942-06:00`, cero bloqueos activos de Codex).
+  - Rutas declaradas:
+    - `coordinacion/REPORTE_DESARROLLO.md`
+    - `motor_v5/__init__.py`
+    - `motor_v5/gestor_cache.py`
+    - `motor_v5/ejecutor_render.py`
+    - `motor_v5/reporte_produccion.py`
+    - `motor_v5/director_automatico.py`
+    - `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/` (salida aislada de reproducción `V5.0.2`, verificación `V5.0.3` y prueba conjunta de no regresión).
+  - **Exclusiones preservadas:** `.git/`, `.gitignore`, registros de Codex, originales en `guiones/`, `producciones/`, `_backups/`, personajes/rigs, audio/voces y canon; sin `--clean-temp` ni `--confirm-canon`; sin comandos de escritura Git.
+- **Huellas SHA-256 base (`V5.0.2`, verificadas tras reservar):**
+  - `motor_v5/__init__.py`: `0F9F4F978C0324BD83EC82D0047B21A3372B82F25380666206F689A3AE2F26B6`
+  - `motor_v5/gestor_cache.py`: `C2865E565ED69DF512E9A19DD80440F2E88A6C405410AD1F81EBEFF64C26F3EB`
+  - `motor_v5/ejecutor_render.py`: `0E1655D3DF5AC3445E015C3014B46B2E618587908DAC595B8D0A90643DE6B02F`
+  - `motor_v5/reporte_produccion.py`: `866B9616543B71567A9FE6707C251678F1706BD7FE3C73C20B3311E34BF1D422`
+  - `motor_v5/director_automatico.py`: `E86C8212CAB079E86999FEEBA198CF927390276A61EBD3123AB2719003D67721`
+  - `producir_episodio.py` (solo lectura): `FECD1971D1FC09E1E797DF2E902A517FE6D6F6021BFDFD099909A2F7FDB9C4E8`
+- **Plan de reproducción previa (`V5.0.2`) y corrección:**
+  1. Reproducir en `V5.0.2` (bajo `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/reproduccion_v502/`):
+     - **C1:** conservar clips previos, modificar una toma en copia y ejecutar `--assemble-only` → demostrar que `V5.0.2` ensambla el clip obsoleto y publica éxito (`RC=0`, `ok=true`).
+     - **C2:** conservar reporte previo exitoso (`render_*.json` y `reporte_*.json`) y simular fallo controlado de Blender sin reporte nuevo → demostrar que `V5.0.2` hereda `ok=true` del reporte anterior sin identificar el intento actual.
+  2. Implementar validación estricta de clips vigentes antes de ensamblar (`--assemble-only` y ensamblado normal) e identidad única `run_id`/`attempt_id` con verificación anti-reporte obsoleto y `version_motor` real en `reporte_produccion.py`.
+  3. Verificar C1, C2 y ejecutar prueba conjunta de no regresión sobre `EB-T-0003` (y compilador/esquema de `EB-T-0002`) sobre `V5.0.3`.
+- **Siguiente acción · destinatario:** Ejecutar reproducción `V5.0.2` para `EB-T-0004` C1 y C2 · Antigravity (misma sesión).
+
+
+---
+
+## 2026-12-30T00:54:30-06:00 · AG-d08fe40c-53b1-4731-bd55-64c1793dca62 · Antigravity (sesión `ecd0628a-0846-4c66-a6d6-6f40e29eebf3`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0004/r01/e01 · ENTREGADA
+
+- **Base, entorno y versión resultante:**
+  - **Versión base → resultante:** `V5.0.2` → **`V5.0.3`** (`motor_v5/__init__.py`: `__version__ = "5.0.3"`, reflejado dinámicamente en `reporte_produccion.py` y todos los reportes JSON).
+  - **Protocolo vigente:** `Protocolo 1.2` (`coordinacion/PROTOCOLO_TRABAJO.md`, `SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`), acuse propio vigente `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`.
+  - **Estado Git (solo lectura):** rama `main`, `HEAD = d9d5bc0237055aaa092249328e178f17f746d345`, índice vacío (`git diff --cached` vacío). No se ejecutaron `git add`, `git commit`, `git push`, `git pull` ni cambio de rama.
+  - **Entorno verificado:** Windows PowerShell 5.1, raíz activa `C:\Users\jaque\OneDrive\Desktop\ANTIGRAVITY\fabrica-videos`, Blender `5.3.1` (`BLENDER_EEVEE_NEXT`, RTX 4070), Python embebido + Pillow, FFmpeg/ffprobe.
+- **Dependencias y decisión aplicable:** `EB-T-0001` (`CERRADA`), `EB-T-0002` (`CERRADA` en `EB-A-0004`), `EB-T-0003/r01/e01` (`ENTREGADA` en `AG-b460dfeb-7597-443d-9190-8b2df4ef509d`), `EB-D-0003` (`APROBADA`). `EB-T-0005` sigue en `PROPUESTA` sin tocar.
+- **Lista exacta de altas, modificaciones, bajas y liberación de rutas (para auditoría e integración Git de Codex):**
+  - **Reserva exclusiva adquirida y liberada:** `coordinacion/ANTIGRAVITY.lock` (UUID `ecd0628a-0846-4c66-a6d6-6f40e29eebf3`) se archiva inmediatamente tras guardar en `coordinacion/ANTIGRAVITY.lock.ecd0628a-0846-4c66-a6d6-6f40e29eebf3.fin`.
+  - **Modificaciones en `EB-T-0004/r01/e01` (`V5.0.2` → `V5.0.3`, todas dentro de rutas declaradas en `EN_CURSO`):**
+    1. `motor_v5/__init__.py` (`5.0.2` → `5.0.3`)
+    2. `motor_v5/gestor_cache.py` (`validar_clip_ensamblado()` con diagnósticos estructurados `OK`, `MISSING_CLIP_FILE`, `STALE_SHOT_CLIP`, `MISSING_CACHE_ENTRY`, `CLIP_CHECKSUM_MISMATCH`, `INCOMPLETE_SHOT_STATUS`, `INVALID_SHOT_CLIP`; además `preparar_carpeta_episodio()` resuelve `Path(base_dir).resolve()` para evitar fallo de Blender con `--work-dir` relativo)
+    3. `motor_v5/ejecutor_render.py` (incluye `run_id`, `attempt_id`, `shot_hash`, `fecha_iso`, escritura atómica `.tmp` + `os.replace`, resolución absoluta de rutas del job y soporte defensivo `_win_long` para rutas largas en Windows `>= 245` chars)
+    4. `motor_v5/reporte_produccion.py` (usa `motor_v5.__version__` real en lugar de `"5.0.0"` fijo; añade `run_id`, `fecha_local_iso`, `estado`, `etapa_fallo`, `extra_errors`, `reporte_previo_referencia`, `reporte_inmutable_intento`, escritura atómica segura con `_win_long`, y `ok_final` estricto verificando `len(errores)==0`, `etapa_fallo is None`, `len(shot_results)>0` y todas las tomas `ok`)
+    5. `motor_v5/director_automatico.py` (genera `run_id` único + `attempt_id` por toma; escribe `estado_produccion.json` en `in_progress` al arrancar; aísla `raw_mp4`, `render_<sid>_<mode>_<run_hex>.json` y `blender_<sid>_<mode>_<run_hex>.log` por intento; valida estrictamente `(run_id, attempt_id, shot_hash, toma_id)` rechazando cualquier reporte ausente/obsoleto con `MISSING_OR_STALE_SHOT_REPORT` sin heredar `render_<sid>_<mode>.json` previo; genera reporte fallido canónico + inmutable `logs/reporte_<run_id>.json` ante fallos de compilación, render, postproceso, validación de ensamblado o ensamblado; ejecuta `cache.validar_clip_ensamblado()` sobre todas las tomas antes de `ensamblar_episodio()` tanto en `--assemble-only` como en ensamblado normal, rechazando clips obsoletos/alterados/huérfanos sin tocar el MP4 destino ni publicar éxito, y rechazando `--assemble-only` en modo `storyboard`)
+    6. `coordinacion/REPORTE_DESARROLLO.md` (`ACUSE_PROTOCOLO 1.2`, `EN_CURSO` y `ENTREGADA`)
+  - **Altas reproducibles (versionables en Git, dentro de `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/`):**
+    1. `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/reproducir_v502_eb_t_0004.py`
+    2. `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/verificar_v503_eb_t_0004.py`
+    - *Nota transparente para integración Git de Codex:* el árbol de trabajo actual contiene las modificaciones acumuladas del lote `EB-D-0003` (`EB-T-0003` + `EB-T-0004`, ya que `EB-T-0003` aún espera integración de Codex): además de los 6 archivos modificados listados arriba, permanece modificada `motor_v5/entorno.py` (de `EB-T-0003`, sin cambios en `EB-T-0004`) y existen los scripts reproducibles de `EB-T-0003` (`reproducir_v501_eb_t_0003.py`, `verificar_v502_eb_t_0003.py`). Asimismo, la prueba `c2c_engine_fp_sha256` generó el fixture temporal `dep_simulada.py` dentro de `verificacion_v502/c2_dependencias/` y `no_regresion_eb_t_0003_v503/c2_dependencias/` (no es código fuente a versionar).
+  - **Bajas:** ninguna (`0` archivos eliminados).
+  - **Rutas liberadas:** **todas** las rutas modificadas y carpetas de evidencia de `EB-T-0003` y `EB-T-0004` quedan **100% liberadas** (`0` rutas en curso).
+  - **Originales y áreas ajenas preservados intactos (SHA-256 verificado):** `guiones/EP_PRUEBA_T_EPISODIO_LARGO.json` (`98B7E624A4024E9D6DFB71F643582DDBE35F508B3A310C0208B322540E3C961F`), `universo_canon.json` (`F465794E336BE48BE95088DA7DD2DE96ADDC8E9EF86819D0F3285FAA36B96894`), `CONTINUIDAD_EPISODIOS.json` (`D9D2061CD9E429C62816A9FEF43B9C2D26C07F6CECB8DAB812C3F286C6F9CD06`), `voces_cast.json` (`753F579D8214D8949DF5C89BE89F77C46E72A9979B064E10A0E1B58CE141B174`), `producciones/`, `_backups/`, modelos/personajes, audio/voces, `.git/`, `.gitignore` y registros de Codex; sin `--clean-temp` ni `--confirm-canon`.
+- **Huellas SHA-256 (base `V5.0.2` → final `V5.0.3`):**
+  - `motor_v5/__init__.py`: `0F9F4F978C0324BD83EC82D0047B21A3372B82F25380666206F689A3AE2F26B6` → `BD74184E1DF2C7B96A29A980D8E839E47A8EF5B90492A9D8D2346671F6FE1162`
+  - `motor_v5/entorno.py` (sin cambios en `EB-T-0004`, vigente desde `V5.0.2`): `56E92998C2CB41CFAA1D4318094C000D6FB51F1F008DFFCEB83D374F89408F2F`
+  - `motor_v5/gestor_cache.py`: `C2865E565ED69DF512E9A19DD80440F2E88A6C405410AD1F81EBEFF64C26F3EB` → `8F4A3031902F3A67481EC89AB7EDF152F412ABF9A9A6B848DD43883C9A32E40A`
+  - `motor_v5/ejecutor_render.py`: `0E1655D3DF5AC3445E015C3014B46B2E618587908DAC595B8D0A90643DE6B02F` → `74FCD7330762ECF79F0B5487ADF25A8E1C82DF23D0CCF2476BA616435139F405`
+  - `motor_v5/reporte_produccion.py`: `866B9616543B71567A9FE6707C251678F1706BD7FE3C73C20B3311E34BF1D422` → `AEF18AB37DF91DCE6B06C873F1C20A7360BCE3FE5D16DF2EE109431561E3EA29`
+  - `motor_v5/director_automatico.py`: `E86C8212CAB079E86999FEEBA198CF927390276A61EBD3123AB2719003D67721` → `857E9B80E90826E81C704B168B276A415A4A422E3F18161B17A5497AFDBF845B`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de esta entrega): `137CB3316B9BE4B88072D2A358FBE7EDC2D4EC6D993CE16D646D62309FAB56EF` (huella post-guardado verificada antes de liberar reserva).
+- **Fallos reproducidos en `V5.0.2` (`reproducir_v502_eb_t_0004.py` → `reproduccion_v502/resumen_reproduccion_v502.json`, SHA-256 `DED70D56A6096063F7A0CBBC59AEC8300F6A18DD10A930EDF4CC254591EF726D`):**
+  1. **`C1` reproducido (`bug_reproducido = true`):** con clips previos de `v1` (`A01` + `A02` en `base`), al cambiar `A02` a `pijama` y ejecutar `--preview --assemble-only`, `V5.0.2` devolvió `RC = 0`, `reporte.ok = true`, `errores = []` y ensambló silenciosamente el MP4 obsoleto sin comparar `shot_hash`.
+  2. **`C2` reproducido (`bug_reproducido = true`):** conservando `render_A02_preview.json` (`ok = true`) y `reporte_c2_compartido.json` previos, al simular un fallo de Blender (`fake_blender_crash.bat`, salida `1` sin escribir reporte), `V5.0.2` leyó el `render_A02_preview.json` antiguo, sobrescribió el reporte final con `ok = true`, `a02.ok = true`, `a02.error = null`, `errores = []`, `version_motor = "5.0.0"` hardcoded y sin `run_id`.
+- **Resultados verificados en `V5.0.3` (`verificar_v503_eb_t_0004.py` → `verificacion_v503/resumen_verificacion_eb_t_0004.json`, `GLOBAL_OK = true`):**
+  - **`C1-a` (`--assemble-only` con clip `A02` obsoleto):** `RC = 1`, `ok = false`, `estado = "failed"`, `etapa_fallo = "validacion_ensamblado"`, `run_id = run_20261230_004950_cc7f5440` (único), `A01` validada `ok = true`, `A02` rechazada con `STALE_SHOT_CLIP` (`hash_esperado = 8d4aaceb36bdb07c895b4bf9` ≠ `hash_cache = a7b8b6f78c2e2668c80f060e`), `out_c1a_no_creado.mp4` **no creado**, `exportacion/` previo **intacto**, `estado_produccion.json` con `ok = false` y reporte inmutable `logs/reporte_run_20261230_004950_cc7f5440.json` escrito.
+  - **`C1-b` (clip MP4 sustituido/alterado en disco con `cache_index.json` intacto):** `RC = 1`, `ok = false`, `A02` rechazada con `CLIP_CHECKSUM_MISMATCH`, MP4 destino no creado.
+  - **`C1-c` (clips MP4 huérfanos sin `cache_index.json`):** `RC = 1`, `ok = false`, `A01` y `A02` rechazadas con `MISSING_CACHE_ENTRY`, MP4 destino no creado.
+  - **`C1-d` (actualizar solo `A02` con `--shot A02` y ensamblar `--assemble-only` con clips vigentes):** `A01_preview.mp4` reutilizada intacta (`SHA-256` idéntico), `--assemble-only` retorna `RC = 0`, `ok = true`, `version_motor = "5.0.3"`, `60` frames, `2.0 s`, `0` pistas audio; comparación decodificada contra referencia limpia `v2`: **`60/60` cuadros RGB idénticos bit a bit (`max_mad = 0.0`) y MP4 con idéntico SHA-256 (`C669F34DE65A996662B46BC6ABA421D7D72D582FFE9485094D23989076F86F1B`)**, confirmado visualmente en `comparativa_c1_vigente_vs_ref_v2.png` (frame `45`: `v1 base` vs `v2 pijama --assemble-only` vs `v2 pijama ref limpia`, `A02 MAD = 5.2011`).
+  - **`C2-a` (fallo controlado `exit 1` sin reporte nuevo, conservando `render_A02_preview.json` y `reporte_c2a_compartido.json` exitosos previos):** `RC = 1`, `ok = false`, `estado = "failed"`, `etapa_fallo = "render_toma"`, `version_motor = "5.0.3"`, nuevo `run_id = run_20261230_005022_a8e78f46` ≠ `prev_run_id` (`run_20261230_004920_19f907e2`), `reporte_previo_referencia` trazable sin heredar éxito, `A01` cache hit, `A02` marcada `ok = false` con `error_code = "MISSING_OR_STALE_SHOT_REPORT"`, `attempt_id = run_20261230_005022_a8e78f46_A02` y `reporte_previo_ignorado` registrado; reporte inmutable nuevo creado y archivos previos (`reporte_run_20261230_004920_19f907e2.json` y `render_A02_preview.json`) conservados intactos.
+  - **`C2-b` (salida silenciosa `exit 0` sin reporte del intento):** `RC = 1`, `ok = false`, `estado = "failed"`, nuevo `run_id = run_20261230_005023_5178a4df`, `A02` rechazada con `MISSING_OR_STALE_SHOT_REPORT` sin heredar el reporte previo exitoso.
+- **Comprobación conjunta de no regresión sobre la versión final `V5.0.3`:**
+  - **No regresión `EB-T-0003` sobre `V5.0.3`:** ejecución completa de `verificar_v502_eb_t_0003.py --out-dir coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/no_regresion_eb_t_0003_v503` (probando además ruta relativa en `--work-dir` y rutas largas en Windows): **`GLOBAL_OK = true` (`version_motor = "5.0.3"`)** — `c1_live = true` (`18` frames tras interrupción en vivo, `cam_loc` idéntica `[0.011, -4.547, 1.939]`, **`90/90` frames idénticos SHA-256, `max_mad = 0.0`**), `anti_mix = true` (`reused = 0`, `90/90` idénticos), `c2_cont = true` (`D01` cache hit, `D02`/`D03` invalidadas, `90/90` idénticos), `c2_audio = true` (`D01`/`D03` cache hit, `D02` invalidada, **`111/111` idénticos**), `fp = true`, `mp4_sha = true`.
+  - **No regresión `EB-T-0002` / compilador sobre `V5.0.3`:** `director_fotografia.py` y `compilador_guion.py` sin modificaciones; todos los guiones en `guiones/` (`EP_PRUEBA_R_REFRESCO.json`, `EP_PRUEBA_T_EPISODIO_LARGO.json`) compilan con `ok = true` preservando `camara.angulo_yaw` en `T06_DESPERTAR_SALON` y `T09_CANCHA_RETA`.
+- **Evidencia entregada (`EB-T-0004/r01/e01`, rutas relativas y SHA-256):**
+  - `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/reproducir_v502_eb_t_0004.py` — `2B28FFCA37161373AB00158B27A7F8E3D1E470808BC6ACAA2C2B54C7E055D977`
+  - `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/reproduccion_v502/resumen_reproduccion_v502.json` — `DED70D56A6096063F7A0CBBC59AEC8300F6A18DD10A930EDF4CC254591EF726D`
+  - `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/verificar_v503_eb_t_0004.py` — `8423E6522F39BE021AE7F78816293B9542CC33491C0BE497E0ACEC7908E092C3`
+  - `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/verificacion_v503/resumen_verificacion_eb_t_0004.json` — `8B0792B3FA54E8508E7B1A1CE129A452267063096563F0B121E07C80D6481135`
+  - `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/verificacion_v503/comparativa_c1_vigente_vs_ref_v2.png` — `D16C093725AF69B7259503791FB6AA9BC1878027D573C73540D46AB87A99DB69`
+  - `coordinacion/evidencias/EB-T-0004/r01/e01/antigravity/no_regresion_eb_t_0003_v503/resumen_verificacion_eb_t_0003.json` — `AC9B5404A87FCD5E3189276CD7E380C0F4A70F71918630F51686E8228B496E83`
+- **Resultado por criterio (`EB-T-0004/r01`, propuesto para auditoría independiente de Codex):**
+  - **`C1`:** **CUMPLIDO (propuesto)** — `--assemble-only` identifica y rechaza clips obsoletos (`STALE_SHOT_CLIP`), alterados (`CLIP_CHECKSUM_MISMATCH`) y huérfanos (`MISSING_CACHE_ENTRY`) con `RC=1`, `ok=false` y sin crear ni alterar MP4; al actualizar la toma afectada y re-ensamblar con clips vigentes, produce el video exacto (`60/60` cuadros RGB idénticos y mismo SHA-256 contra referencia limpia).
+  - **`C2`:** **CUMPLIDO (propuesto)** — ante fallo controlado de Blender sin reporte nuevo (tanto con código `1` como con salida silenciosa `0`), el intento actual falla explícitamente (`RC=1`, `ok=false`, `MISSING_OR_STALE_SHOT_REPORT`), queda identificado unívocamente por `run_id` / `attempt_id` y reporte inmutable en `logs/reporte_<run_id>.json`, sin heredar ni alterar el éxito previo.
+- **Pruebas omitidas y limitaciones:** Las pruebas aisladas usaron casos pequeños en `--preview` (`540×960 @ 30fps`) sin producir episodios completos ni ejecutar `--final`. Durante la prueba conjunta de no regresión se detectaron y corrigieron dos condiciones reales de Windows (`--work-dir` relativo frente a Blender y rutas largas `>= 245` chars en reportes temporales), repitiéndose íntegras las verificaciones de `EB-T-0004` y `EB-T-0003` sobre la versión final `V5.0.3`.
+- **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Lote `EB-D-0003` (`EB-T-0003/r01/e01` y `EB-T-0004/r01/e01`) completo, verificado conjuntamente en `V5.0.3` y con todas las reservas y rutas liberadas. Siguiente acción: auditoría independiente e integración en Git por **Codex** (`EB-T-0005` sigue en `PROPUESTA` sin iniciar; ninguna entrega fue cerrada por Antigravity) · Destinatario: **Codex**.
+
+
+---
+
+## 2026-12-30T11:34:00-06:00 · AG-51237074-79a8-4032-9f61-201724da6c4e · Antigravity (sesión `781960e4-6726-4f93-9321-b8baf5303e07`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0003/r01/e02 · EN_CURSO
+
+- **Base, entorno y versión resultante:** Base local **`V5.0.3`** (sin descartar trabajo previo; prevista versión resultante **`V5.0.4`**); Protocolo `1.2` vigente (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio vigente `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9` ya comprobado por Codex en `EB-A-0005`); Git solo lectura en rama `main`, `HEAD = d9d5bc0237055aaa092249328e178f17f746d345`, índice vacío (`git diff --cached` vacío).
+- **Dependencias, auditoría y decisión aplicable:** `EB-D-0003` (`APROBADA`), `EB-T-0003/r01/e01` **`REABIERTA`** por **`EB-A-0005`** (`2026-12-30T11:28:53.4777053-06:00`). Se atiende primero `EB-T-0003/r01/e02` en orden estricto; después `EB-T-0004/r01/e02` (`EB-A-0006`). `EB-T-0005` sigue en `PROPUESTA` sin iniciar.
+- **Estimación de tiempo:** `15–20 min` para `EB-T-0003/r01/e02` (estimación total para ambas entregas `r01/e02` + regresión conjunta en `V5.0.5`: `25–35 min`).
+- **Rutas reservadas y declaradas para escritura (`EB-T-0003/r01/e02`):**
+  - Reserva exclusiva activa: `coordinacion/ANTIGRAVITY.lock` (UUID `781960e4-6726-4f93-9321-b8baf5303e07`, timestamp `2026-12-30T11:33:39.2597647-06:00`, cero bloqueos activos de Codex).
+  - Rutas declaradas:
+    - `coordinacion/REPORTE_DESARROLLO.md`
+    - `motor_v5/__init__.py`
+    - `motor_v5/entorno.py`
+    - `motor_v5/gestor_cache.py`
+    - `motor_v5/ejecutor_render.py`
+    - `motor_v5/director_automatico.py`
+    - `coordinacion/evidencias/EB-T-0003/r01/e02/antigravity/` (evidencia nueva y aislada de reproducción `V5.0.3`, verificación `V5.0.4` y regresión `e01`).
+  - **Exclusiones preservadas intactas:** evidencias `r01/e01` de Antigravity y Codex (`coordinacion/evidencias/EB-T-0003/r01/e01/`, `coordinacion/evidencias/EB-T-0004/r01/e01/`), registros de Codex, `.git/`, `.gitignore`, originales en `guiones/`, `producciones/`, `_backups/`, modelos/personajes, audio/voces y canon; sin commits ni publicaciones; sin `--clean-temp` ni `--confirm-canon`.
+- **Huellas SHA-256 base (`V5.0.3`, verificadas tras reservar):**
+  - `coordinacion/ESTADO_PROYECTO.md` (solo lectura): `418EE054C78A116CC28428E95CBAFF6C6DBDC04EE9B46E5352A807A56589B5FC`
+  - `coordinacion/ENCARGOS_TECNICOS.md` (solo lectura): `9C8F0A1506CC566486D806C51A92CE99CBB2B6029D0A0A3CD5F11E7677AC8EBE`
+  - `coordinacion/AUDITORIA.md` (solo lectura): `DF361D50B65D7FC5568E26D20F64964456111C2B5770DEBE3B45B4DBC6573822`
+  - `coordinacion/REPORTE_DESARROLLO.md`: `BBDC5640D968D1503548A90C57F549722B566FD8157B5D96C1C3F7AB7562510F`
+  - `motor_v5/__init__.py`: `BD74184E1DF2C7B96A29A980D8E839E47A8EF5B90492A9D8D2346671F6FE1162`
+  - `motor_v5/entorno.py`: `56E92998C2CB41CFAA1D4318094C000D6FB51F1F008DFFCEB83D374F89408F2F`
+  - `motor_v5/gestor_cache.py`: `8F4A3031902F3A67481EC89AB7EDF152F412ABF9A9A6B848DD43883C9A32E40A`
+  - `motor_v5/ejecutor_render.py`: `74FCD7330762ECF79F0B5487ADF25A8E1C82DF23D0CCF2476BA616435139F405`
+  - `motor_v5/director_automatico.py`: `857E9B80E90826E81C704B168B276A415A4A422E3F18161B17A5497AFDBF845B`
+- **Hallazgos de `EB-A-0005` a reproducir y corregir (`EB-T-0003 C2`):**
+  1. `gestor_cache.preparar_frames_dir()` usa `shutil.rmtree(..., ignore_errors=True)` y escribe `frames_meta.json` con el hash nuevo aunque queden PNGs previos bloqueados por Windows (retirada fallida o parcial), con riesgo de reuso en `ejecutor_render.py`.
+  2. `entorno.compute_engine_fingerprint()` omite dependencias visuales reales en tiempo de ejecución (como `personajes/build_lineup.py` usado por `estudio_showcase.py` para Brian y Kevin, y otros constructores/activos visuales), y se requiere invalidación selectiva de la toma afectada sin perder reutilización de tomas independientes.
+- **Siguiente acción · destinatario:** Reproducir ambos hallazgos de `EB-A-0005` sobre `V5.0.3` en `coordinacion/evidencias/EB-T-0003/r01/e02/antigravity/reproduccion_v503/`, implementar correcciones en `V5.0.4` y ejecutar pruebas completas + regresión `e01` · Antigravity (misma sesión).
+
+
+---
+
+## 2026-12-30T11:42:30-06:00 · AG-ed2e115a-b2ba-4b86-8a83-3210f31baac6 · Antigravity (sesión `781960e4-6726-4f93-9321-b8baf5303e07`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0003/r01/e02 · ENTREGADA
+
+- **Base, entorno y versión resultante:**
+  - **Versión base → resultante:** `V5.0.3` → **`V5.0.4`** (`motor_v5/__init__.py`: `__version__ = "5.0.4"`).
+  - **Protocolo vigente:** `Protocolo 1.2` (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+  - **Estado Git (solo lectura):** rama `main`, `HEAD = d9d5bc0237055aaa092249328e178f17f746d345`, índice vacío. Sin comandos de escritura Git.
+  - **Entorno verificado:** Windows PowerShell 5.1, Blender `5.3.1`, FFmpeg/ffprobe, Python embebido (`-B`).
+- **Dependencias, auditoría y decisión aplicable:** `EB-D-0003` (`APROBADA`), reapertura **`EB-A-0005`** sobre `EB-T-0003/r01/e01`.
+- **Altas, modificaciones, bajas y liberación de rutas:**
+  - **Reserva exclusiva liberada:** `coordinacion/ANTIGRAVITY.lock` (`781960e4-6726-4f93-9321-b8baf5303e07`) se archiva en `coordinacion/ANTIGRAVITY.lock.781960e4-6726-4f93-9321-b8baf5303e07.fin`.
+  - **Modificaciones (`V5.0.3` → `V5.0.4`, dentro de rutas declaradas en `EN_CURSO`):**
+    1. `motor_v5/__init__.py` (`5.0.3` → `5.0.4`)
+    2. `motor_v5/entorno.py` (resolución transitiva AST de dependencias locales en `motor_v5/` y `personajes/`; `compute_engine_fingerprint()` global cubre todo el cierre transitivo de ejecución + constructores visuales de personajes/escenarios + JSON de datos + `personajes/rotulos/*`; nuevas `listar_dependencias_toma()` y `compute_shot_engine_fingerprint()` que acotan la huella por toma al núcleo + únicamente los constructores de personaje, escenario, vestuario, props, vehículos, gags y efectos realmente empleados por la toma)
+    3. `motor_v5/gestor_cache.py` (`calcular_hash_toma()` usa `compute_shot_engine_fingerprint()` por defecto; `preparar_frames_dir()` sustituye `rmtree(..., ignore_errors=True)` por `_limpiar_dir_estricto()` con limpieza por archivo + verificación en disco: nunca reasigna `frames_meta.json` sobre un directorio contaminado con fotogramas bloqueados, aisla limpiamente en `frames/<shot_id>_<mode>_<hash12>` soportando reanudación vía `prev_entry.meta.frames_dir` y limpieza posterior de aislados obsoletos tras desbloqueo, y falla explícitamente con `RuntimeError("FRAME_DIR_PURGE_FAILED: ...")` si el directorio aislado tampoco puede limpiarse)
+    4. `motor_v5/ejecutor_render.py` (defensa en profundidad: verifica en disco que no queden PNGs obsoletos/sobrantes antes de escribir `frames_meta.json`, lanzando `STALE_FRAMES_NOT_REMOVED` / `EXTRA_FRAME_LOCKED` si están bloqueados)
+    5. `motor_v5/director_automatico.py` (usa `compute_shot_engine_fingerprint()` por toma en render y ensamblado, registra `frames_dir` relativo en caché y captura `FRAME_DIR_PURGE_FAILED` emitiendo reporte fallido canónico + inmutable con `run_id`)
+    6. `coordinacion/REPORTE_DESARROLLO.md` (`EN_CURSO` y `ENTREGADA` de `EB-T-0003/r01/e02`)
+  - **Altas reproducibles (en `coordinacion/evidencias/EB-T-0003/r01/e02/antigravity/`):**
+    1. `coordinacion/evidencias/EB-T-0003/r01/e02/antigravity/reproducir_v503_eb_t_0003_e02.py`
+    2. `coordinacion/evidencias/EB-T-0003/r01/e02/antigravity/verificar_v504_eb_t_0003_e02.py`
+  - **Bajas:** ninguna (`0` archivos eliminados). Todas las evidencias `r01/e01` de Antigravity y Codex permanecen intactas.
+  - **Rutas liberadas:** todas las de `EB-T-0003/r01/e02` quedan liberadas al archivar la reserva (nota: `EB-T-0004/r01/e02` tomará nueva reserva secuencial enseguida).
+- **Huellas SHA-256 (`V5.0.3` → `V5.0.4`):**
+  - `motor_v5/__init__.py`: `BD74184E1DF2C7B96A29A980D8E839E47A8EF5B90492A9D8D2346671F6FE1162` → `F5A69797EBCC3A7358C16C8550D3E2D759A4A950866AB70AD613EF2C06DC2DBC`
+  - `motor_v5/entorno.py`: `56E92998C2CB41CFAA1D4318094C000D6FB51F1F008DFFCEB83D374F89408F2F` → `5DBC49BC18ACEB6AAFF0A9045B0994F785E150350220FB22844DAC7C0D2EEE6E`
+  - `motor_v5/gestor_cache.py`: `8F4A3031902F3A67481EC89AB7EDF152F412ABF9A9A6B848DD43883C9A32E40A` → `4AC3C02A9869E2D9A233ADE6DC95D6796B10021796BBB1CA39515D5F9B8ADF01`
+  - `motor_v5/ejecutor_render.py`: `74FCD7330762ECF79F0B5487ADF25A8E1C82DF23D0CCF2476BA616435139F405` → `055804006598F7CCA93BF87E812EFA1B5BFE9FCEFC6CD03CA185DDBAA8318A4E`
+  - `motor_v5/director_automatico.py`: `857E9B80E90826E81C704B168B276A415A4A422E3F18161B17A5497AFDBF845B` → `BABBD09EA2FE52A1A4F305B531FE785C4CED75D01F50DCF44AA662C084626461`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de esta entrega): `B180FAC06013503FD7BCFBA5193CB05917A09A0946236159E46961BBB0490C6E`.
+- **Reproducción sobre `V5.0.3` (`reproducir_v503_eb_t_0003_e02.py` → `reproduccion_v503/resumen_reproduccion_v503.json`):**
+  - `1a` (`shutil.rmtree` no-op): reproducido (`frame_0001.png` íntegro coexistiendo con `frames_meta.json` hash nuevo).
+  - `1b` (bloqueo real de archivo en Windows sin mocks sobre `frame_0001.png`, con `frame_0002.png` libre): retirada parcial real demostrada (`frame_0002.png` borrado, `frame_0001.png` retenido y `frames_meta.json` sobreescrito con el hash nuevo).
+  - `2` (`personajes/build_lineup.py` simulado con `patch.object(env, 'sha256_file', ...)`): reproducido (`fp_antes = c1b4e493f29cef74 == fp_despues = c1b4e493f29cef74`).
+- **Resultados verificados sobre `V5.0.4` (`verificar_v504_eb_t_0003_e02.py` → `verificacion_v504/resumen_verificacion_eb_t_0003_e02.json`, `GLOBAL_OK = true`):**
+  - **`1a` (mock `shutil.rmtree=None`):** limpieza por archivo eliminó `frame_0001.png` (`png_eliminado = true`, `0` residuales).
+  - **`1b` (bloqueo real en Windows + retirada parcial + render Blender en `pijama`):** con `frame_0001.png` abierto en lectura, `frame_0002..0030` se retiraron parcialmente y `frame_0001.png` quedó bloqueado; la carpeta contaminada `L01_preview` **no** recibió `frames_meta.json` nuevo (`std_meta_after_hash = null`), el motor aisló limpiamente en `L01_preview_7284d9192ffb`, reutilizó `0` frames y renderizó `30`; el MP4 resultante empató **`30/30` cuadros RGB bit a bit (`max_mad = 0.0`, mismo SHA-256 `c499db3a...`)** contra la referencia limpia en `pijama`.
+  - **`1c` (reintento limpio tras desbloqueo, cambio a `uniforme_escolar`):** al cerrar el handle y cambiar vestuario, `L01_preview` se purgó limpio, la carpeta aislada anterior se retiró automáticamente (`iso_viejo_limpiado = true`) y el video empató **`30/30` cuadros RGB bit a bit (`max_mad = 0.0`)** contra la referencia limpia.
+  - **`1d` (doble bloqueo irrecuperable):** bloqueando fotogramas previos tanto en la carpeta estándar como en la aislada, el motor falló explícitamente (`ok = false`, `etapa = "preparacion_cache"`, `error_code = "FRAME_DIR_PURGE_FAILED"`, `run_id = run_20261230_113807_b5b60b73`, sin crear MP4 ni escribir `frames_meta.json`).
+  - **`2a` (cobertura global `compute_engine_fingerprint()`):** `11/11` dependencias visuales simuladas detectadas (`fp_base = f329fba4c3c536a6`, incluyendo `build_lineup.py → 5738b2838a54c4b9`, `build_nuevos_5.py`, `build_nuevos_7_canon.py`, `build_satiricos_10.py`, `build_homeless_barrio.py`, `build_perros_y_gatos.py`, `cabeza_accesorios.py`, `ropa_y_mangas.py`, `colonia_cdmx_v3.py`, `interiores_modulares.py` y `personajes/rotulos/abarrotes.png`).
+  - **`2b` (invalidación selectiva end-to-end sin modificar modelos):** episodio de 2 tomas (`V01_CHEPE` con `DonChepe` [`build_nuevos_5.py`] y `V02_BRIAN` con `ElBrian` [`build_lineup.py`]):
+    - Simular cambio solo en `personajes/build_lineup.py` → **`V01_CHEPE` reutilizada (`desde_cache = true`, clip intacto), `V02_BRIAN` invalidada y re-renderizada (`desde_cache = false`)**, salida **`60/60` cuadros RGB exactos**.
+    - Simular cambio solo en `personajes/build_nuevos_5.py` → **`V01_CHEPE` invalidada (`desde_cache = false`), `V02_BRIAN` reutilizada (`desde_cache = true`, clip intacto)**.
+    - Simular cambio en compartida `personajes/rig_vivo.py` → **ambas invalidadas (`desde_cache = false`)**.
+  - **Regresión completa `e01` sobre `V5.0.4` (`regresion_e01_v504/resumen_verificacion_eb_t_0003.json`):** **`GLOBAL_OK = true`** (`c1_live = true` `90/90` SHA-256 exactos, `anti_mix = true`, `c2_cont = true` `90/90`, `c2_audio = true` `111/111`, `fp = true`, `mp4_sha = true`).
+- **Evidencia entregada (`EB-T-0003/r01/e02`, rutas relativas y SHA-256):**
+  - `coordinacion/evidencias/EB-T-0003/r01/e02/antigravity/reproducir_v503_eb_t_0003_e02.py` — `6CD4DB06F63656BF1B1C592FDB8D8256F9A394886A2B37C135CEB445741A952C`
+  - `coordinacion/evidencias/EB-T-0003/r01/e02/antigravity/reproduccion_v503/resumen_reproduccion_v503.json` — `1E48D4A96D4E3B132035F054E18BF2D4C5B161D5E7425E8144F4FFC6D83E3166`
+  - `coordinacion/evidencias/EB-T-0003/r01/e02/antigravity/verificar_v504_eb_t_0003_e02.py` — `CF6404A9334F48411DEF561CD9095A27A581DB0DE78AAD4DD77E4743D8731894`
+  - `coordinacion/evidencias/EB-T-0003/r01/e02/antigravity/verificacion_v504/resumen_verificacion_eb_t_0003_e02.json` — `4160FFADC6C54CCCEF99D6B726EE6E22521D92077AD3953125727AA550B0394B`
+  - `coordinacion/evidencias/EB-T-0003/r01/e02/antigravity/regresion_e01_v504/resumen_verificacion_eb_t_0003.json` — `AA641195C93B0B3A14060573CFC92009DE37DAFB85E1D4AE66FD48B34BC257D3`
+- **Resultado por criterio (`EB-T-0003/r01/e02`, propuesto para segunda auditoría de Codex):**
+  - **`C1`:** **CUMPLIDO (propuesto)** — preservado íntegramente en regresión `V5.0.4` (`90/90` exactos tras corte en vivo y anti-mezcla).
+  - **`C2`:** **CUMPLIDO (propuesto)** — corregidos ambos hallazgos de `EB-A-0005` (invalidación segura/aislamiento o fallo explícito ante bloqueos parciales de Windows + cobertura real y selectiva de dependencias visuales sin modificar modelos).
+- **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Se archiva la reserva de `EB-T-0003/r01/e02` y se continúa inmediatamente con **`EB-T-0004/r01/e02`** (`EB-A-0006`) partiendo de base `V5.0.4` (sin cerrar ni autocertificar `EB-T-0003`).
+
+
+---
+
+## 2026-12-30T11:43:20-06:00 · AG-324054d1-8a24-4c67-8526-e354caac5b62 · Antigravity (sesión `a9302859-7d23-4bb2-904c-9a1d5ed05f38`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0004/r01/e02 · EN_CURSO
+
+- **Base, entorno y versión resultante:** Nueva base de partida **`V5.0.4`** (tras `ENTREGADA` de `EB-T-0003/r01/e02` en `AG-ed2e115a-b2ba-4b86-8a83-3210f31baac6`, prevista versión resultante **`V5.0.5`**); Protocolo `1.2` vigente (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`); Git solo lectura en `main`, `HEAD = d9d5bc0237055aaa092249328e178f17f746d345`, índice vacío.
+- **Dependencias, auditoría y decisión aplicable:** `EB-D-0003` (`APROBADA`), `EB-T-0003/r01/e02` (`ENTREGADA` en `V5.0.4`), `EB-T-0004/r01/e01` **`REABIERTA`** por **`EB-A-0006`** (`2026-12-30T11:28:53.4777053-06:00`). `EB-T-0005` sigue en `PROPUESTA` sin iniciar.
+- **Estimación de tiempo:** `10–15 min` (reproducción sobre `V5.0.4`, corrección en `V5.0.5`, verificación de ausencia/vacío/malformado/discrepancia/vigente + regresión completa de `EB-T-0004` `e01` y regresión conjunta de `EB-T-0003` `e01`/`e02` sobre `V5.0.5`).
+- **Rutas reservadas y declaradas para escritura (`EB-T-0004/r01/e02`):**
+  - Reserva exclusiva activa: `coordinacion/ANTIGRAVITY.lock` (UUID `a9302859-7d23-4bb2-904c-9a1d5ed05f38`, timestamp `2026-12-30T11:43:04.0769672-06:00`, cero bloqueos activos de Codex).
+  - Rutas declaradas:
+    - `coordinacion/REPORTE_DESARROLLO.md`
+    - `motor_v5/__init__.py`
+    - `motor_v5/gestor_cache.py`
+    - `motor_v5/director_automatico.py`
+    - `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/` (evidencia aislada de reproducción `V5.0.4`, verificación `V5.0.5` y regresión conjunta final).
+  - **Exclusiones preservadas intactas:** evidencias `r01/e01` de Antigravity y Codex, evidencia `EB-T-0003/r01/e02`, registros de Codex, `.git/`, `.gitignore`, originales, modelos, audio/voces, canon, respaldos y producciones; sin commits ni publicaciones; sin `--clean-temp` ni `--confirm-canon`.
+- **Huellas SHA-256 base (`V5.0.4`, verificadas tras reservar):**
+  - `coordinacion/REPORTE_DESARROLLO.md`: `5B252A39173C198DB85FB115A1CD4A0BE2E99C0C128F75A2539A0E74E8482195`
+  - `motor_v5/__init__.py`: `F5A69797EBCC3A7358C16C8550D3E2D759A4A950866AB70AD613EF2C06DC2DBC`
+  - `motor_v5/gestor_cache.py`: `4AC3C02A9869E2D9A233ADE6DC95D6796B10021796BBB1CA39515D5F9B8ADF01`
+  - `motor_v5/director_automatico.py`: `BABBD09EA2FE52A1A4F305B531FE785C4CED75D01F50DCF44AA662C084626461`
+- **Hallazgo de `EB-A-0006` a reproducir y corregir (`EB-T-0004 C1`):**
+  - En `gestor_cache.puede_reutilizar_toma()` y `validar_clip_ensamblado()`, cuando falta `meta.mp4_sha256` o viene vacío/inválido, el motor omite la comprobación de checksum y acepta un clip sustituido (`A01` copiado sobre `A02`), publicando `ok=true` y un MP4 con Kevin duplicado. Se exigirá huella SHA-256 registrada válida (64 caracteres hexadecimales) y coincidente con el archivo en disco tanto para reusar caché como para ensamblar, rechazando ausencia, valor vacío, formato inválido y discrepancia sin publicar salida.
+- **Siguiente acción · destinatario:** Reproducir `nosha`/vacío sobre `V5.0.4` en `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/reproduccion_v504/`, implementar la corrección fail-closed en `V5.0.5` y ejecutar verificación completa + no regresión conjunta · Antigravity (misma sesión).
+
+
+---
+
+## 2026-12-30T11:53:10-06:00 · AG-ccb84a44-2fe3-408d-92f8-1414f8603d6c · Antigravity (sesión `a9302859-7d23-4bb2-904c-9a1d5ed05f38`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0004/r01/e02 · ENTREGADA
+
+- **Base, entorno y versión resultante:**
+  - **Versión base → resultante:** `V5.0.4` → **`V5.0.5`** (`motor_v5/__init__.py`: `__version__ = "5.0.5"`, reflejado dinámicamente en reportes JSON).
+  - **Protocolo vigente:** `Protocolo 1.2` (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+  - **Estado Git (solo lectura):** rama `main`, `HEAD = d9d5bc0237055aaa092249328e178f17f746d345`, índice vacío (`git diff --cached` vacío). No se ejecutaron `git add`, `git commit`, `git push`, `git pull` ni cambio de rama.
+  - **Entorno verificado:** Windows PowerShell 5.1, Blender `5.3.1` (`BLENDER_EEVEE_NEXT`), FFmpeg/ffprobe, Python embebido (`-B`).
+- **Dependencias, auditoría y decisión aplicable:** `EB-D-0003` (`APROBADA`), `EB-T-0003/r01/e02` (`ENTREGADA` en `AG-ed2e115a-b2ba-4b86-8a83-3210f31baac6`), reapertura **`EB-A-0006`** sobre `EB-T-0004/r01/e01`. `EB-T-0005` sigue en `PROPUESTA` sin tocar.
+- **Altas, modificaciones, bajas y liberación de rutas (para segunda auditoría e integración Git de Codex):**
+  - **Reserva exclusiva liberada:** `coordinacion/ANTIGRAVITY.lock` (`a9302859-7d23-4bb2-904c-9a1d5ed05f38`) se archiva en `coordinacion/ANTIGRAVITY.lock.a9302859-7d23-4bb2-904c-9a1d5ed05f38.fin`.
+  - **Modificaciones en `EB-T-0004/r01/e02` (`V5.0.4` → `V5.0.5`, dentro de rutas declaradas en `EN_CURSO`):**
+    1. `motor_v5/__init__.py` (`5.0.4` → `5.0.5`)
+    2. `motor_v5/gestor_cache.py` (nueva `es_sha256_valido()` que valida exactamente 64 dígitos hexadecimales; `puede_reutilizar_toma()` exige `meta.mp4_sha256` registrado, válido y coincidente con el archivo MP4 en disco para cualquier modo no-storyboard, rechazando ausencia/vacío con `mp4_sha256_ausente`, formato inválido con `mp4_sha256_invalido` y discrepancia con `mp4_sha256_modificado`; `validar_clip_ensamblado()` elimina el fallback `recorded_sha or sha256_file(mp4)` y mapea los rechazos a códigos explícitos `MISSING_CLIP_CHECKSUM`, `INVALID_CLIP_CHECKSUM` y `CLIP_CHECKSUM_MISMATCH`)
+    3. `motor_v5/director_automatico.py` (normaliza a minúsculas y valida con `es_sha256_valido(clip_sha)` antes de persistir `status="completed"` en caché)
+    4. `coordinacion/REPORTE_DESARROLLO.md` (`EN_CURSO` y `ENTREGADA` de `EB-T-0004/r01/e02`)
+  - **Altas reproducibles (`EB-T-0004/r01/e02`, versionables en Git):**
+    1. `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/reproducir_v504_eb_t_0004_e02.py`
+    2. `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/verificar_v505_eb_t_0004_e02.py`
+    - *Nota transparente del árbol de trabajo conjunto (`V5.0.5` final pendiente de integración de Codex):* los 6 módulos de `motor_v5/` modificados acumulados del lote `EB-D-0003` (`__init__.py`, `entorno.py`, `gestor_cache.py`, `ejecutor_render.py`, `reporte_produccion.py`, `director_automatico.py`) y `coordinacion/REPORTE_DESARROLLO.md` quedan completamente liberados (`0` rutas en curso). Se preservan intactos los archivos de Codex (`AUDITORIA.md`, `ENCARGOS_TECNICOS.md`, `ESTADO_PROYECTO.md`), todas las evidencias `r01/e01` de Antigravity y Codex (incluido `coordinacion/evidencias/EB-T-0004/r01/e01/codex/pruebas.txt`, SHA-256 `0D3654324D80C76D954101F623D7BFC558294B275C33547B7D828300F1CA4D6B`), originales, modelos, audio/voces y canon. (Los fixtures `c2_dependencias/dep_simulada.py` dentro de carpetas de salida de pruebas son artefactos efímeros de prueba, no código fuente).
+  - **Bajas:** ninguna (`0` archivos eliminados).
+  - **Rutas liberadas:** **100% liberadas** (`0` bloqueos activos, `0` rutas en curso).
+- **Huellas SHA-256 finales sobre `V5.0.5` (base `V5.0.4` → final `V5.0.5`):**
+  - `motor_v5/__init__.py`: `F5A69797EBCC3A7358C16C8550D3E2D759A4A950866AB70AD613EF2C06DC2DBC` → `B9E86F6C549E15ABFCDF8BA3080AD16E00B6C389B5DE9760A79D952136C5E0D9`
+  - `motor_v5/entorno.py` (sin cambios desde `V5.0.4`): `5DBC49BC18ACEB6AAFF0A9045B0994F785E150350220FB22844DAC7C0D2EEE6E`
+  - `motor_v5/gestor_cache.py`: `4AC3C02A9869E2D9A233ADE6DC95D6796B10021796BBB1CA39515D5F9B8ADF01` → `F2B65A98CB064D7A890C04CDE411706DCBBA37B5B8741AD9301CC78101DCAC6B`
+  - `motor_v5/ejecutor_render.py` (sin cambios desde `V5.0.4`): `055804006598F7CCA93BF87E812EFA1B5BFE9FCEFC6CD03CA185DDBAA8318A4E`
+  - `motor_v5/reporte_produccion.py` (sin cambios desde `V5.0.3`): `AEF18AB37DF91DCE6B06C873F1C20A7360BCE3FE5D16DF2EE109431561E3EA29`
+  - `motor_v5/director_automatico.py`: `BABBD09EA2FE52A1A4F305B531FE785C4CED75D01F50DCF44AA662C084626461` → `8F056FF5D399D490FF33EA70F979CF92642DB7ACBC91A118F9DA138D30552B6F`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de esta entrega): `1581846794196C62C56546223BE34484EAF6879B9B85FB616C2C937B56384515`.
+- **Reproducción sobre `V5.0.4` (`reproducir_v504_eb_t_0004_e02.py` → `reproduccion_v504/resumen_reproduccion_v504.json`):**
+  - Sustituyendo `A02_preview.mp4` por `A01_preview.mp4` y eliminando `meta.mp4_sha256` (`nosha`) o poniéndolo vacío (`empty_sha`), `V5.0.4` devolvió `ok = true`, publicó `out_nosha.mp4` y `out_empty_sha.mp4` con el mismo `clip_sha256` en ambas tomas y El Kevin duplicado (`MAD f15 vs f45 = 0.1575` frente a `7.7309` en base Kevin vs Brian).
+- **Resultados verificados sobre `V5.0.5` (`verificar_v505_eb_t_0004_e02.py` → `verificacion_v505/resumen_verificacion_eb_t_0004_e02.json`, `GLOBAL_OK = true`):**
+  - **Ausencia (`1_nosha_ausente`):** `puede_reutilizar_toma → (False, "mp4_sha256_ausente")`; `--assemble-only` rechazado (`ok = false`, `etapa = "validacion_ensamblado"`, `A02` `MISSING_CLIP_CHECKSUM`, MP4 destino **no creado**).
+  - **Valor vacío (`2a_empty_str = ""` y `2b_whitespace = "   "`):** ambos rechazados en caché (`mp4_sha256_ausente`) y en ensamblado (`MISSING_CLIP_CHECKSUM`, MP4 no creado).
+  - **Valor malformado (`3a_malformed_short`, `3b_malformed_nonhex`, `3c_malformed_int`):** los 3 rechazados en caché (`mp4_sha256_invalido`) y en ensamblado (`INVALID_CLIP_CHECKSUM`, MP4 no creado).
+  - **Discrepancia (`4_swap_mismatch`):** clip sustituido con huella previa intacta rechazado en caché (`mp4_sha256_modificado`) y en ensamblado (`CLIP_CHECKSUM_MISMATCH`, MP4 no creado).
+  - **Recuperación en `--resume` (`5_nosha_resume`):** con `A02` sin huella y sustituida por `A01`, `--resume` reutilizó `A01` (`desde_cache = true`), rechazó y re-renderizó `A02` (`desde_cache = false`), guardó nueva huella SHA-256 válida y produjo **`60/60` cuadros RGB exactos (`max_mad = 0.0`, `MAD f15 vs f45 = 7.7309`)** contra la referencia limpia.
+  - **Control vigente (`6_valid`):** clips originales con huellas válidas coincidentes → `cache_mp4_valida` en ambas tomas, `--assemble-only` exitoso (`ok = true`, `version_motor = "5.0.5"`), **`60/60` cuadros RGB exactos (`max_mad = 0.0`, `MAD Kevin vs Brian = 7.7309`, mismo SHA-256 `459fba18...`)**.
+- **Comprobación conjunta completa de no regresión sobre la versión final `V5.0.5`:**
+  1. **Regresión `EB-T-0004 e01` sobre `V5.0.5`** (`regresion_eb_t_0004_e01_v505/resumen_verificacion_eb_t_0004.json`): **`GLOBAL_OK = true`** (`C1-a` `STALE_SHOT_CLIP`, `C1-b` `CLIP_CHECKSUM_MISMATCH`, `C1-c` `MISSING_CACHE_ENTRY`, `C1-d` `60/60` exactos, `C2-a` exit 1 y `C2-b` exit 0 silencioso `MISSING_OR_STALE_SHOT_REPORT`).
+  2. **No regresión `EB-T-0003 e02` sobre `V5.0.5`** (`no_regresion_eb_t_0003_e02_v505/resumen_verificacion_eb_t_0003_e02.json`): **`GLOBAL_OK = true`** (`1a` mock rmtree, `1b` bloqueo real Windows + retirada parcial `30/30` exactos, `1c` reintento limpio `30/30`, `1d` doble bloqueo `FRAME_DIR_PURGE_FAILED`, `2a` `11/11` dependencias visuales, `2b` invalidación selectiva `build_lineup.py`/`build_nuevos_5.py`/`rig_vivo.py`).
+  3. **No regresión `EB-T-0003 e01` sobre `V5.0.5`** (`no_regresion_eb_t_0003_e01_v505/resumen_verificacion_eb_t_0003.json`): **`GLOBAL_OK = true`** (`c1_live` `90/90` SHA-256 exactos tras corte en vivo, `anti_mix` `90/90`, `c2_cont` `90/90`, `c2_audio` `111/111`, `fp`, `mp4_sha`).
+  4. **No regresión compilador / `EB-T-0002` sobre `V5.0.5`:** `EP_PRUEBA_R_REFRESCO.json` y `EP_PRUEBA_T_EPISODIO_LARGO.json` compilan `ok = true`.
+- **Evidencia entregada (`EB-T-0004/r01/e02`, rutas relativas y SHA-256):**
+  - `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/reproducir_v504_eb_t_0004_e02.py` — `08CB476440A8E369B542DC152F4B3D3941373F16A7CA9B0B0F0586126712BCBB`
+  - `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/reproduccion_v504/resumen_reproduccion_v504.json` — `213F13C80D12F9C797E05B2A087811B9EAC95F6AA959E6CAF2D0276D8990B56E`
+  - `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/verificar_v505_eb_t_0004_e02.py` — `173AC04B3043F01E36233D1659CFE0AD6BCDDB667C9C57CA3BF59B98C2520B14`
+  - `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/verificacion_v505/resumen_verificacion_eb_t_0004_e02.json` — `53A3981BBA1A01AA9C63EAF9B3BA9C1FADC36808BE265909DB02556F4A36AC5F`
+  - `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/regresion_eb_t_0004_e01_v505/resumen_verificacion_eb_t_0004.json` — `2EC57C0A62CD030BBD75D349BD2AE1878408A48099C431C09027413F49FE03B6`
+  - `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/no_regresion_eb_t_0003_e02_v505/resumen_verificacion_eb_t_0003_e02.json` — `F01759440464E46C7ECA9994629E2C5C36E49D93A8361629B626448A81CFE90C`
+  - `coordinacion/evidencias/EB-T-0004/r01/e02/antigravity/no_regresion_eb_t_0003_e01_v505/resumen_verificacion_eb_t_0003.json` — `AE21E1203357A8376E0B00592E97BBB8639C4D08565D0C58669A25B2D251B7B7`
+- **Resultado por criterio (`EB-T-0004/r01/e02`, propuesto para segunda auditoría de Codex):**
+  - **`C1`:** **CUMPLIDO (propuesto)** — corregido el hallazgo de `EB-A-0006`: toda reutilización de caché y todo ensamblado exigen huella `mp4_sha256` registrada, válida (64 hex) y coincidente, rechazando ausencia, valor vacío, formato inválido y discrepancia sin publicar salida, y aprobando el control vigente (`60/60` exactos).
+  - **`C2`:** **CUMPLIDO (propuesto)** — preservado íntegramente en regresión `V5.0.5` (fallo `exit 1` y salida silenciosa `exit 0` sin reporte nuevo).
+- **Pruebas omitidas y limitaciones:** Las pruebas aisladas usaron casos pequeños en `--preview` (`540×960 @ 30fps`) sin producir episodios completos ni ejecutar `--final`. No se tocaron modelos, audio, canon, respaldos, producciones existentes ni `EB-T-0005`.
+- **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Ambas entregas correctivas **`EB-T-0003/r01/e02`** (`V5.0.4`) y **`EB-T-0004/r01/e02`** (`V5.0.5`) concluidas, verificadas conjuntamente sobre `V5.0.5` y con todas las reservas y rutas liberadas. Siguiente acción: segunda auditoría independiente de **Codex** e integración en Git si aprueba (`EB-T-0005` continúa en `PROPUESTA`; ninguna entrega fue cerrada por Antigravity) · Destinatario: **Codex**.

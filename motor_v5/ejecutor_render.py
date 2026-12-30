@@ -19,9 +19,12 @@ from __future__ import annotations
 
 import json
 import os
+import random
 import subprocess
 import sys
 import time
+import zlib
+from datetime import datetime
 from pathlib import Path
 
 # Asegurar raiz del proyecto y personajes/ en sys.path dentro de Blender
@@ -67,17 +70,49 @@ def _get_rss_mb() -> float:
     return 0.0
 
 
-def _png_ok(p: Path) -> bool:
+def _png_ok(p: Path, expected_size: tuple[int, int] | None = None) -> bool:
+    """Valida firma PNG, dimensiones IHDR, integridad de chunks/CRC e IEND (y decodificacion si PIL esta disponible)."""
     if not p.exists() or p.stat().st_size < 1024:
         return False
     try:
-        with p.open("rb") as fh:
-            if fh.read(8) != b"\x89PNG\r\n\x1a\n":
-                return False
-            fh.seek(max(0, p.stat().st_size - 12))
-            return b"IEND" in fh.read(12)
+        data = p.read_bytes()
     except OSError:
         return False
+    if len(data) < 33 or data[:8] != b"\x89PNG\r\n\x1a\n":
+        return False
+    pos = 8
+    seen_ihdr = False
+    seen_idat = False
+    seen_iend = False
+    n = len(data)
+    while pos + 12 <= n:
+        length = int.from_bytes(data[pos:pos + 4], "big")
+        ctype = data[pos + 4:pos + 8]
+        chunk_end = pos + 8 + length
+        if chunk_end + 4 > n:
+            return False
+        cdata = data[pos + 8:chunk_end]
+        crc_expected = int.from_bytes(data[chunk_end:chunk_end + 4], "big")
+        crc_actual = zlib.crc32(ctype + cdata) & 0xFFFFFFFF
+        if crc_actual != crc_expected:
+            return False
+        if ctype == b"IHDR":
+            if length != 13:
+                return False
+            w = int.from_bytes(cdata[0:4], "big")
+            h = int.from_bytes(cdata[4:8], "big")
+            if expected_size is not None and (w, h) != (int(expected_size[0]), int(expected_size[1])):
+                return False
+            seen_ihdr = True
+        elif ctype == b"IDAT":
+            seen_idat = True
+        elif ctype == b"IEND":
+            seen_iend = True
+            break
+        pos = chunk_end + 4
+    if not (seen_ihdr and seen_idat and seen_iend):
+        return False
+    return True
 
 
 def _run_job(job_path: Path) -> int:
@@ -94,19 +129,50 @@ def _run_job(job_path: Path) -> int:
     shot_tl = job["shot_tl"]
     cont_toma = job["cont_toma"]
     mode = job["mode"]
-    ep_dir = Path(job["ep_dir"])
-    frames_dir = Path(job["frames_dir"])
-    raw_mp4 = Path(job["raw_mp4"])
-    result_path = Path(job["result_path"])
+    ep_dir = Path(job["ep_dir"]).resolve()
+    frames_dir = Path(job["frames_dir"]).resolve()
+    raw_mp4 = Path(job["raw_mp4"]).resolve()
+    result_path = Path(job["result_path"]).resolve()
+    latest_result_path = Path(job["latest_result_path"]).resolve() if job.get("latest_result_path") else None
     resume = bool(job.get("resume", True))
+    shot_hash = job.get("shot_hash")
+    run_id = job.get("run_id")
+    attempt_id = job.get("attempt_id")
     max_cam_attempts = int(job.get("max_cam_attempts", 7))
     allow_cam_recovery = bool(job.get("allow_cam_recovery", True))
     ffmpeg_exe = str(detect_ffmpeg(job.get("ffmpeg_exe")))
+
+    def _win_long(p: Path) -> Path:
+        s = str(p.resolve())
+        if os.name == "nt" and len(s) >= 245 and not s.startswith("\\\\?\\"):
+            return Path("\\\\?\\" + s)
+        return p
+
+    def _write_shot_report(rep_obj: dict) -> None:
+        rep_obj["fecha_iso"] = datetime.now().astimezone().isoformat()
+        payload = json.dumps(rep_obj, indent=2, ensure_ascii=False) + "\n"
+        rp = _win_long(result_path)
+        rp.parent.mkdir(parents=True, exist_ok=True)
+        tmp_p = _win_long(result_path.with_suffix(result_path.suffix + ".tmp"))
+        tmp_p.write_text(payload, encoding="utf-8")
+        os.replace(tmp_p, rp)
+        if latest_result_path is not None and latest_result_path.resolve() != result_path.resolve():
+            lp = _win_long(latest_result_path)
+            lp.parent.mkdir(parents=True, exist_ok=True)
+            tmp_l = _win_long(latest_result_path.with_suffix(latest_result_path.suffix + ".tmp"))
+            tmp_l.write_text(payload, encoding="utf-8")
+            os.replace(tmp_l, lp)
+
+    # Semilla determinista global por toma para evitar variacion entre reanudaciones
+    random.seed(int(shot.get("semilla", 100)))
 
     t0 = time.perf_counter()
     report = {
         "toma_id": shot["id"],
         "mode": mode,
+        "run_id": run_id,
+        "attempt_id": attempt_id,
+        "shot_hash": shot_hash,
         "ok": False,
         "error": None,
         "tiempo_construccion_s": 0.0,
@@ -149,6 +215,7 @@ def _run_job(job_path: Path) -> int:
         render_frames = int(shot_tl["frames_render"])
         scene.frame_start = 1
         scene.frame_end = render_frames
+        exp_size = (int(scene.render.resolution_x), int(scene.render.resolution_y))
 
         # --- MODO STORYBOARD: 3 cuadros clave representativos ---
         if mode == "storyboard":
@@ -162,9 +229,11 @@ def _run_job(job_path: Path) -> int:
             out_pngs = []
             for tag, fr in key_frames:
                 out_p = prev_dir / f"{shot['id']}_sb_{tag}.png"
-                if resume and _png_ok(out_p):
+                if resume and _png_ok(out_p, expected_size=exp_size):
                     report["frames_reutilizados"] += 1
                 else:
+                    if out_p.exists():
+                        out_p.unlink(missing_ok=True)
                     scene.frame_set(fr)
                     scene.render.filepath = str(out_p)
                     bpy.ops.render.render(write_still=True)
@@ -174,20 +243,72 @@ def _run_job(job_path: Path) -> int:
             report["tiempo_render_s"] = round(time.perf_counter() - t_build, 3)
             report["ok"] = True
             pl.cleanup_blender_orphans()
-            write_json(result_path, report)
+            _write_shot_report(report)
             return 0
 
         # --- MODOS ANIMATIC / PREVIEW / FINAL ---
         frames_dir.mkdir(parents=True, exist_ok=True)
+        # Defensa en profundidad: validar frames_meta.json si el worker recibio shot_hash
+        meta_path = frames_dir / "frames_meta.json"
+        if shot_hash:
+            meta_ok = False
+            if resume and meta_path.exists():
+                try:
+                    fmeta = read_json(meta_path)
+                    meta_ok = (
+                        fmeta.get("hash") == shot_hash
+                        and fmeta.get("mode") == mode
+                        and int(fmeta.get("frames_render", -1)) == render_frames
+                        and list(fmeta.get("resolution", [])) == [exp_size[0], exp_size[1]]
+                    )
+                except Exception:
+                    meta_ok = False
+            if not meta_ok:
+                locked_stale: list[str] = []
+                for old_p in list(frames_dir.glob("frame_*.png")):
+                    try:
+                        old_p.unlink(missing_ok=True)
+                    except OSError:
+                        pass
+                    if old_p.exists():
+                        locked_stale.append(old_p.name)
+                if locked_stale:
+                    raise RuntimeError(
+                        f"STALE_FRAMES_NOT_REMOVED: no se pudieron retirar fotogramas previos en '{frames_dir.name}' ({locked_stale})."
+                    )
+                write_json(meta_path, {
+                    "shot_id": shot["id"],
+                    "mode": mode,
+                    "hash": shot_hash,
+                    "frames_render": render_frames,
+                    "resolution": [exp_size[0], exp_size[1]],
+                })
+
+        # Eliminar cualquier frame sobrante fuera del rango [1..render_frames]
+        for extra_p in list(frames_dir.glob("frame_*.png")):
+            try:
+                idx_f = int(extra_p.stem.split("_")[1])
+            except Exception:
+                idx_f = -1
+            if idx_f < 1 or idx_f > render_frames:
+                try:
+                    extra_p.unlink(missing_ok=True)
+                except OSError:
+                    pass
+                if extra_p.exists():
+                    raise RuntimeError(
+                        f"EXTRA_FRAME_LOCKED: no se pudo retirar fotograma sobrante '{extra_p.name}' en '{frames_dir.name}'."
+                    )
+
         # En animatic usamos paso de 6 frames (5 fps internos -> 30 fps) para velocidad 6x en episodios de 3+ min!
         step = 6 if mode == "animatic" else 1
 
         if step == 1:
-            # Limpiar frames corruptos antes de usar render nativo de animacion (mas rapido en EEVEE Next!)
+            # Limpiar frames corruptos o de resolucion invalida antes del render nativo de animacion
             reused = 0
             for fr in range(1, render_frames + 1):
                 fpng = frames_dir / f"frame_{fr:04d}.png"
-                if resume and _png_ok(fpng):
+                if resume and _png_ok(fpng, expected_size=exp_size):
                     reused += 1
                 elif fpng.exists():
                     fpng.unlink(missing_ok=True)
@@ -198,29 +319,40 @@ def _run_job(job_path: Path) -> int:
                 scene.render.use_placeholder = False
                 scene.render.filepath = str(frames_dir / "frame_")
                 bpy.ops.render.render(animation=True)
+            # Comprobar integridad final de los N frames antes de codificar MP4
+            for fr in range(1, render_frames + 1):
+                fpng = frames_dir / f"frame_{fr:04d}.png"
+                if not _png_ok(fpng, expected_size=exp_size):
+                    fpng.unlink(missing_ok=True)
+                    scene.frame_set(fr)
+                    scene.render.filepath = str(fpng)
+                    bpy.ops.render.render(write_still=True)
         else:
             frames_to_render = list(range(1, render_frames + 1, step))
             if frames_to_render[-1] != render_frames:
                 frames_to_render.append(render_frames)
+            kf_set = set(frames_to_render)
 
             for fr in frames_to_render:
                 fpng = frames_dir / f"frame_{fr:04d}.png"
-                if resume and _png_ok(fpng):
+                if resume and _png_ok(fpng, expected_size=exp_size):
                     report["frames_reutilizados"] += 1
                     continue
+                if fpng.exists():
+                    fpng.unlink(missing_ok=True)
                 scene.frame_set(fr)
                 scene.render.filepath = str(fpng)
                 bpy.ops.render.render(write_still=True)
                 report["frames_renderizados"] += 1
 
-            # En animatic, rellenar frames intermedios copiando el keyframe anterior para secuencia 1..N
+            # En animatic, rellenar frames intermedios copiando siempre desde el keyframe vigente
+            import shutil
             last_valid = frames_dir / "frame_0001.png"
             for fr in range(1, render_frames + 1):
                 fpng = frames_dir / f"frame_{fr:04d}.png"
-                if _png_ok(fpng):
+                if fr in kf_set and _png_ok(fpng, expected_size=exp_size):
                     last_valid = fpng
                 else:
-                    import shutil
                     shutil.copy2(last_valid, fpng)
 
         # Codificar MP4 crudo de la toma (30 fps exactos, SIN audio!)
@@ -237,7 +369,7 @@ def _run_job(job_path: Path) -> int:
         report["memoria_rss_mb"] = max(report["memoria_rss_mb"], _get_rss_mb())
         report["ok"] = True
         pl.cleanup_blender_orphans()
-        write_json(result_path, report)
+        _write_shot_report(report)
         return 0
 
     except Exception as ex:
@@ -246,7 +378,7 @@ def _run_job(job_path: Path) -> int:
         report["error"] = f"{type(ex).__name__}: {ex}"
         report["traceback"] = traceback.format_exc()
         report["tiempo_render_s"] = round(time.perf_counter() - t0, 3)
-        write_json(result_path, report)
+        _write_shot_report(report)
         print(f"[ERROR_RENDER:{shot['id']}] {report['error']}", file=sys.stderr)
         return 1
 

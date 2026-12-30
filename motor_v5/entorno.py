@@ -5,6 +5,7 @@ Evita depender de una ruta absoluta fija de Windows y soporta nombres con espaci
 
 from __future__ import annotations
 
+import ast
 import hashlib
 import json
 import os
@@ -154,29 +155,308 @@ def sha256_json(obj: Any) -> str:
     return hashlib.sha256(raw).hexdigest()
 
 
-def compute_engine_fingerprint() -> str:
-    """Huella determinista de las versiones/archivos clave del motor para invalidacion segura de cache."""
+def sha256_file(path: str | Path) -> str:
+    """Calcula SHA-256 real del contenido de un archivo en disco (lectura por bloques)."""
     h = hashlib.sha256()
-    watched = [
-        MOTOR_DIR / "compilador_guion.py",
-        MOTOR_DIR / "planificador_timeline.py",
-        MOTOR_DIR / "posicionamiento_automatico.py",
-        MOTOR_DIR / "constructor_escenas.py",
-        MOTOR_DIR / "director_actuacion.py",
-        MOTOR_DIR / "director_fotografia.py",
-        MOTOR_DIR / "ejecutor_efectos.py",
-        MOTOR_DIR / "ejecutor_render.py",
-        PERSONAJES_DIR / "rig_vivo.py",
-        PERSONAJES_DIR / "biblioteca_actuacion.py",
-        PERSONAJES_DIR / "escenarios_v4.py",
-        PERSONAJES_DIR / "interiores_modulares.py",
-        PERSONAJES_DIR / "estilos_narrativos.py",
-        PERSONAJES_DIR / "vestuario_v4.py",
-        PERSONAJES_DIR / "props_v4.py",
-        PERSONAJES_DIR / "validar_camaras.py",
-    ]
-    for fp in watched:
-        if fp.exists():
-            st = fp.stat()
-            h.update(f"{fp.name}:{st.st_size}:{int(st.st_mtime)}|".encode("utf-8"))
+    with Path(path).open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 16), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+_AST_IMPORT_CACHE: dict[tuple[str, int, int], list[Path]] = {}
+
+# Mapa canonico de personajes -> modulo constructor visual directo (conforme a personajes/estudio_showcase.py)
+_LINEUP_CHARS = frozenset({"ElBrian", "ElKevin", "DonaLety", "Mama", "ElGuero", "ElMike", "LaChayo", "LaValeria"})
+_NUEVOS5_CHARS = frozenset({"DonChepe", "TioBeto", "AbueLupita", "ElSanti", "LaYuli", "Tyson_Pitbull", "Princesa_Chihuahua"})
+_NUEVOS7_CHARS = frozenset({"DonRicardo", "Ximena", "DonTono", "DonaMeche", "MaestraVero", "TioRafa", "SenoraPatricia"})
+_SATIRICOS10_CHARS = frozenset({
+    "LicTrujillo", "ElMaster", "DonaConchita", "OficialRamirez", "BrandonFitness",
+    "DonEustaquio", "DonaCubetas", "ElLicenciado", "ElRegio", "ElNomadaDigital",
+})
+_HOMELESS_CHARS = frozenset({"DonBeto", "ElFlaco", "ElChuy", "ElGuicho"})
+_PERROS_GATOS_CHARS = frozenset({"ElMicho", "LaManchitas", "ElSolovino", "ElPrieto"})
+_ALL_ANIMALS = frozenset({"Tyson_Pitbull", "Princesa_Chihuahua", "ElMicho", "LaManchitas", "ElSolovino", "ElPrieto"})
+
+_ALL_CHAR_BUILDER_FILES = (
+    PERSONAJES_DIR / "build_lineup.py",
+    PERSONAJES_DIR / "build_nuevos_5.py",
+    PERSONAJES_DIR / "build_nuevos_7_canon.py",
+    PERSONAJES_DIR / "build_satiricos_10.py",
+    PERSONAJES_DIR / "build_homeless_barrio.py",
+    PERSONAJES_DIR / "build_perros_y_gatos.py",
+)
+
+_CORE_MOTOR_FILES = (
+    MOTOR_DIR / "__init__.py",
+    MOTOR_DIR / "entorno.py",
+    MOTOR_DIR / "compilador_guion.py",
+    MOTOR_DIR / "planificador_timeline.py",
+    MOTOR_DIR / "posicionamiento_automatico.py",
+    MOTOR_DIR / "gestor_continuidad.py",
+    MOTOR_DIR / "gestor_cache.py",
+    MOTOR_DIR / "constructor_escenas.py",
+    MOTOR_DIR / "director_actuacion.py",
+    MOTOR_DIR / "director_fotografia.py",
+    MOTOR_DIR / "ejecutor_efectos.py",
+    MOTOR_DIR / "ejecutor_render.py",
+    MOTOR_DIR / "ensamblador_episodio.py",
+    MOTOR_DIR / "registro_recursos.py",
+    MOTOR_DIR / "director_automatico.py",
+)
+
+_CORE_SHARED_VISUAL_FILES = (
+    PERSONAJES_DIR / "rig_vivo.py",
+    PERSONAJES_DIR / "biblioteca_actuacion.py",
+    PERSONAJES_DIR / "personalidades.py",
+    PERSONAJES_DIR / "camaras_preset.py",
+    PERSONAJES_DIR / "camaras_especiales.py",
+    PERSONAJES_DIR / "validar_camaras.py",
+    PERSONAJES_DIR / "escena_produccion.py",
+    PERSONAJES_DIR / "estilos_narrativos.py",
+    PERSONAJES_DIR / "produccion_larga.py",
+    PERSONAJES_DIR / "compositor_mx.py",
+    PERSONAJES_DIR / "lookdev_mx.py",
+    PERSONAJES_DIR / "estudio_showcase.py",
+    PROJECT_ROOT / "PERSONALIDADES_PERSONAJES.json",
+    PROJECT_ROOT / "estilos.json",
+)
+
+
+def _local_module_index() -> dict[str, Path]:
+    idx: dict[str, Path] = {}
+    for folder, prefix in ((MOTOR_DIR, "motor_v5"), (PERSONAJES_DIR, "personajes")):
+        if folder.exists():
+            for p in folder.glob("*.py"):
+                idx[p.stem] = p
+                idx[f"{prefix}.{p.stem}"] = p
+    return idx
+
+
+def _direct_local_imports(path: Path, mod_index: dict[str, Path]) -> list[Path]:
+    if not path.exists() or not path.is_file():
+        return []
+    st = path.stat()
+    ckey = (str(path.resolve()), int(st.st_mtime_ns), int(st.st_size))
+    cached = _AST_IMPORT_CACHE.get(ckey)
+    if cached is not None:
+        return cached
+    found: set[Path] = set()
+    try:
+        tree = ast.parse(path.read_text(encoding="utf-8", errors="replace"))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for alias in node.names:
+                    n = alias.name
+                    if n in mod_index:
+                        found.add(mod_index[n])
+                    elif n.split(".")[0] in mod_index:
+                        found.add(mod_index[n.split(".")[0]])
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                n = node.module
+                if n in mod_index:
+                    found.add(mod_index[n])
+                elif n.split(".")[0] in mod_index:
+                    found.add(mod_index[n.split(".")[0]])
+    except SyntaxError:
+        pass
+    res = sorted(found, key=lambda p: to_relative_posix(p))
+    _AST_IMPORT_CACHE[ckey] = res
+    return res
+
+
+def _collect_transitive_deps(roots: list[Path], stop_expansion: set[Path] | None = None) -> list[Path]:
+    """Recorre dependencias locales transitivas (.py en motor_v5/ y personajes/) de forma determinista."""
+    mod_index = _local_module_index()
+    stop_res = {p.resolve() for p in (stop_expansion or set())}
+    seen: set[Path] = set()
+    stack = [p.resolve() for p in roots if p.exists() and p.is_file()]
+    while stack:
+        cur = stack.pop()
+        if cur in seen:
+            continue
+        seen.add(cur)
+        if cur in stop_res:
+            continue
+        if cur.suffix.lower() == ".py":
+            for dep in _direct_local_imports(cur, mod_index):
+                dr = dep.resolve()
+                if dr not in seen:
+                    stack.append(dr)
+    return sorted(seen, key=lambda p: to_relative_posix(p))
+
+
+def _rotulos_assets() -> list[Path]:
+    rdir = PERSONAJES_DIR / "rotulos"
+    if not rdir.exists():
+        return []
+    return sorted((p for p in rdir.rglob("*") if p.is_file()), key=lambda p: to_relative_posix(p))
+
+
+def _hash_watched_files(files: list[Path]) -> str:
+    unique = sorted({p.resolve() for p in files if p.exists() and p.is_file()}, key=lambda p: to_relative_posix(p))
+    h = hashlib.sha256()
+    for fp in unique:
+        h.update(f"{to_relative_posix(fp)}:{sha256_file(fp)}|".encode("utf-8"))
     return h.hexdigest()[:16]
+
+
+def listar_dependencias_toma(
+    shot: dict[str, Any],
+    cont_toma: dict[str, Any] | None = None,
+    mode: str | None = None,
+    extra_files: list[Path] | None = None,
+) -> list[Path]:
+    """
+    Resuelve la lista exacta de dependencias de codigo y recursos visuales que afectan a `shot`.
+    Incluye nucleo compartido del motor + SOLO los constructores de personajes, escenario,
+    vestuario, props, vehiculos, gags y efectos realmente empleados por la toma, de modo que
+    cambiar una dependencia visual invalide la toma afectada sin perder reutilizacion independiente.
+    """
+    # `estudio_showcase.py` y `constructor_escenas.py` actuan como despachadores: incluimos su propio
+    # codigo en el nucleo pero resolvemos los constructores de personaje/escenario selectivamente!
+    stop_dispatchers = {
+        (PERSONAJES_DIR / "estudio_showcase.py").resolve(),
+        (MOTOR_DIR / "constructor_escenas.py").resolve(),
+        (MOTOR_DIR / "director_automatico.py").resolve(),
+        (MOTOR_DIR / "ejecutor_render.py").resolve(),
+        (MOTOR_DIR / "ejecutor_efectos.py").resolve(),
+    }
+    selected: list[Path] = list(_CORE_MOTOR_FILES) + list(_CORE_SHARED_VISUAL_FILES)
+
+    # 1. Dependencias selectivas por personaje / animal / incidental
+    char_roots: list[Path] = []
+    for ch in shot.get("personajes", []):
+        cid = ch.get("id") if isinstance(ch, dict) else str(ch)
+        ent = ch.get("entidad") if isinstance(ch, dict) else None
+        if ent == "animal" or cid in _ALL_ANIMALS:
+            char_roots.append(PERSONAJES_DIR / "rig_animal.py")
+        if ent == "incidental" or (isinstance(cid, str) and cid.startswith("Inc_")):
+            char_roots.append(PERSONAJES_DIR / "generador_incidentales.py")
+        elif cid in _LINEUP_CHARS:
+            char_roots.append(PERSONAJES_DIR / "build_lineup.py")
+        elif cid in _NUEVOS5_CHARS:
+            char_roots.append(PERSONAJES_DIR / "build_nuevos_5.py")
+        elif cid in _NUEVOS7_CHARS:
+            char_roots.append(PERSONAJES_DIR / "build_nuevos_7_canon.py")
+        elif cid in _SATIRICOS10_CHARS:
+            char_roots.append(PERSONAJES_DIR / "build_satiricos_10.py")
+        elif cid in _HOMELESS_CHARS:
+            char_roots.append(PERSONAJES_DIR / "build_homeless_barrio.py")
+        elif cid in _PERROS_GATOS_CHARS:
+            char_roots.append(PERSONAJES_DIR / "build_perros_y_gatos.py")
+        else:
+            # Fail-safe para cualquier personaje nuevo no clasificado
+            char_roots.extend(_ALL_CHAR_BUILDER_FILES)
+            char_roots.append(PERSONAJES_DIR / "generador_incidentales.py")
+            char_roots.append(PERSONAJES_DIR / "rig_animal.py")
+
+    selected.extend(_collect_transitive_deps(char_roots, stop_expansion=stop_dispatchers))
+
+    # 2. Dependencias selectivas por escenario
+    esc_id = shot.get("escenario", "")
+    subtipo = "escenario_v4"
+    try:
+        from motor_v5.registro_recursos import get_registro
+        subtipo = get_registro().categoria("escenarios").get(esc_id, {}).get("subtipo", "escenario_v4")
+    except Exception:
+        if esc_id == "ESTUDIO_NEUTRO":
+            subtipo = "estudio_neutro"
+        elif str(esc_id).startswith("COLONIA_"):
+            subtipo = "colonia_zone"
+        elif str(esc_id).startswith("interior_"):
+            subtipo = "interior_modular"
+        elif str(esc_id).startswith("mente_"):
+            subtipo = "mente_interior"
+
+    esc_roots: list[Path] = []
+    if subtipo == "colonia_zone":
+        esc_roots.extend([PERSONAJES_DIR / "colonia_cdmx_v3.py", PERSONAJES_DIR / "ambiente_modular.py"])
+        selected.extend(_rotulos_assets())
+    elif subtipo == "colonia_overlay":
+        esc_roots.extend([
+            PERSONAJES_DIR / "colonia_cdmx_v3.py",
+            PERSONAJES_DIR / "escenarios_v4.py",
+            PERSONAJES_DIR / "ambiente_modular.py",
+        ])
+        selected.extend(_rotulos_assets())
+    elif subtipo == "interior_modular":
+        esc_roots.extend([PERSONAJES_DIR / "interiores_modulares.py", PERSONAJES_DIR / "ambiente_modular.py"])
+    elif subtipo == "mente_interior":
+        esc_roots.append(PERSONAJES_DIR / "mundo_interior.py")
+    elif subtipo == "estudio_neutro":
+        esc_roots.append(PERSONAJES_DIR / "estudio_showcase.py")
+    else:
+        esc_roots.extend([PERSONAJES_DIR / "escenarios_v4.py", PERSONAJES_DIR / "ambiente_modular.py"])
+    selected.extend(_collect_transitive_deps(esc_roots, stop_expansion=stop_dispatchers))
+
+    # 3. Dependencias opcionales activas en esta toma (vestuario, props, vehiculos, gags, efectos, estilo, transiciones)
+    opt_roots: list[Path] = []
+    vest_map = (cont_toma or {}).get("vestuarios_efectivos") or shot.get("vestuario") or {}
+    if any(v and v != "base" for v in vest_map.values()):
+        opt_roots.extend([PERSONAJES_DIR / "variantes_ropa.py", PERSONAJES_DIR / "vestuario_v4.py"])
+        selected.append(PROJECT_ROOT / "CATALOGO_VESTUARIO.json")
+
+    props_eff = (cont_toma or {}).get("props_efectivos_inicio") or shot.get("props") or []
+    if props_eff or shot.get("transferencias_props"):
+        opt_roots.append(PERSONAJES_DIR / "props_v4.py")
+    if shot.get("vehiculos"):
+        opt_roots.append(PERSONAJES_DIR / "transporte_v4.py")
+    if shot.get("gags") or shot.get("gags_fondo"):
+        opt_roots.append(PERSONAJES_DIR / "gags_fondo.py")
+    if shot.get("efectos") or shot.get("efectos_comedia"):
+        opt_roots.extend([PERSONAJES_DIR / "fx_comedia.py", PERSONAJES_DIR / "fx_narrativos.py"])
+    if shot.get("cuarta_pared"):
+        opt_roots.append(PERSONAJES_DIR / "cuarta_pared.py")
+    if shot.get("hud") or shot.get("overlays"):
+        opt_roots.append(PERSONAJES_DIR / "hud_comedia.py")
+    if shot.get("satira_grafica") or (shot.get("estilo") and shot.get("estilo") != "REALIDAD"):
+        opt_roots.extend([
+            PERSONAJES_DIR / "satira_grafica.py",
+            PERSONAJES_DIR / "universos_temporales.py",
+            PERSONAJES_DIR / "cutaways_comedia.py",
+        ])
+    if (
+        (shot.get("transicion_entrada") and shot.get("transicion_entrada") != "corte_directo")
+        or (shot.get("transicion_salida") and shot.get("transicion_salida") != "corte_directo")
+    ):
+        opt_roots.append(PERSONAJES_DIR / "transiciones_narrativas.py")
+
+    selected.extend(_collect_transitive_deps(opt_roots, stop_expansion=stop_dispatchers))
+
+    if extra_files:
+        selected.extend(extra_files)
+    return sorted({p.resolve() for p in selected if p.exists() and p.is_file()}, key=lambda p: to_relative_posix(p))
+
+
+def compute_shot_engine_fingerprint(
+    shot: dict[str, Any],
+    cont_toma: dict[str, Any] | None = None,
+    mode: str | None = None,
+    extra_files: list[Path] | None = None,
+) -> str:
+    """Calcula la huella SHA-256 determinista acotada a las dependencias reales de `shot`."""
+    deps = listar_dependencias_toma(shot, cont_toma=cont_toma, mode=mode, extra_files=extra_files)
+    return _hash_watched_files(deps)
+
+
+def compute_engine_fingerprint(extra_files: list[Path] | None = None) -> str:
+    """
+    Huella determinista global por contenido SHA-256 real sobre el cierre transitivo completo
+    de los modulos de ejecucion del motor, constructores visuales de personajes/escenarios,
+    datos base y activos de rotulos. Evita colisiones por tamano/mtime y dependencias omitidas.
+    """
+    runtime_closure = _collect_transitive_deps([
+        MOTOR_DIR / "director_automatico.py",
+        MOTOR_DIR / "ejecutor_render.py",
+        PERSONAJES_DIR / "estudio_showcase.py",
+    ])
+    watched: list[Path] = list(runtime_closure) + list(_CORE_MOTOR_FILES) + list(_ALL_CHAR_BUILDER_FILES) + [
+        PROJECT_ROOT / "PERSONALIDADES_PERSONAJES.json",
+        PROJECT_ROOT / "CATALOGO_VESTUARIO.json",
+        PROJECT_ROOT / "estilos.json",
+        PROJECT_ROOT / "RECURSOS_GUIONISTA_V5.json",
+    ] + _rotulos_assets()
+    if extra_files:
+        watched.extend(extra_files)
+    return _hash_watched_files(watched)
