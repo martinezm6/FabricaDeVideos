@@ -1,0 +1,3 @@
+{
+  "orden": "LAB-4002. Only return compact JSON, no markdown, no tools or files. Build a fictional inventory with exactly keys items and total. items is the sorted ascending array of integers 24,6,13. total is their sum. Correct the incorrect total from e01. Recalculate independently."
+}

@@ -1,0 +1,15 @@
+{
+  "e": "e02",
+  "formato": "bloque JSON",
+  "sha": "cd05b277fa6421cd5ecfd2612f7745cce34ae9bac011f8e6e84f8f679fc46a26",
+  "autor": "Codex CLI",
+  "estado": "VERIFICADA",
+  "motivo": "All required items are sorted ascending, and the total is correct.",
+  "uso": {
+    "input_tokens": 12570,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 38,
+    "reasoning_output_tokens": 0
+  }
+}

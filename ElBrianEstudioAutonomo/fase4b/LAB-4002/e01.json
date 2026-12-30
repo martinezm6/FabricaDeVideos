@@ -1,0 +1,7 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 18268,
+  "salida": 325,
+  "contenido": "{\"items\":[6,13,24],\"total\":0}",
+  "sha": "b34231647eec0e3bd0e5a4771dc4d60b0538edc3cc4c1471f30790b6c4c70b79"
+}

@@ -1,0 +1,15 @@
+{
+  "e": "e01",
+  "formato": "JSON",
+  "sha": "b34231647eec0e3bd0e5a4771dc4d60b0538edc3cc4c1471f30790b6c4c70b79",
+  "autor": "Codex CLI",
+  "estado": "REABIERTA",
+  "motivo": "Items are correctly sorted, but the total is 0 instead of 43.",
+  "uso": {
+    "input_tokens": 12576,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 41,
+    "reasoning_output_tokens": 0
+  }
+}
