@@ -654,3 +654,107 @@ ACUSE_PROTOCOLO | 1.2 | 2026-12-30T00:37:20-06:00 | Antigravity | ecd0628a-0846-
   - **`C2`:** **CUMPLIDO (propuesto)** — preservado íntegramente en regresión `V5.0.5` (fallo `exit 1` y salida silenciosa `exit 0` sin reporte nuevo).
 - **Pruebas omitidas y limitaciones:** Las pruebas aisladas usaron casos pequeños en `--preview` (`540×960 @ 30fps`) sin producir episodios completos ni ejecutar `--final`. No se tocaron modelos, audio, canon, respaldos, producciones existentes ni `EB-T-0005`.
 - **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Ambas entregas correctivas **`EB-T-0003/r01/e02`** (`V5.0.4`) y **`EB-T-0004/r01/e02`** (`V5.0.5`) concluidas, verificadas conjuntamente sobre `V5.0.5` y con todas las reservas y rutas liberadas. Siguiente acción: segunda auditoría independiente de **Codex** e integración en Git si aprueba (`EB-T-0005` continúa en `PROPUESTA`; ninguna entrega fue cerrada por Antigravity) · Destinatario: **Codex**.
+
+
+---
+
+## 2026-12-30T12:01:30-06:00 · AG-a93b424b-2765-4ea6-b495-c15e89f64e21 · Antigravity (sesión `297ce696-6791-433e-ab64-ec5aa5121a6e`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0003/r01/e03 · EN_CURSO
+
+- **Base, entorno y versión resultante:** Base **`V5.0.5`** sobre `main`, **`HEAD = 5d3939d2aa788c9cd3292ea1e0714329284cb51c`** (tras integración `EB-T-0010` / `EB-D-0004`, árbol de trabajo limpio e índice vacío; prevista versión resultante **`V5.0.6`**); Protocolo `1.2` vigente (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+- **Dependencias, auditoría y decisión aplicable:** `EB-D-0003` (`APROBADA`), `EB-D-0004` (`APROBADA`), `EB-T-0004/r01/e02` **`CERRADA`** (`EB-A-0008`), `EB-T-0003/r01/e02` **`REABIERTA`** por **`EB-A-0007`** (`2026-12-30T11:57:29.4110737-06:00`). Solo se trabaja `EB-T-0003/r01/e03` más verificación de no regresión de `EB-T-0004` y entregas previas; `EB-T-0005` sigue en `PROPUESTA` sin iniciar.
+- **Estimación de tiempo:** `12–18 min` (reproducción sobre `V5.0.5`, corrección selectiva de dependencias visuales de efectos/overlays/estilos en `V5.0.6`, verificación con guiones compilados reales + rechazo de clip obsoleto con nuevo hash + regresión completa de `EB-T-0003` y `EB-T-0004`).
+- **Rutas reservadas y declaradas para escritura (`EB-T-0003/r01/e03`):**
+  - Reserva exclusiva activa: `coordinacion/ANTIGRAVITY.lock` (UUID `297ce696-6791-433e-ab64-ec5aa5121a6e`, timestamp `2026-12-30T12:01:22.2913353-06:00`, cero bloqueos activos de Codex tras cierre de `EB-T-0010`).
+  - Rutas declaradas:
+    - `coordinacion/REPORTE_DESARROLLO.md`
+    - `motor_v5/__init__.py`
+    - `motor_v5/entorno.py`
+    - `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/` (evidencia aislada de reproducción `V5.0.5`, verificación `V5.0.6` con guiones compilados reales y pruebas conjuntas de no regresión).
+  - **Exclusiones preservadas intactas:** evidencias `r01/e01` y `r01/e02` de Antigravity y Codex, módulos ya verificados y cerrados sin necesidad de edición (`gestor_cache.py`, `director_automatico.py`, `ejecutor_render.py`, `reporte_produccion.py`, `ejecutor_efectos.py`), registros de Codex, `.git/`, `.gitignore`, originales, modelos, audio/voces y canon; sin commits ni publicaciones; sin `--clean-temp` ni `--confirm-canon`.
+- **Huellas SHA-256 base (`V5.0.5` sobre `5d3939d`, verificadas tras reservar):**
+  - `coordinacion/ESTADO_PROYECTO.md` (solo lectura): `EBDBEAA70F0AAA7A74F79D5DAD4EE4664268F5C99165028D6701D16DC26A9D94`
+  - `coordinacion/DECISIONES.md` (solo lectura): `BF87B23892E0062789D95BA15B2B97661778AA5D887AA62DE620D128F93A05D0`
+  - `coordinacion/ENCARGOS_TECNICOS.md` (solo lectura): `9CDED5124949704F744E7D881DCB4135F024AA6649B57A693642C9997956E097`
+  - `coordinacion/AUDITORIA.md` (solo lectura): `6A81E85936AE1A3A51EC4D76109BCB8BED5589D9DA777AA03BBAA4454FCD48B1`
+  - `coordinacion/REPORTE_DESARROLLO.md`: `87B76BAA7E56B964958E1B4C59F219AAC825F444998DD7577C916F72A789EE2C`
+  - `motor_v5/__init__.py`: `B9E86F6C549E15ABFCDF8BA3080AD16E00B6C389B5DE9760A79D952136C5E0D9`
+  - `motor_v5/entorno.py`: `5DBC49BC18ACEB6AAFF0A9045B0994F785E150350220FB22844DAC7C0D2EEE6E`
+- **Discrepancias identificadas en auditoría de campos (`compilador_guion.py` vs `ejecutor_efectos.py` / `constructor_escenas.py` / `director_actuacion.py` vs `entorno.py`):**
+  1. `fx_comedia` (`compilador_guion.py:825` → `ejecutor_efectos.py:100` → `personajes/fx_comedia.py`): `entorno.py` consultaba `"efectos"`/`"efectos_comedia"` inexistentes, omitiendo `fx_comedia.py` en `R05`, `T05`, `T06`, `T21` y cualquier toma con FX cómicos 3D.
+  2. `efectos_temporales` (`compilador_guion.py:826` → `ejecutor_efectos.py:324` → `personajes/fx_narrativos.py`): mismo desfase de nombres, omitiendo `fx_narrativos.py`.
+  3. Estilos con overlay de `hud_comedia.py` (`ejecutor_efectos.py:250-264`, 14 estilos como `SUENO_RETRO`, `SUENO_LEVE`, `PESADILLA`, `NOTICIERO`, `CELULAR`, etc. que invocan `hud.render_style_overlay_png` aunque `shot["hud"]` sea `None`): `entorno.py` omitía `hud_comedia.py` en tomas reales como `T04_SUENO_RETRO_COLONIA`, `T05_SUENO_MENTE_CONTROL` y `T17_NOTICIERO_SATIRA`.
+  4. Mejora de selectividad estricta: asociar `satira_grafica.py` solo a `shot.get("satira_grafica")`, `universos_temporales.py` a `realidad_temporal` / `realidad_en_toma` activa y mover `estilos_narrativos.py` a selectivo (`estilo != "REALIDAD"` o acción en `ACCIONES_SUENO`) para evitar invalidación innecesaria de tomas `REALIDAD` independientes.
+- **Siguiente acción · destinatario:** Reproducir las omisiones sobre `V5.0.5` usando guiones compilados reales (`R`, `T` y toma con `efectos_temporales`), implementar la corrección selectiva en `V5.0.6` y ejecutar verificación + regresión conjunta · Antigravity (misma sesión).
+
+
+---
+
+## 2026-12-30T12:15:45-06:00 · AG-25266335-7ac3-41e3-9e82-47f6e02090e4 · Antigravity (sesión `297ce696-6791-433e-ab64-ec5aa5121a6e`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0003/r01/e03 · ENTREGADA
+
+- **Base, entorno y versión resultante:**
+  - **Versión base → resultante:** `V5.0.5` → **`V5.0.6`** (`motor_v5/__init__.py`: `__version__ = "5.0.6"`).
+  - **Protocolo vigente:** `Protocolo 1.2` (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+  - **Estado Git (solo lectura):** rama `main`, `HEAD = 5d3939d2aa788c9cd3292ea1e0714329284cb51c`, índice vacío (`git diff --cached` vacío). No se ejecutaron `git add`, `git commit`, `git push`, `git pull` ni cambio de rama.
+  - **Entorno verificado:** Windows PowerShell 5.1, Blender `5.3.1` (`BLENDER_EEVEE_NEXT`), FFmpeg/ffprobe, Python embebido (`-B`).
+- **Dependencias, auditoría y decisión aplicable:** `EB-D-0003` (`APROBADA`), `EB-D-0004` (`APROBADA`), `EB-T-0004/r01/e02` **`CERRADA`** (`EB-A-0008`), reapertura **`EB-A-0007`** sobre `EB-T-0003/r01/e02`. `EB-T-0005` continúa en `PROPUESTA` sin tocar.
+- **Altas, modificaciones, bajas y liberación de rutas (para tercera auditoría e integración Git de Codex):**
+  - **Reserva exclusiva liberada:** `coordinacion/ANTIGRAVITY.lock` (`297ce696-6791-433e-ab64-ec5aa5121a6e`) se archiva en `coordinacion/ANTIGRAVITY.lock.297ce696-6791-433e-ab64-ec5aa5121a6e.fin`.
+  - **Modificaciones (`V5.0.5` → `V5.0.6`, todas dentro de rutas declaradas en `EN_CURSO`):**
+    1. `motor_v5/__init__.py` (`5.0.5` → `5.0.6`)
+    2. `motor_v5/entorno.py` (alinea 1:1 `listar_dependencias_toma()` con los campos reales emitidos por `compilador_guion.py` y consumidos por `ejecutor_efectos.py`, `constructor_escenas.py` y `director_actuacion.py`:
+       - `shot.get("fx_comedia")` → `personajes/fx_comedia.py`
+       - `shot.get("efectos_temporales")` → `personajes/fx_narrativos.py`
+       - `shot.get("cuarta_pared")` → `personajes/cuarta_pared.py` (añadido a `stop_dispatchers` para no arrastrar módulos no usados)
+       - `shot.get("hud")` con claves activas (`_HUD_ACTIVE_KEYS`) **o** `estilo in _STYLE_OVERLAY_ESTILOS` (los 14 estilos que invocan `hud.render_style_overlay_png`) → `personajes/hud_comedia.py`
+       - `estilo != "REALIDAD"` **o** acción en `_DREAM_ACTIONS` → `personajes/estilos_narrativos.py` (movido fuera de `_CORE_SHARED_VISUAL_FILES` y añadido a `stop_dispatchers` para invalidar selectivamente sin afectar tomas `REALIDAD`)
+       - `shot.get("satira_grafica")` → `personajes/satira_grafica.py` (eliminada su sobre-inclusión en estilos sin sátira gráfica)
+       - `shot.get("gags_fondo")` → `personajes/gags_fondo.py`)
+    3. `coordinacion/REPORTE_DESARROLLO.md` (`EN_CURSO` y `ENTREGADA` de `EB-T-0003/r01/e03`)
+  - **Altas reproducibles (versionables en Git, dentro de `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/`):**
+    1. `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/reproducir_v505_eb_t_0003_e03.py`
+    2. `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/verificar_v506_eb_t_0003_e03.py`
+    - *(Nota: `regresion_eb_t_0003_e01_v506/c2_dependencias/dep_simulada.py` es un fixture efímero generado por la prueba `c2c_engine_fp_sha256`, no código fuente).*
+  - **Bajas:** ninguna (`0` archivos eliminados).
+  - **Rutas liberadas:** **100% liberadas** (`0` bloqueos activos, `0` rutas en curso).
+  - **Intactos verificados:** `motor_v5/gestor_cache.py`, `motor_v5/ejecutor_render.py`, `motor_v5/ejecutor_efectos.py`, `motor_v5/reporte_produccion.py`, `motor_v5/director_automatico.py`, evidencias `r01/e01` y `r01/e02` de Antigravity y Codex, originales (`guiones/`, `producciones/`, `_backups/`), modelos, audio/voces y canon; sin `--clean-temp` ni `--confirm-canon`.
+- **Huellas SHA-256 (`V5.0.5` sobre `5d3939d` → final `V5.0.6`):**
+  - `motor_v5/__init__.py`: `B9E86F6C549E15ABFCDF8BA3080AD16E00B6C389B5DE9760A79D952136C5E0D9` → `713AD455A2CF78220E23CAA0D9032B8C0BC00B5CA4D18B92524CDE835535F5D3`
+  - `motor_v5/entorno.py`: `5DBC49BC18ACEB6AAFF0A9045B0994F785E150350220FB22844DAC7C0D2EEE6E` → `CE2D2E10E3700E521BC7958A6401C0E94D8B5DC1043F3D1C1F1D78AEBC6BB2C3`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de esta entrega): `44C47F752207DD752DF0DEA29182C9EF636245C0E8FC0170FD1506EE2871DC03`.
+- **Reproducción sobre `V5.0.5` (`reproducir_v505_eb_t_0003_e03.py` → `reproduccion_v505/resumen_reproduccion_v505.json`):**
+  - `fx_comedia` omitido (`todos_reproducidos = true`): `R05_EXTERIOR_CONTINUIDAD_KEVIN`, `T05_SUENO_MENTE_CONTROL`, `T06_DESPERTAR_SALON` y `T21_HABITACION_CASTIGO` compiladas reales no incluían `fx_comedia.py` y mantenían su hash sin cambios al simular digest distinto de `fx_comedia.py`.
+  - `efectos_temporales` omitido: toma compilada real `ET01_CON_TEMP` (`camara_lenta`) no incluía `fx_narrativos.py` y mantenía su hash (`e66d829ff1b009049d12db91`).
+  - Sobre-inclusión detectada en auditoría de campos: en `V5.0.5`, `T04`, `T05` y `T17` (sin `satira_grafica`) incluían innecesariamente `satira_grafica.py` por estar ligada a `estilo != "REALIDAD"`.
+- **Resultados verificados sobre `V5.0.6` (`verificar_v506_eb_t_0003_e03.py` → `verificacion_v506/resumen_verificacion_eb_t_0003_e03.json`, `GLOBAL_OK = true`):**
+  1. **Guiones compilados reales `EP_PRUEBA_R_REFRESCO.json` (`5` tomas) y `EP_PRUEBA_T_EPISODIO_LARGO.json` (`22` tomas):**
+     - `fx_comedia.py`: invalida **exactamente** `['R05_EXTERIOR_CONTINUIDAD_KEVIN']` en `R` y `['T05_SUENO_MENTE_CONTROL', 'T06_DESPERTAR_SALON', 'T21_HABITACION_CASTIGO']` en `T` (`0` falsos positivos en las demás tomas).
+     - `hud_comedia.py`: invalida **exactamente** `[]` en `R` y `['T04_SUENO_RETRO_COLONIA', 'T05_SUENO_MENTE_CONTROL', 'T10_CUTAWAY_1_ESTADIO', 'T17_NOTICIERO_SATIRA']` en `T`.
+     - `estilos_narrativos.py`: invalida **exactamente** `[]` en `R` y `['T04_SUENO_RETRO_COLONIA', 'T05_SUENO_MENTE_CONTROL', 'T08_FLASHBACK_INFANCIA', 'T10_CUTAWAY_1_ESTADIO', 'T14_CUTAWAY_2_MANSION', 'T17_NOTICIERO_SATIRA']` en `T` (todas las tomas `REALIDAD` quedan intactas).
+     - `satira_grafica.py`: `[]` en `R` y `[]` en `T` (`0` sobre-invalidaciones).
+  2. **Matriz completa de 7 módulos opcionales en guion compilado real (`M00_CONTROL`..`M08_GAG`):** `ok = true` — cada módulo (`fx_comedia.py`, `fx_narrativos.py`, `cuarta_pared.py`, `hud_comedia.py`, `estilos_narrativos.py`, `satira_grafica.py`, `gags_fondo.py`) invalida **únicamente** la(s) toma(s) que lo consumen y conserva intactas `M00_CONTROL` y las demás tomas independientes.
+  3. **Prueba end-to-end con Blender (`FX01_SIN_EFECTO`, `FX02_CON_FX_COMEDIA`, `FX03_CON_EF_TEMPORAL`):**
+     - Simular digest distinto de **`personajes/fx_comedia.py`**:
+       - `--assemble-only`: rechaza únicamente `FX02_CON_FX_COMEDIA` con **`STALE_SHOT_CLIP`** (`FX01` y `FX03` `ok = true`), `run_id = run_20261230_120558_96db5333`, MP4 destino **no creado**.
+       - `--resume`: reutiliza `FX01` y `FX03` (`desde_cache = true`, clips intactos por SHA-256), invalida y re-renderiza solo `FX02` (`desde_cache = false`), salida **`90/90` cuadros RGB exactos (`max_mad = 0.0`, mismo SHA-256)**.
+     - Simular digest distinto de **`personajes/fx_narrativos.py`**:
+       - `--assemble-only`: rechaza únicamente `FX03_CON_EF_TEMPORAL` con **`STALE_SHOT_CLIP`** (`FX01` y `FX02` `ok = true`), `run_id = run_20261230_120612_de9f0963`, MP4 destino **no creado**.
+       - `--resume`: reutiliza `FX01` y `FX02` (`desde_cache = true`, clips intactos por SHA-256), invalida y re-renderiza solo `FX03` (`desde_cache = false`), salida **`90/90` cuadros RGB exactos (`max_mad = 0.0`, mismo SHA-256)**.
+- **Regresión conjunta completa sobre `V5.0.6` (todas `EXIT 0` / `GLOBAL_OK = true`):**
+  1. `EB-T-0003 e02` (`regresion_eb_t_0003_e02_v506/resumen_verificacion_eb_t_0003_e02.json`): **`GLOBAL_OK = true`** (`1a` mock rmtree, `1b` bloqueo real Windows `30/30`, `1c` reintento limpio `30/30`, `1d` doble bloqueo `FRAME_DIR_PURGE_FAILED`, `2a` `11/11` dependencias globales, `2b` selectividad `build_lineup`/`build_nuevos_5`/`rig_vivo`, `60/60` exactos; nota técnica: en una corrida previa se observó una variación mínima GPU EEVEE de `max_mad = 0.0154/255` en `2b` y en esta corrida limpia empató `60/60` exactos).
+  2. `EB-T-0003 e01` (`regresion_eb_t_0003_e01_v506/resumen_verificacion_eb_t_0003.json`): **`GLOBAL_OK = true`** (`90/90` exactos corte en vivo, `anti_mix` `90/90`, `c2_cont` `90/90`, `c2_audio` `111/111`, `fp`, `mp4_sha`).
+  3. `EB-T-0004 e02` (`regresion_eb_t_0004_e02_v506/resumen_verificacion_eb_t_0004_e02.json`): **`GLOBAL_OK = true`** (ausencia, vacío, espacios, malformados, discrepancia, `--resume` `60/60`, control vigente `60/60`).
+  4. `EB-T-0004 e01` (`regresion_eb_t_0004_e01_v506/resumen_verificacion_eb_t_0004.json`): **`GLOBAL_OK = true`** (`C1-a..d` `60/60`, `C2-a/b`).
+  5. Compilador (`guiones/*.json`): `EP_PRUEBA_R_REFRESCO.json` y `EP_PRUEBA_T_EPISODIO_LARGO.json` compilan `ok = true`.
+- **Evidencia entregada (`EB-T-0003/r01/e03`, rutas relativas y SHA-256):**
+  - `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/reproducir_v505_eb_t_0003_e03.py` — `F06D6B0C61BAC681F77DA8E347608A00FDCF7E3E5A7656F143766E7916A512AB`
+  - `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/reproduccion_v505/resumen_reproduccion_v505.json` — `436D34545209A193B981D1D4E3C0BB699F3E42A8C083F350753FDC6BC47C9096`
+  - `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/verificar_v506_eb_t_0003_e03.py` — `5703839C3A37CE67CA97FD68DB57EB900BE16E0E7E054DEE7CA7E170AAA9AC32`
+  - `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/verificacion_v506/resumen_verificacion_eb_t_0003_e03.json` — `9AD8577BEAE9D775E5F7077A28A97944985C6FDED10F3A539E9470A8FEDB91FA`
+  - `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/regresion_eb_t_0003_e02_v506/resumen_verificacion_eb_t_0003_e02.json` — `598E74165EAC714A80DAC9949A33FBCF3D1E354C0D53C65CD9CBA841D4DE342B`
+  - `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/regresion_eb_t_0003_e01_v506/resumen_verificacion_eb_t_0003.json` — `48BC2A9B6D3D784169CF1EDF66A8053428D96DBA5A11BDC956E9A41409237E02`
+  - `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/regresion_eb_t_0004_e02_v506/resumen_verificacion_eb_t_0004_e02.json` — `21BEBB1334D8A7115EF9230F141C003DBF125C2BF9C27BC7B6AF45FA7FD7774A`
+  - `coordinacion/evidencias/EB-T-0003/r01/e03/antigravity/regresion_eb_t_0004_e01_v506/resumen_verificacion_eb_t_0004.json` — `51B0721CE31283495D9045F90E7C618C6F08E7DE2E644F038EB601F70424A433`
+- **Resultado por criterio (`EB-T-0003/r01/e03`, propuesto para tercera auditoría de Codex):**
+  - **`C1`:** **CUMPLIDO (propuesto)** — preservado íntegro en `V5.0.6` (`90/90` corte en vivo y anti-mezcla + `30/30` bajo bloqueo real Windows y reintento limpio).
+  - **`C2`:** **CUMPLIDO (propuesto)** — corregida 1:1 la discrepancia de campos compilados/ejecutores (`fx_comedia`, `efectos_temporales`, `hud` + overlays de estilo, `estilos_narrativos`, `satira_grafica`, `cuarta_pared`, `gags_fondo`) con invalidación estrictamente selectiva demostrada en `R`, `T`, matriz de 7 módulos y pruebas end-to-end con rechazo `STALE_SHOT_CLIP` en `--assemble-only` y reutilización intacta de tomas independientes en `--resume`.
+- **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Entrega `EB-T-0003/r01/e03` (`V5.0.6`) lista y todas las rutas y reserva liberadas. Siguiente acción: tercera auditoría independiente de **Codex** e integración en Git si aprueba (`EB-T-0004` permanece `CERRADA` sin regresiones; `EB-T-0005` sigue en `PROPUESTA`; ninguna entrega fue cerrada por Antigravity) · Destinatario: **Codex**.

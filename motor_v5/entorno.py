@@ -213,7 +213,6 @@ _CORE_SHARED_VISUAL_FILES = (
     PERSONAJES_DIR / "camaras_especiales.py",
     PERSONAJES_DIR / "validar_camaras.py",
     PERSONAJES_DIR / "escena_produccion.py",
-    PERSONAJES_DIR / "estilos_narrativos.py",
     PERSONAJES_DIR / "produccion_larga.py",
     PERSONAJES_DIR / "compositor_mx.py",
     PERSONAJES_DIR / "lookdev_mx.py",
@@ -221,6 +220,22 @@ _CORE_SHARED_VISUAL_FILES = (
     PROJECT_ROOT / "PERSONALIDADES_PERSONAJES.json",
     PROJECT_ROOT / "estilos.json",
 )
+
+# Estilos que ejecutan `hud_comedia.render_style_overlay_png` en `motor_v5/ejecutor_efectos.py`
+_STYLE_OVERLAY_ESTILOS = frozenset({
+    "SUENO_LEVE", "SUENO_RETRO", "SUENO_RETRO_EXTREMO", "PESADILLA", "RECUERDO_INCIERTO",
+    "IMAGINACION_CUADERNO", "COMIC", "VIDEOJUEGO_RETRO", "CAMARA_SEGURIDAD",
+    "CELULAR", "VIDEO_CASERO", "DOCUMENTAL", "NOTICIERO", "TRANSMISION_DEPORTIVA",
+})
+
+# Claves activas de `shot["hud"]` consumidas por `motor_v5/ejecutor_efectos.py`
+_HUD_ACTIVE_KEYS = ("stats", "mission", "inventory", "achievement", "phone", "minimap")
+
+# Acciones de logica de suenos que invocan `estilos_narrativos.py` en `motor_v5/director_actuacion.py`
+_DREAM_ACTIONS = frozenset({
+    "CORRER_SIN_AVANZAR", "DESLIZARSE_SIN_CAMINAR", "FLOTAR_GRAVEDAD_BAJA",
+    "SALTO_GRAVEDAD_REDUCIDA", "CAMINAR_EN_EL_AIRE", "CALLE_INTERMINABLE",
+})
 
 
 def _local_module_index() -> dict[str, Path]:
@@ -313,10 +328,13 @@ def listar_dependencias_toma(
     vestuario, props, vehiculos, gags y efectos realmente empleados por la toma, de modo que
     cambiar una dependencia visual invalide la toma afectada sin perder reutilizacion independiente.
     """
-    # `estudio_showcase.py` y `constructor_escenas.py` actuan como despachadores: incluimos su propio
-    # codigo en el nucleo pero resolvemos los constructores de personaje/escenario selectivamente!
+    # `estudio_showcase.py`, `cuarta_pared.py`, `estilos_narrativos.py` y los orquestadores de
+    # `motor_v5/` importan despachadores amplios a nivel de modulo: incluimos el archivo propio
+    # sin expandir sus imports hacia constructores o efectos no usados por esta toma.
     stop_dispatchers = {
         (PERSONAJES_DIR / "estudio_showcase.py").resolve(),
+        (PERSONAJES_DIR / "cuarta_pared.py").resolve(),
+        (PERSONAJES_DIR / "estilos_narrativos.py").resolve(),
         (MOTOR_DIR / "constructor_escenas.py").resolve(),
         (MOTOR_DIR / "director_automatico.py").resolve(),
         (MOTOR_DIR / "ejecutor_render.py").resolve(),
@@ -390,7 +408,8 @@ def listar_dependencias_toma(
         esc_roots.extend([PERSONAJES_DIR / "escenarios_v4.py", PERSONAJES_DIR / "ambiente_modular.py"])
     selected.extend(_collect_transitive_deps(esc_roots, stop_expansion=stop_dispatchers))
 
-    # 3. Dependencias opcionales activas en esta toma (vestuario, props, vehiculos, gags, efectos, estilo, transiciones)
+    # 3. Dependencias opcionales activas en esta toma (alineadas 1:1 con campos reales de
+    #    compilador_guion.py y consumidores en constructor_escenas / director_actuacion / ejecutor_efectos)
     opt_roots: list[Path] = []
     vest_map = (cont_toma or {}).get("vestuarios_efectivos") or shot.get("vestuario") or {}
     if any(v and v != "base" for v in vest_map.values()):
@@ -402,20 +421,40 @@ def listar_dependencias_toma(
         opt_roots.append(PERSONAJES_DIR / "props_v4.py")
     if shot.get("vehiculos"):
         opt_roots.append(PERSONAJES_DIR / "transporte_v4.py")
-    if shot.get("gags") or shot.get("gags_fondo"):
+    if shot.get("gags_fondo"):
         opt_roots.append(PERSONAJES_DIR / "gags_fondo.py")
-    if shot.get("efectos") or shot.get("efectos_comedia"):
-        opt_roots.extend([PERSONAJES_DIR / "fx_comedia.py", PERSONAJES_DIR / "fx_narrativos.py"])
+
+    # Efectos comicos 3D (`fx_comedia` -> `ejecutor_efectos.py:100` -> `personajes/fx_comedia.py`)
+    if shot.get("fx_comedia"):
+        opt_roots.append(PERSONAJES_DIR / "fx_comedia.py")
+
+    # Efectos temporales en postproceso (`efectos_temporales` -> `ejecutor_efectos.py:324` -> `personajes/fx_narrativos.py`)
+    if shot.get("efectos_temporales"):
+        opt_roots.append(PERSONAJES_DIR / "fx_narrativos.py")
+
+    # Efectos de cuarta pared 3D / senalar UI (`cuarta_pared` -> `ejecutor_efectos.py:165` y `director_actuacion.py:345`)
     if shot.get("cuarta_pared"):
         opt_roots.append(PERSONAJES_DIR / "cuarta_pared.py")
-    if shot.get("hud") or shot.get("overlays"):
+
+    # HUD comico y overlays de estilo (`shot["hud"]` o los 14 estilos con `render_style_overlay_png`)
+    estilo = str(shot.get("estilo") or "REALIDAD")
+    hud_spec = shot.get("hud")
+    has_hud = isinstance(hud_spec, dict) and any(hud_spec.get(k) for k in _HUD_ACTIVE_KEYS)
+    if has_hud or (estilo in _STYLE_OVERLAY_ESTILOS):
         opt_roots.append(PERSONAJES_DIR / "hud_comedia.py")
-    if shot.get("satira_grafica") or (shot.get("estilo") and shot.get("estilo") != "REALIDAD"):
-        opt_roots.extend([
-            PERSONAJES_DIR / "satira_grafica.py",
-            PERSONAJES_DIR / "universos_temporales.py",
-            PERSONAJES_DIR / "cutaways_comedia.py",
-        ])
+
+    # Estilos narrativos 3D o acciones de logica de suenos (`estilos_narrativos.py`)
+    has_dream_action = any(
+        isinstance(acc, dict) and acc.get("accion") in _DREAM_ACTIONS
+        for acc in shot.get("acciones", [])
+    )
+    if estilo != "REALIDAD" or has_dream_action:
+        opt_roots.append(PERSONAJES_DIR / "estilos_narrativos.py")
+
+    # Satira grafica 2D y lonas 3D (`satira_grafica` -> `constructor_escenas.py:372` y `ejecutor_efectos.py:299`)
+    if shot.get("satira_grafica"):
+        opt_roots.append(PERSONAJES_DIR / "satira_grafica.py")
+
     if (
         (shot.get("transicion_entrada") and shot.get("transicion_entrada") != "corte_directo")
         or (shot.get("transicion_salida") and shot.get("transicion_salida") != "corte_directo")
