@@ -43,3 +43,6 @@ En el siguiente corte indica fecha, responsable, versiones, IDs abiertos y cerra
 
 ## 2026-12-30T00:20:18.3033654-06:00 · Codex · EB-T-0008/r01/e01
 Protocolo 1.1 sobre main ee8f759. Codex integra y verifica cada commit. Antigravity debe releer la sección Git al retomar y entregar rutas con huellas. EB-T-0003 sigue separado. Sin cambios de canon ni cierres técnicos. Pendiente revisión de Manuel y publicación del protocolo.
+
+## 2026-12-30T00:28:48.5637071-06:00 · Codex · EB-T-0009/r01/e01 · Protocolo 1.2
+Codex registró su acuse en ENCARGOS_TECNICOS.md. Antigravity pendiente al corte. Al retomar, leer y acusar en REPORTE_DESARROLLO.md antes de continuar EB-T-0003. Codex cotejará ambos registros antes de integrar entregas ajenas. Sin cambios de canon ni cierres técnicos.

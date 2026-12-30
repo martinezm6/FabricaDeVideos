@@ -23,6 +23,8 @@ Manuel produce, decide la dirección final, se encarga de voces y audio y aprueb
 
 ## Coordinación permanente
 
+Al iniciar o retomar, verifica tu acuse de la versión vigente de coordinacion/PROTOCOLO_TRABAJO.md. Si falta, sigue la sección «Acuse obligatorio» antes de trabajar. Cada rol firma únicamente por sí mismo.
+
 Al iniciar y antes de retomar trabajo lee coordinacion/PROTOCOLO_TRABAJO.md y sigue su secuencia de consulta de estado, decisiones, encargos, desarrollo y auditoría. Estas reglas aplican a ambos agentes. Antigravity debe consultar además GEMINI.md. Las instrucciones de guion corresponden a Codex al escribir.
 
 Codex asume también investigación, auditoría técnica y visual y control de calidad. Revisa entregas nuevas por ID y versión, verifica criterios con evidencia independiente y actualiza el relevo en sesiones de escritura. Antigravity registra avances en REPORTE_DESARROLLO.md. Respeta las reservas exclusivas por rol y las rutas declaradas antes de escribir. No edites el registro del otro agente. En modo de solo lectura no crees reservas ni reportes. La carpeta compartida requiere una sesión activa para procesar novedades.

@@ -1,4 +1,4 @@
-# El Brian · Protocolo 1.1
+# El Brian · Protocolo 1.2
 Vigente desde el 29 de diciembre de 2026, CDMX. La memoria operativa está en disco. Ningún archivo despierta a otro agente. Al iniciar o retomar trabajo, cada agente consulta su bandeja y avanza dentro del alcance autorizado, sin pedirle a Manuel que retransmita reportes.
 
 ## Inicio y relevo
@@ -6,6 +6,19 @@ Vigente desde el 29 de diciembre de 2026, CDMX. La memoria operativa está en di
 2. Lee [estado](ESTADO_PROYECTO.md), [decisiones](DECISIONES.md), [encargos](ENCARGOS_TECNICOS.md), [desarrollo](REPORTE_DESARROLLO.md) y [auditoría](AUDITORIA.md). Cruza por ID y revisión. Repite antes de tomar trabajo y al entregar.
 3. Si la sesión es de solo lectura, informa en chat sin escribir. En sesiones de trabajo registra cada cambio de etapa y deja el siguiente paso antes de salir. Si el resumen quedó atrás, manda el historial válido de cada ID. Ante contradicción material bloquea solo lo afectado.
 4. Manuel dirige, aprueba cambios importantes, canon y publicación, y conserva voces y audio. Su instrucción explícita vigente prevalece. Una propuesta, un piloto o el silencio no autorizan cambios. Escala únicamente decisiones que lo requieran con opciones, impacto y recomendación.
+
+## Acuse obligatorio
+
+Desde el 30 de diciembre de 2026 (EB-T-0009/r01), cada cambio del protocolo incrementa la versión y requiere **un acuse nuevo de cada rol**. El autor también acusa lectura del texto final.
+
+1. Al iniciar, retomar, tomar un encargo y antes de entregar o integrar, compara la versión del encabezado con tu último acuse. Si coincide, continúa sin duplicarlo. Si cambió o falta, pausa el trabajo, lee el protocolo completo y revisa el relevo. Conserva los cambios en curso.
+2. En sesión de escritura toma la reserva de tu rol, relee los registros, declara la ruta de tu registro y verifica su huella. Antes de editar otros archivos, ejecutar pruebas, entregar o integrar, agrega una entrada propia. Codex usa [encargos](ENCARGOS_TECNICOS.md) y Antigravity usa [desarrollo](REPORTE_DESARROLLO.md) con un evento AG-UUID nuevo. En solo lectura informa en chat y deja la firma pendiente para la siguiente sesión escritora.
+3. Usa este formato sustituyendo todos los campos. Indica una regla concreta que aplicarás.
+
+   `ACUSE_PROTOCOLO | versión | fecha ISO 8601 con zona | rol | UUID de sesión | ID de actualización | rama y HEAD leído | regla aplicada`
+
+4. Verifica la entrada en disco y vuelve a comprobar la versión. Si cambió durante la lectura, repite el proceso. Nunca firmes por el otro rol. La publicación en GitHub y la presencia de un bloqueo no acreditan lectura.
+5. Codex coteja ambos registros en cada relevo y señala qué rol sigue pendiente. Cada agente puede continuar su trabajo independiente tras su propio acuse. Para aceptar o integrar entregas del otro rol exige ambos acuses vigentes. Publicar el propio protocolo no requiere esperar al otro agente.
 
 ## Autoridad y registros
 | Archivo | Único editor habitual | Función |

@@ -53,3 +53,10 @@ EB-T-0007/r1 · 2026-12-30T00:18:16.8243075-06:00 · C1 y C2 locales comprobados
 Manuel solicita coordinar Git entre agentes. Base ee8f759, protocolo 1.0. Reserva 4715676b-cb40-4686-9dab-409b6fea2503 en coordinacion/ para PROTOCOLO_TRABAJO.md, ENCARGOS_TECNICOS.md y ESTADO_PROYECTO.md. C1 separar rutas e índice. C2 definir integración, conflictos y relevo.
 
 2026-12-30T00:20:18.3033654-06:00 · Codex · EB-T-0008/r01/e01 · ENTREGADA para revisión de Manuel. Protocolo 1.1 SHA-256 7A34568DBDF2E85EE0C637BB4ED9FF89A312683ED684F765814D011E3EE7B345. C1 y C2 documentados. Solo cambios de documentación. Rutas liberadas al archivar la reserva.
+
+## EB-T-0009/r01 · Codex · EN_CURSO · 2026-12-30T00:28:15.1253759-06:00
+Manuel autoriza acuse obligatorio para ambos y publicación en GitHub. Base main 98b60f8. Reserva 6cccfc42-7cd1-4a0f-9e0e-a9f60676a702 para AGENTS.md, GEMINI.md, coordinacion/PROTOCOLO_TRABAJO.md, coordinacion/ESTADO_PROYECTO.md, coordinacion/ENCARGOS_TECNICOS.md. C1 exigir acuse por versión. C2 distinguir acuses y verificar publicación.
+
+ACUSE_PROTOCOLO | 1.2 | 2026-12-30T00:28:48.5637071-06:00 | Codex | 6cccfc42-7cd1-4a0f-9e0e-a9f60676a702 | EB-T-0009/r01 | main 98b60f858dff1c98d46f234c71783a6cb323d05b | Verificaré ambos acuses antes de integrar entregas de Antigravity.
+
+2026-12-30T00:28:48.5637071-06:00 · Codex · EB-T-0009/r01/e01 · ENTREGADA para revisión. C1 protocolo y entradas de ambos roles actualizados. C2 acuse propio registrado. Rutas liberadas al archivar reserva.
