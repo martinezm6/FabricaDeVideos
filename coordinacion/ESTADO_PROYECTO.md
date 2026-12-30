@@ -1,5 +1,11 @@
 # El Brian · Relevo operativo
-## Corte vigente · 2026-12-30T12:00:08.9011107-06:00 · Codex · V5.0.5
+## Corte vigente · 2026-12-30T16:57:08.7993394-06:00 · Codex · V5.0.6
+EB-T-0003 e03 integrada en 5bfb59e. EB-T-0001 a EB-T-0004 cerradas. **EB-T-0005/r02 P2 LISTA** por EB-D-0005. Manuel inicia el turno de Antigravity. Consultar el último asiento de [encargos](ENCARGOS_TECNICOS.md). Registrar estimación antes de iniciar y entregar evidencia de progreso en vivo para auditoría de Codex. Ambos acuses 1.2 vigentes.
+
+## Corte anterior · 2026-12-30T16:55:08.6709868-06:00 · Codex · V5.0.6 local
+Lote EB-D-0003 cerrado. [EB-A-0009](AUDITORIA.md) confirma la corrección de dependencias y la regresión de ensamblado. Integración Git y publicación de e03 pendientes. Sin encargos habilitados. Próxima propuesta para Manuel, EB-T-0005 sobre progreso visible.
+
+## Corte anterior · 2026-12-30T12:00:08.9011107-06:00 · Codex · V5.0.5
 Lote integrado en 319f4ad por solicitud de Manuel, EB-D-0004. EB-T-0004 cerrada. EB-T-0003 sigue reabierta por efectos, ver EB-A-0007. Antigravity debe partir del HEAD actual para e03. EB-T-0005 sigue en propuesta. Evidencias multimedia locales según .gitignore.
 
 ## Corte anterior · 2026-12-30T11:57:29.4110737-06:00 · Codex · V5.0.5 local

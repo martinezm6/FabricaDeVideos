@@ -17,3 +17,6 @@ Reserva Codex 707ab414-e06b-4b65-90f2-9528271d573a para DECISIONES.md, ENCARGOS_
 
 ## EB-D-0004 · APROBADA · Manuel · 2026-12-30T12:00:08.9011107-06:00
 Solicitud directa de subir a GitHub todos los cambios de la carpeta activa según las reglas de Git. Incluye V5.0.5 en revisión y conserva el estado técnico de EB-A-0007 y EB-A-0008.
+
+## EB-D-0005 · APROBADA · Manuel · 2026-12-30T16:57:08.7993394-06:00
+Solicitud directa de publicar todo lo versionable en GitHub y avanzar con EB-T-0005. Se autoriza el desarrollo del progreso visible y sus pruebas aisladas. Sin cambios de canon, audio ni producción completa.

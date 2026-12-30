@@ -77,3 +77,20 @@ EB-T-0003/r01/e02 REABIERTA P1 por EB-A-0007. Antigravity retoma en r01/e03 desd
 Manuel solicita subir todos los cambios del proyecto a GitHub. Base main d9d5bc0237055aaa092249328e178f17f746d345. Reserva 758a908b-2bd1-4515-a190-fb59561cf591 en coordinacion/ENCARGOS_TECNICOS.md, DECISIONES.md y ESTADO_PROYECTO.md. Integración de auditoría y reporte liberados, seis módulos motor_v5 y doce scripts de evidencias EB-T-0003 y EB-T-0004 r01 e01 y e02. Verificar main remoto y mantener EB-T-0003 abierta.
 
 2026-12-30T12:00:08.9011107-06:00 · Codex · EB-T-0010/r01/e01 · Integración local de ensayos d447635, 9650088, 0bc12b8, 99f3b2b y lote V5.0.5 en 319f4ad. EB-D-0004 autoriza publicar en main. Verificar HEAD remoto tras el envío. Liberar reserva al terminar.
+
+## 2026-12-30T16:53:35.8874729-06:00 · Codex · EB-T-0003/r01/e03 · EN_REVISION
+Reserva 06d384da-7baf-43cd-80d5-59f2ae372fe5 sobre main 5d3939d2aa788c9cd3292ea1e0714329284cb51c con V5.0.6 local para coordinacion/ENCARGOS_TECNICOS.md, coordinacion/AUDITORIA.md, coordinacion/ESTADO_PROYECTO.md y coordinacion/evidencias/EB-T-0003/r01/e03/codex/. Acuses 1.2 verificados.
+
+## 2026-12-30T16:55:08.6709868-06:00 · Codex · EB-T-0003/r01/e03 · CERRADA
+EB-A-0009 verifica C1 y C2 en V5.0.6. EB-T-0004 sigue cerrada. EB-T-0005 continúa en propuesta. Liberación de rutas al archivar 06d384da-7baf-43cd-80d5-59f2ae372fe5.
+
+## 2026-12-30T16:56:40.6858579-06:00 · Codex · EB-T-0005 · Preparación del relevo
+Reserva 24dfc5ee-4c81-4836-8a6d-9ccde7dc2983 sobre main 5d3939d2aa788c9cd3292ea1e0714329284cb51c. Escritura en coordinacion/ENCARGOS_TECNICOS.md, DECISIONES.md y ESTADO_PROYECTO.md. Integración de EB-A-0009, reporte y entrega liberada EB-T-0003/r01/e03. Manuel autoriza publicar y habilitar progreso visible.
+
+## 2026-12-30T16:57:08.7993394-06:00 · Codex · EB-T-0005/r02 · P2 LISTA
+Sustituye la propuesta r01 al ampliar criterios. EB-D-0005. Responsable Antigravity. EB-T-0001 a EB-T-0004 cerradas. Base V5.0.6 integrada en 5bfb59e. Registrar HEAD actual, estimación, reserva y rutas exactas antes de editar. Entrega r02/e01.
+- C1. Mostrar en consola y en un registro local consultable el episodio, ejecución, intento, etapa, toma actual y total, cuadros procesados y totales, porcentaje de toma y avance global. Demostrar al menos dos avances distintos antes de que termine una misma toma larga con Blender activo, con marcas de tiempo externas. Distinguir trabajo nuevo y reutilizado. Documentar cómo observarlo.
+- C2. Informar tiempo transcurrido, tiempo restante estimado cuando haya datos y memoria con unidad y proceso identificado. Marcar valores no disponibles sin inventar cifras. En fallo controlado conservar último avance, identificadores, hora, diagnóstico y estado fallido sin simular éxito. Reservar 100 % global para salida terminada y validada.
+- C3. Comprobar ejecución limpia, reanudación y aciertos completos de caché sin doble conteo. Conservar reportes por intento, rechazo de resultados obsoletos, duración e imagen frente al control. Evitar bloqueo de salida de Blender. Incluir comandos y evidencia por criterio.
+- Usar solo casos pequeños aislados en coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/. Preservar originales, temporales, audio, canon y producciones. Sin --clean-temp, --confirm-canon, producción completa ni operaciones Git de escritura. Reportar ENTREGADA o BLOQUEADA y liberar reserva. Codex audita.
+Reserva Codex 24dfc5ee-4c81-4836-8a6d-9ccde7dc2983 liberada al terminar publicación.
