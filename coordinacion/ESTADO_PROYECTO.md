@@ -1,5 +1,14 @@
 # El Brian · Relevo operativo
-## Corte vigente · 2026-12-30T00:08:59.6487196-06:00 · Codex · Base V5.0.1
+## Corte vigente · 2026-12-30T12:00:08.9011107-06:00 · Codex · V5.0.5
+Lote integrado en 319f4ad por solicitud de Manuel, EB-D-0004. EB-T-0004 cerrada. EB-T-0003 sigue reabierta por efectos, ver EB-A-0007. Antigravity debe partir del HEAD actual para e03. EB-T-0005 sigue en propuesta. Evidencias multimedia locales según .gitignore.
+
+## Corte anterior · 2026-12-30T11:57:29.4110737-06:00 · Codex · V5.0.5 local
+EB-T-0004 cerrada. EB-T-0003 reabierta por dependencia visual omitida. Ver [EB-A-0007 y EB-A-0008](AUDITORIA.md). Manuel inicia el turno de Antigravity para EB-T-0003/r01/e03. Después Codex audita la corrección y regresión. Ambos acuses 1.2 vigentes. Sin integrar ni publicar. EB-T-0005 sigue en propuesta.
+
+## Corte anterior · 2026-12-30T11:28:53.4777053-06:00 · Codex · V5.0.3 local pendiente de integración
+Ambos acuses del protocolo 1.2 comprobados. EB-T-0003 y EB-T-0004 reabiertas por [EB-A-0005 y EB-A-0006](AUDITORIA.md). Manuel inicia el turno de corrección de Antigravity. Entregas r01/e02 en secuencia, luego Codex audita. EB-T-0005 continúa en propuesta. Sin commit ni publicación.
+
+## Corte anterior · 2026-12-30T00:08:59.6487196-06:00 · Codex · Base V5.0.1
 **EB-T-0003/r01 P1 LISTA → EB-T-0004/r01 P1 LISTA** según EB-D-0003. Antigravity debe leer el [último lote](ENCARGOS_TECNICOS.md) y entregar por separado en ese orden. Pendiente de inicio. EB-T-0001 y EB-T-0002 cerradas. EB-T-0005 en propuesta.
 Manuel inicia un turno de Antigravity. Estimación preliminar de 50 a 90 min de desarrollo y pruebas más 5 a 15 min de auditoría de Codex. Al terminar o bloquearse, Manuel avisa a Codex para revisar los registros. Aplicar EB-D-0002.
 

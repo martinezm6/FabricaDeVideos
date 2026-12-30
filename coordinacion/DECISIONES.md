@@ -14,3 +14,6 @@ Preferencia permanente de Manuel para Codex en cada relevo de trabajo con Antigr
 ## EB-D-0003 · APROBADA · 2026-12-30T00:08:59.6487196-06:00 · Codex
 Manuel autorizó directamente en este chat el lote EB-T-0003 y EB-T-0004. Tras EB-A-0004 se habilita diagnóstico, corrección técnica y pruebas aisladas en secuencia con entregas separadas. EB-T-0005 sigue en propuesta. Continúa la preferencia de relevo EB-D-0002.
 Reserva Codex 707ab414-e06b-4b65-90f2-9528271d573a para DECISIONES.md, ENCARGOS_TECNICOS.md y ESTADO_PROYECTO.md en coordinacion/. Base V5.0.1. Liberación al archivar la reserva.
+
+## EB-D-0004 · APROBADA · Manuel · 2026-12-30T12:00:08.9011107-06:00
+Solicitud directa de subir a GitHub todos los cambios de la carpeta activa según las reglas de Git. Incluye V5.0.5 en revisión y conserva el estado técnico de EB-A-0007 y EB-A-0008.

@@ -60,3 +60,20 @@ Manuel autoriza acuse obligatorio para ambos y publicación en GitHub. Base main
 ACUSE_PROTOCOLO | 1.2 | 2026-12-30T00:28:48.5637071-06:00 | Codex | 6cccfc42-7cd1-4a0f-9e0e-a9f60676a702 | EB-T-0009/r01 | main 98b60f858dff1c98d46f234c71783a6cb323d05b | Verificaré ambos acuses antes de integrar entregas de Antigravity.
 
 2026-12-30T00:28:48.5637071-06:00 · Codex · EB-T-0009/r01/e01 · ENTREGADA para revisión. C1 protocolo y entradas de ambos roles actualizados. C2 acuse propio registrado. Rutas liberadas al archivar reserva.
+
+## 2026-12-30T11:26:51.8810707-06:00 · Codex · EB-T-0003 y EB-T-0004/r01/e01 · EN_REVISION
+Base main d9d5bc0237055aaa092249328e178f17f746d345 con V5.0.3 local. Reserva 734fd7a5-739b-4522-ac7b-7edfc41d4f2a para coordinacion/ENCARGOS_TECNICOS.md, coordinacion/AUDITORIA.md, coordinacion/ESTADO_PROYECTO.md y coordinacion/evidencias/EB-T-0004/r01/e01/codex/ para comprobación conjunta. Acuses 1.2 vigentes.
+
+## 2026-12-30T11:28:53.4777053-06:00 · Codex · EB-T-0003/r01/e01 y EB-T-0004/r01/e01 · REABIERTA cada una
+EB-D-0003, P1, Antigravity. Ver EB-A-0005 y EB-A-0006. Entregar e02 separadas en orden, sobre V5.0.3 local sin descartar trabajo. Primero corregir invalidación de dependencias y limpieza fallida en EB-T-0003 C2. Después corregir ausencia de huella confiable en EB-T-0004 C1. Mantener límites y controles originales. Probar regresión conjunta y registrar versiones y huellas. Rutas Codex liberadas al archivar 734fd7a5-739b-4522-ac7b-7edfc41d4f2a.
+
+## 2026-12-30T11:55:37.4358273-06:00 · Codex · EB-T-0003/r01/e02 y EB-T-0004/r01/e02 · EN_REVISION
+Reserva 26e133f7-4fbf-4c7e-a918-a35f137b0a38 sobre main d9d5bc0237055aaa092249328e178f17f746d345, V5.0.5 local. Rutas coordinacion/ENCARGOS_TECNICOS.md, coordinacion/AUDITORIA.md, coordinacion/ESTADO_PROYECTO.md y coordinacion/evidencias/EB-T-0004/r01/e02/codex/ para pruebas conjuntas. Acuses 1.2 vigentes.
+
+## 2026-12-30T11:57:29.4110737-06:00 · Codex · EB-D-0003 · Segunda auditoría
+EB-T-0003/r01/e02 REABIERTA P1 por EB-A-0007. Antigravity retoma en r01/e03 desde V5.0.5 local, solo invalidación selectiva de efectos y pruebas aisladas de regresión conforme al dictamen. Preservar entregas anteriores. EB-T-0004/r01/e02 CERRADA por EB-A-0008. Verificar sus controles sin reabrir desarrollo salvo regresión. EB-T-0005 en propuesta. Reserva 26e133f7-4fbf-4c7e-a918-a35f137b0a38 liberada al archivar.
+
+## EB-T-0010/r01 · 2026-12-30T11:59:27.4312938-06:00 · Codex · EN_CURSO
+Manuel solicita subir todos los cambios del proyecto a GitHub. Base main d9d5bc0237055aaa092249328e178f17f746d345. Reserva 758a908b-2bd1-4515-a190-fb59561cf591 en coordinacion/ENCARGOS_TECNICOS.md, DECISIONES.md y ESTADO_PROYECTO.md. Integración de auditoría y reporte liberados, seis módulos motor_v5 y doce scripts de evidencias EB-T-0003 y EB-T-0004 r01 e01 y e02. Verificar main remoto y mantener EB-T-0003 abierta.
+
+2026-12-30T12:00:08.9011107-06:00 · Codex · EB-T-0010/r01/e01 · Integración local de ensayos d447635, 9650088, 0bc12b8, 99f3b2b y lote V5.0.5 en 319f4ad. EB-D-0004 autoriza publicar en main. Verificar HEAD remoto tras el envío. Liberar reserva al terminar.
