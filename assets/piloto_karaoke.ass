@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial Black,68,&H00FFFFFF,&H0033D6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,460,1
+Style: Gancho,Arial Black,62,&H00FFFFFF,&H0033D6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,8,70,70,290,1
+Style: CTA,Arial Black,64,&H00FFFFFF,&H0033D6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,460,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:03.50,Gancho,,0,0,0,,Cuando te crees el {\c&H33D6FF&}DUEÑO{\c&HFFFFFF&} de la cuadra
+Dialogue: 0,0:00:00.45,0:00:01.25,Karaoke,,0,0,0,,A ver, chavos,
+Dialogue: 0,0:00:01.25,0:00:02.05,Karaoke,,0,0,0,,sean {\c&H33D6FF&}HONESTOS...{\c&HFFFFFF&} ¿en
+Dialogue: 0,0:00:02.05,0:00:02.86,Karaoke,,0,0,0,,toda la {\c&H33D6FF&}COLONIA{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.86,0:00:03.66,Karaoke,,0,0,0,,hay alguien con
+Dialogue: 0,0:00:03.66,0:00:04.46,Karaoke,,0,0,0,,mejor nave que
+Dialogue: 0,0:00:04.46,0:00:05.26,Karaoke,,0,0,0,,mi {\c&H33D6FF&}MOTONETA?{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.61,0:00:06.12,Karaoke,,0,0,0,,Pues la {\c&H33D6FF&}NETA{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.12,0:00:06.63,Karaoke,,0,0,0,,no, Brian, sí
+Dialogue: 0,0:00:06.63,0:00:07.14,Karaoke,,0,0,0,,te quedó bien
+Dialogue: 0,0:00:07.14,0:00:07.65,Karaoke,,0,0,0,,{\c&H33D6FF&}CHIDA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.95,0:00:08.73,Karaoke,,0,0,0,,No manches, Brian,
+Dialogue: 0,0:00:08.73,0:00:09.51,Karaoke,,0,0,0,,date la {\c&H33D6FF&}VUELTA{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.51,0:00:10.29,Karaoke,,0,0,0,,tantito y mira
+Dialogue: 0,0:00:10.29,0:00:11.07,Karaoke,,0,0,0,,allá por la
+Dialogue: 0,0:00:11.07,0:00:11.85,Karaoke,,0,0,0,,{\c&H33D6FF&}CANCHA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.20,0:00:13.02,Karaoke,,0,0,0,,Ay, permiso, {\c&H33D6FF&}NIÑOS,{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.02,0:00:13.83,Karaoke,,0,0,0,,que voy a
+Dialogue: 0,0:00:13.83,0:00:14.65,Karaoke,,0,0,0,,sacar la {\c&H33D6FF&}CAMIONETA{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.65,0:00:15.47,Karaoke,,0,0,0,,y no me
+Dialogue: 0,0:00:15.47,0:00:16.29,Karaoke,,0,0,0,,vayan a rayar
+Dialogue: 0,0:00:16.29,0:00:17.11,Karaoke,,0,0,0,,el {\c&H33D6FF&}RIN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.51,0:00:18.87,Karaoke,,0,0,0,,Uy... esa sí
+Dialogue: 0,0:00:18.87,0:00:20.24,Karaoke,,0,0,0,,es {\c&H33D6FF&}NAVE,{\c&HFFFFFF&} güey.
+Dialogue: 0,0:00:20.49,0:00:21.26,Karaoke,,0,0,0,,Puro gasto en
+Dialogue: 0,0:00:21.26,0:00:22.02,Karaoke,,0,0,0,,{\c&H33D6FF&}GASOLINA,{\c&HFFFFFF&} compa... la
+Dialogue: 0,0:00:22.02,0:00:22.79,Karaoke,,0,0,0,,mía cabe hasta
+Dialogue: 0,0:00:22.79,0:00:23.55,Karaoke,,0,0,0,,en el {\c&H33D6FF&}CALLEJÓN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.90,0:00:24.49,Karaoke,,0,0,0,,La vida es
+Dialogue: 0,0:00:24.49,0:00:25.07,Karaoke,,0,0,0,,como el {\c&H33D6FF&}TRÁFICO{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.07,0:00:25.66,Karaoke,,0,0,0,,de la ciudad,
+Dialogue: 0,0:00:25.66,0:00:26.24,Karaoke,,0,0,0,,mijo... unos en
+Dialogue: 0,0:00:26.24,0:00:26.83,Karaoke,,0,0,0,,{\c&H33D6FF&}CAMIONETA{\c&HFFFFFF&} y otros
+Dialogue: 0,0:00:26.83,0:00:27.41,Karaoke,,0,0,0,,aquí en la
+Dialogue: 0,0:00:27.41,0:00:28.00,Karaoke,,0,0,0,,{\c&H33D6FF&}FOGATA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.45,0:00:29.21,Karaoke,,0,0,0,,Bueno... al menos
+Dialogue: 0,0:00:29.21,0:00:29.97,Karaoke,,0,0,0,,a mí no
+Dialogue: 0,0:00:29.97,0:00:30.73,Karaoke,,0,0,0,,me cobran {\c&H33D6FF&}PENSIÓN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.73,0:00:31.49,Karaoke,,0,0,0,,¿O sí?
+Dialogue: 0,0:00:30.89,0:00:32.99,CTA,,0,0,0,,¿Motoneta tuneada o {\c&H33D6FF&}ESCALADE{\c&HFFFFFF&}?

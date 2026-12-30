@@ -1,0 +1,998 @@
+[
+  {
+    "id": "L01",
+    "personaje": "BRIAN",
+    "start": 0.4,
+    "end": 3.104,
+    "words": [
+      {
+        "word": "un",
+        "start": 0.4,
+        "end": 0.54,
+        "hi": false
+      },
+      {
+        "word": "día",
+        "start": 0.54,
+        "end": 0.62,
+        "hi": false
+      },
+      {
+        "word": "tranquilo",
+        "start": 0.62,
+        "end": 1.02,
+        "hi": false
+      },
+      {
+        "word": "en",
+        "start": 1.02,
+        "end": 1.06,
+        "hi": false
+      },
+      {
+        "word": "mi",
+        "start": 1.06,
+        "end": 1.14,
+        "hi": false
+      },
+      {
+        "word": "colonia",
+        "start": 1.14,
+        "end": 1.7,
+        "hi": true
+      },
+      {
+        "word": "hasta",
+        "start": 1.7,
+        "end": 1.96,
+        "hi": false
+      },
+      {
+        "word": "que",
+        "start": 1.96,
+        "end": 2.08,
+        "hi": false
+      },
+      {
+        "word": "truenan",
+        "start": 2.08,
+        "end": 2.36,
+        "hi": false
+      },
+      {
+        "word": "transformador.",
+        "start": 2.36,
+        "end": 2.86,
+        "hi": true
+      }
+    ]
+  },
+  {
+    "id": "L02",
+    "personaje": "LETY",
+    "start": 3.554,
+    "end": 9.29,
+    "words": [
+      {
+        "word": "Se",
+        "start": 3.554,
+        "end": 3.734,
+        "hi": false
+      },
+      {
+        "word": "fue",
+        "start": 3.734,
+        "end": 3.934,
+        "hi": false
+      },
+      {
+        "word": "la",
+        "start": 3.934,
+        "end": 4.094,
+        "hi": false
+      },
+      {
+        "word": "luz,",
+        "start": 4.094,
+        "end": 4.354,
+        "hi": true
+      },
+      {
+        "word": "mijito.",
+        "start": 4.674,
+        "end": 5.134,
+        "hi": false
+      },
+      {
+        "word": "Mis",
+        "start": 6.114,
+        "end": 6.214,
+        "hi": false
+      },
+      {
+        "word": "refrescos",
+        "start": 6.214,
+        "end": 6.834,
+        "hi": true
+      },
+      {
+        "word": "se",
+        "start": 6.834,
+        "end": 6.994,
+        "hi": false
+      },
+      {
+        "word": "van",
+        "start": 6.994,
+        "end": 7.134,
+        "hi": false
+      },
+      {
+        "word": "a",
+        "start": 7.134,
+        "end": 7.214,
+        "hi": false
+      },
+      {
+        "word": "calentar,",
+        "start": 7.214,
+        "end": 7.714,
+        "hi": false
+      },
+      {
+        "word": "corran",
+        "start": 8.074,
+        "end": 8.414,
+        "hi": false
+      },
+      {
+        "word": "por",
+        "start": 8.414,
+        "end": 8.574,
+        "hi": false
+      },
+      {
+        "word": "el",
+        "start": 8.574,
+        "end": 8.694,
+        "hi": false
+      },
+      {
+        "word": "de",
+        "start": 8.694,
+        "end": 8.794,
+        "hi": false
+      },
+      {
+        "word": "la",
+        "start": 8.794,
+        "end": 8.934,
+        "hi": false
+      },
+      {
+        "word": "luz.",
+        "start": 8.934,
+        "end": 9.114,
+        "hi": true
+      }
+    ]
+  },
+  {
+    "id": "L03",
+    "personaje": "MAMA",
+    "start": 9.54,
+    "end": 14.276,
+    "words": [
+      {
+        "word": "Bueno,",
+        "start": 9.54,
+        "end": 9.76,
+        "hi": false
+      },
+      {
+        "word": "aunque",
+        "start": 10.52,
+        "end": 11.14,
+        "hi": false
+      },
+      {
+        "word": "no",
+        "start": 11.14,
+        "end": 11.44,
+        "hi": false
+      },
+      {
+        "word": "haya",
+        "start": 11.44,
+        "end": 11.64,
+        "hi": false
+      },
+      {
+        "word": "luz,",
+        "start": 11.64,
+        "end": 11.9,
+        "hi": false
+      },
+      {
+        "word": "no",
+        "start": 12.22,
+        "end": 12.44,
+        "hi": false
+      },
+      {
+        "word": "te",
+        "start": 12.44,
+        "end": 12.56,
+        "hi": false
+      },
+      {
+        "word": "escapas",
+        "start": 12.56,
+        "end": 12.98,
+        "hi": false
+      },
+      {
+        "word": "de",
+        "start": 12.98,
+        "end": 13.08,
+        "hi": false
+      },
+      {
+        "word": "ir",
+        "start": 13.08,
+        "end": 13.22,
+        "hi": false
+      },
+      {
+        "word": "por",
+        "start": 13.22,
+        "end": 13.38,
+        "hi": false
+      },
+      {
+        "word": "las",
+        "start": 13.38,
+        "end": 13.54,
+        "hi": false
+      },
+      {
+        "word": "tortillas.",
+        "start": 13.54,
+        "end": 14.02,
+        "hi": true
+      }
+    ]
+  },
+  {
+    "id": "L04",
+    "personaje": "VALERIA",
+    "start": 14.576,
+    "end": 19.098,
+    "words": [
+      {
+        "word": "¡Ay",
+        "start": 14.576,
+        "end": 14.736,
+        "hi": false
+      },
+      {
+        "word": "no!",
+        "start": 14.736,
+        "end": 14.936,
+        "hi": false
+      },
+      {
+        "word": "El",
+        "start": 15.736,
+        "end": 15.976,
+        "hi": false
+      },
+      {
+        "word": "portón",
+        "start": 15.976,
+        "end": 16.316,
+        "hi": true
+      },
+      {
+        "word": "eléctrico",
+        "start": 16.316,
+        "end": 16.816,
+        "hi": false
+      },
+      {
+        "word": "se",
+        "start": 16.816,
+        "end": 16.956,
+        "hi": false
+      },
+      {
+        "word": "trabó",
+        "start": 16.956,
+        "end": 17.316,
+        "hi": false
+      },
+      {
+        "word": "y",
+        "start": 17.316,
+        "end": 17.436,
+        "hi": false
+      },
+      {
+        "word": "sin",
+        "start": 17.436,
+        "end": 17.636,
+        "hi": false
+      },
+      {
+        "word": "wifi",
+        "start": 17.636,
+        "end": 17.856,
+        "hi": true
+      },
+      {
+        "word": "como",
+        "start": 17.856,
+        "end": 18.156,
+        "hi": false
+      },
+      {
+        "word": "subo",
+        "start": 18.156,
+        "end": 18.596,
+        "hi": false
+      },
+      {
+        "word": "mitito.",
+        "start": 18.596,
+        "end": 18.996,
+        "hi": false
+      }
+    ]
+  },
+  {
+    "id": "L05",
+    "personaje": "SANTI",
+    "start": 19.348,
+    "end": 22.097,
+    "words": [
+      {
+        "word": "Tranquila,",
+        "start": 19.348,
+        "end": 19.788,
+        "hi": false
+      },
+      {
+        "word": "vale.",
+        "start": 20.068,
+        "end": 20.208,
+        "hi": false
+      },
+      {
+        "word": "Ahorita",
+        "start": 20.428,
+        "end": 20.688,
+        "hi": false
+      },
+      {
+        "word": "lo",
+        "start": 20.688,
+        "end": 20.788,
+        "hi": false
+      },
+      {
+        "word": "inicio",
+        "start": 20.788,
+        "end": 21.068,
+        "hi": false
+      },
+      {
+        "word": "el",
+        "start": 21.068,
+        "end": 21.168,
+        "hi": false
+      },
+      {
+        "word": "modem",
+        "start": 21.168,
+        "end": 21.408,
+        "hi": false
+      },
+      {
+        "word": "con",
+        "start": 21.408,
+        "end": 21.528,
+        "hi": false
+      },
+      {
+        "word": "los",
+        "start": 21.528,
+        "end": 21.648,
+        "hi": false
+      },
+      {
+        "word": "datos.",
+        "start": 21.648,
+        "end": 21.868,
+        "hi": true
+      }
+    ]
+  },
+  {
+    "id": "L06",
+    "personaje": "GUERO",
+    "start": 22.397,
+    "end": 26.3,
+    "words": [
+      {
+        "word": "No",
+        "start": 22.397,
+        "end": 22.557,
+        "hi": false
+      },
+      {
+        "word": "manches.",
+        "start": 22.557,
+        "end": 22.977,
+        "hi": false
+      },
+      {
+        "word": "En",
+        "start": 23.457,
+        "end": 23.697,
+        "hi": false
+      },
+      {
+        "word": "el",
+        "start": 23.697,
+        "end": 23.817,
+        "hi": false
+      },
+      {
+        "word": "norte",
+        "start": 23.817,
+        "end": 24.017,
+        "hi": true
+      },
+      {
+        "word": "nunca",
+        "start": 24.017,
+        "end": 24.237,
+        "hi": false
+      },
+      {
+        "word": "se",
+        "start": 24.237,
+        "end": 24.437,
+        "hi": false
+      },
+      {
+        "word": "va",
+        "start": 24.437,
+        "end": 24.537,
+        "hi": false
+      },
+      {
+        "word": "la",
+        "start": 24.537,
+        "end": 24.637,
+        "hi": false
+      },
+      {
+        "word": "luz",
+        "start": 24.637,
+        "end": 24.757,
+        "hi": true
+      },
+      {
+        "word": "así,",
+        "start": 24.757,
+        "end": 25.037,
+        "hi": false
+      },
+      {
+        "word": "compa.",
+        "start": 25.137,
+        "end": 25.477,
+        "hi": false
+      }
+    ]
+  },
+  {
+    "id": "L07",
+    "personaje": "CHAYO",
+    "start": 26.55,
+    "end": 29.397,
+    "words": [
+      {
+        "word": "Allá,",
+        "start": 26.55,
+        "end": 26.93,
+        "hi": false
+      },
+      {
+        "word": "güero,",
+        "start": 27.19,
+        "end": 27.45,
+        "hi": true
+      },
+      {
+        "word": "mejor",
+        "start": 27.63,
+        "end": 27.89,
+        "hi": false
+      },
+      {
+        "word": "ayúdale",
+        "start": 27.89,
+        "end": 28.37,
+        "hi": true
+      },
+      {
+        "word": "al",
+        "start": 28.37,
+        "end": 28.51,
+        "hi": false
+      },
+      {
+        "word": "Señor",
+        "start": 28.51,
+        "end": 28.75,
+        "hi": false
+      },
+      {
+        "word": "de",
+        "start": 28.75,
+        "end": 28.95,
+        "hi": false
+      },
+      {
+        "word": "la",
+        "start": 28.95,
+        "end": 29.07,
+        "hi": false
+      },
+      {
+        "word": "Luz.",
+        "start": 29.07,
+        "end": 29.27,
+        "hi": false
+      }
+    ]
+  },
+  {
+    "id": "L08",
+    "personaje": "BRIAN",
+    "start": 29.697,
+    "end": 32.151,
+    "words": [
+      {
+        "word": "Tranquilos",
+        "start": 29.697,
+        "end": 30.097,
+        "hi": false
+      },
+      {
+        "word": "todos,",
+        "start": 30.097,
+        "end": 30.357,
+        "hi": false
+      },
+      {
+        "word": "yo",
+        "start": 30.637,
+        "end": 30.757,
+        "hi": false
+      },
+      {
+        "word": "ya",
+        "start": 30.757,
+        "end": 30.877,
+        "hi": false
+      },
+      {
+        "word": "le",
+        "start": 30.877,
+        "end": 30.917,
+        "hi": false
+      },
+      {
+        "word": "dije",
+        "start": 30.917,
+        "end": 31.097,
+        "hi": false
+      },
+      {
+        "word": "al",
+        "start": 31.097,
+        "end": 31.177,
+        "hi": false
+      },
+      {
+        "word": "de",
+        "start": 31.177,
+        "end": 31.237,
+        "hi": false
+      },
+      {
+        "word": "la",
+        "start": 31.237,
+        "end": 31.337,
+        "hi": false
+      },
+      {
+        "word": "luz",
+        "start": 31.337,
+        "end": 31.457,
+        "hi": false
+      },
+      {
+        "word": "que",
+        "start": 31.457,
+        "end": 31.577,
+        "hi": false
+      },
+      {
+        "word": "cabe",
+        "start": 31.577,
+        "end": 31.737,
+        "hi": false
+      },
+      {
+        "word": "jalar.",
+        "start": 31.737,
+        "end": 31.997,
+        "hi": true
+      }
+    ]
+  },
+  {
+    "id": "L09",
+    "personaje": "MIKE",
+    "start": 32.401,
+    "end": 35.743,
+    "words": [
+      {
+        "word": "No",
+        "start": 32.401,
+        "end": 32.521,
+        "hi": false
+      },
+      {
+        "word": "te",
+        "start": 32.521,
+        "end": 32.661,
+        "hi": false
+      },
+      {
+        "word": "hagas,",
+        "start": 32.661,
+        "end": 32.941,
+        "hi": false
+      },
+      {
+        "word": "Brian,",
+        "start": 32.981,
+        "end": 33.161,
+        "hi": true
+      },
+      {
+        "word": "si",
+        "start": 33.401,
+        "end": 33.481,
+        "hi": false
+      },
+      {
+        "word": "tú",
+        "start": 33.481,
+        "end": 33.621,
+        "hi": false
+      },
+      {
+        "word": "no",
+        "start": 33.621,
+        "end": 33.681,
+        "hi": false
+      },
+      {
+        "word": "más",
+        "start": 33.681,
+        "end": 33.801,
+        "hi": false
+      },
+      {
+        "word": "estabas",
+        "start": 33.801,
+        "end": 34.081,
+        "hi": false
+      },
+      {
+        "word": "viendo",
+        "start": 34.081,
+        "end": 34.221,
+        "hi": false
+      },
+      {
+        "word": "desde",
+        "start": 34.221,
+        "end": 34.401,
+        "hi": false
+      },
+      {
+        "word": "la",
+        "start": 34.401,
+        "end": 34.581,
+        "hi": false
+      },
+      {
+        "word": "banqueta.",
+        "start": 34.581,
+        "end": 34.981,
+        "hi": true
+      }
+    ]
+  },
+  {
+    "id": "L10",
+    "personaje": "DON_BETO",
+    "start": 36.093,
+    "end": 40.747,
+    "words": [
+      {
+        "word": "5",
+        "start": 36.093,
+        "end": 36.313,
+        "hi": false
+      },
+      {
+        "word": "minutos",
+        "start": 36.313,
+        "end": 36.653,
+        "hi": false
+      },
+      {
+        "word": "sin",
+        "start": 36.653,
+        "end": 36.973,
+        "hi": false
+      },
+      {
+        "word": "luz",
+        "start": 36.973,
+        "end": 37.213,
+        "hi": false
+      },
+      {
+        "word": "y",
+        "start": 37.213,
+        "end": 37.653,
+        "hi": false
+      },
+      {
+        "word": "ya",
+        "start": 37.653,
+        "end": 37.793,
+        "hi": false
+      },
+      {
+        "word": "sienten",
+        "start": 37.793,
+        "end": 38.173,
+        "hi": false
+      },
+      {
+        "word": "el",
+        "start": 38.173,
+        "end": 38.293,
+        "hi": false
+      },
+      {
+        "word": "fin",
+        "start": 38.293,
+        "end": 38.453,
+        "hi": true
+      },
+      {
+        "word": "del",
+        "start": 38.453,
+        "end": 38.613,
+        "hi": false
+      },
+      {
+        "word": "mundo.",
+        "start": 38.613,
+        "end": 38.933,
+        "hi": false
+      },
+      {
+        "word": "Aquí",
+        "start": 39.133,
+        "end": 39.293,
+        "hi": false
+      },
+      {
+        "word": "tenemos",
+        "start": 39.293,
+        "end": 39.573,
+        "hi": false
+      },
+      {
+        "word": "calefacción",
+        "start": 39.573,
+        "end": 40.133,
+        "hi": true
+      },
+      {
+        "word": "propia,",
+        "start": 40.133,
+        "end": 40.373,
+        "hi": false
+      },
+      {
+        "word": "mi",
+        "start": 40.613,
+        "end": 40.613,
+        "hi": false
+      },
+      {
+        "word": "hijo.",
+        "start": 40.613,
+        "end": 40.713,
+        "hi": false
+      }
+    ]
+  },
+  {
+    "id": "L11",
+    "personaje": "KEVIN",
+    "start": 41.197,
+    "end": 43.738,
+    "words": [
+      {
+        "word": "Ya",
+        "start": 41.197,
+        "end": 41.337,
+        "hi": false
+      },
+      {
+        "word": "volvió",
+        "start": 41.337,
+        "end": 41.597,
+        "hi": true
+      },
+      {
+        "word": "la",
+        "start": 41.597,
+        "end": 41.697,
+        "hi": false
+      },
+      {
+        "word": "luz,",
+        "start": 41.697,
+        "end": 41.877,
+        "hi": false
+      },
+      {
+        "word": "doña",
+        "start": 41.977,
+        "end": 42.077,
+        "hi": false
+      },
+      {
+        "word": "Leti.",
+        "start": 42.077,
+        "end": 42.397,
+        "hi": false
+      },
+      {
+        "word": "Se",
+        "start": 42.697,
+        "end": 42.777,
+        "hi": false
+      },
+      {
+        "word": "salvaron",
+        "start": 42.777,
+        "end": 43.157,
+        "hi": false
+      },
+      {
+        "word": "las",
+        "start": 43.157,
+        "end": 43.277,
+        "hi": false
+      },
+      {
+        "word": "cocas.",
+        "start": 43.277,
+        "end": 43.557,
+        "hi": true
+      }
+    ]
+  },
+  {
+    "id": "L12",
+    "personaje": "BRIAN",
+    "start": 44.038,
+    "end": 48.125,
+    "words": [
+      {
+        "word": "Un",
+        "start": 44.038,
+        "end": 44.158,
+        "hi": false
+      },
+      {
+        "word": "día",
+        "start": 44.158,
+        "end": 44.258,
+        "hi": false
+      },
+      {
+        "word": "normal",
+        "start": 44.258,
+        "end": 44.538,
+        "hi": false
+      },
+      {
+        "word": "en",
+        "start": 44.538,
+        "end": 44.698,
+        "hi": false
+      },
+      {
+        "word": "mi",
+        "start": 44.698,
+        "end": 44.798,
+        "hi": false
+      },
+      {
+        "word": "colonia",
+        "start": 44.798,
+        "end": 45.518,
+        "hi": true
+      },
+      {
+        "word": "ni",
+        "start": 45.518,
+        "end": 45.738,
+        "hi": false
+      },
+      {
+        "word": "en",
+        "start": 45.738,
+        "end": 45.798,
+        "hi": false
+      },
+      {
+        "word": "la",
+        "start": 45.798,
+        "end": 45.898,
+        "hi": false
+      },
+      {
+        "word": "tele",
+        "start": 45.898,
+        "end": 46.058,
+        "hi": false
+      },
+      {
+        "word": "es",
+        "start": 46.058,
+        "end": 46.238,
+        "hi": false
+      },
+      {
+        "word": "tanto",
+        "start": 46.238,
+        "end": 46.418,
+        "hi": false
+      },
+      {
+        "word": "drama.",
+        "start": 46.418,
+        "end": 46.678,
+        "hi": true
+      }
+    ]
+  }
+]

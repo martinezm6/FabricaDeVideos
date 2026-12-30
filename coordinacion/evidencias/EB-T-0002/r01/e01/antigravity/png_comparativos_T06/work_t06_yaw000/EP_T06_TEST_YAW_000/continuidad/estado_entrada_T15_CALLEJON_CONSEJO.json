@@ -1,0 +1,117 @@
+{
+  "toma_id": "T15_CALLEJON_CONSEJO",
+  "vestuarios_efectivos": {
+    "DonBeto": "base",
+    "ElBrian": "bryan_01",
+    "Tyson_Pitbull": "base"
+  },
+  "props_efectivos_inicio": [
+    {
+      "id": "cuaderno",
+      "instancia_id": "cuaderno_brian",
+      "portador": "ElBrian",
+      "slot": "hand_L",
+      "pos": null,
+      "rot": null,
+      "heredado_continuidad": true
+    },
+    {
+      "id": "bolsa_papas",
+      "instancia_id": "papas_brian",
+      "portador": "ElBrian",
+      "slot": "hand_R",
+      "pos": null,
+      "rot": null,
+      "heredado_continuidad": true
+    }
+  ],
+  "estado_entrada": {
+    "episodio_id": "EP_T06_TEST_YAW_000",
+    "escenario_actual": "COLONIA_GUADALUPANA",
+    "hora": "tarde",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {
+      "ElBrian": "bryan_01",
+      "Mama": "base",
+      "ElKevin": "kevin_01",
+      "LaChayo": "chayo_01",
+      "ElGuero": "guero_02",
+      "Ximena": "ximena_01",
+      "LaValeria": "valeria_01"
+    },
+    "posiciones": {
+      "ElBrian": "banqueta_norte_centro",
+      "Mama": "derecha",
+      "ElKevin": "cliente_mostrador_2",
+      "MaestraVero": "escritorio_maestra",
+      "LaChayo": "banqueta_norte_izq",
+      "ElMike": "izquierda",
+      "ElGuero": "izquierda",
+      "Ximena": "derecha",
+      "DonaLety": "detras_mostrador",
+      "LaValeria": "banqueta_norte_izq"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "orgullo",
+      "Mama": "reclamar",
+      "ElKevin": "aplauso_sarcastico",
+      "MaestraVero": "descubrir_mentira",
+      "LaChayo": "organizar_cooperacion",
+      "ElMike": "reclamar_penal",
+      "ElGuero": "reparar_con_cinta",
+      "Ximena": "decepcion_intelectual",
+      "DonaLety": "sospecha",
+      "LaValeria": "sonrisa_superioridad"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      },
+      "boletos_rifa": {
+        "prop_id": "boletos_rifa",
+        "portador": "LaChayo",
+        "slot": "hand_R"
+      },
+      "balon": {
+        "prop_id": "balon",
+        "portador": "ElMike",
+        "slot": "hand_R"
+      },
+      "cinta_adhesiva": {
+        "prop_id": "cinta_adhesiva",
+        "portador": "ElGuero",
+        "slot": "hand_R"
+      },
+      "libreta": {
+        "prop_id": "libreta",
+        "portador": "Ximena",
+        "slot": "hand_L"
+      },
+      "papas_brian": {
+        "prop_id": "bolsa_papas",
+        "portador": "ElBrian",
+        "slot": "hand_R"
+      },
+      "celular": {
+        "prop_id": "celular",
+        "portador": "LaValeria",
+        "slot": "hand_R"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [
+      "GAG_09_DONA_CUBETAS"
+    ],
+    "relaciones_temporales": []
+  }
+}

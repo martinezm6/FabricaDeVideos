@@ -1,0 +1,130 @@
+{
+  "episodio_id": "EJEMPLO_EPISODIO_COMPLETO_V5",
+  "titulo": "El Emprendimiento del Siglo",
+  "tipo_continuidad": "CONTINUIDAD_PARCIAL",
+  "sinopsis": "Ejemplo completo V5.0 que ejercita movimientos, camaras AUTO y especiales, vestuarios v4, transferencias de props, cutaway reversible, HUD con valores extremos, satira politica, cuarta pared y transiciones contenidas.",
+  "consecuencias_permanentes": [
+    "La Chayo se queda con la caja de cooperaciones del barrio."
+  ],
+  "censura_subtitulos": "sin_censura",
+  "semilla": 500,
+  "tomas": [
+    {
+      "id": "V5_T01_PLAN_AVENIDA",
+      "duracion_segundos": 6.0,
+      "escenario": "COLONIA_CALLE_BRIAN",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": "AUTO",
+      "personajes": [
+        {"id": "ElBrian", "pos": "banqueta_norte_izq", "mirada": "ElKevin"},
+        {"id": "ElKevin", "pos": "banqueta_norte_der", "mirada": "ElBrian"},
+        {"id": "LaChayo", "pos": "banqueta_norte_centro", "mirada": "ElBrian"}
+      ],
+      "vestuario": {"ElBrian": "bryan_01", "ElKevin": "kevin_01", "LaChayo": "chayo_01"},
+      "props": [{"id": "caja_dinero", "portador": "LaChayo", "mano": "hand_L"}],
+      "gags_fondo": ["GAG_09_DONA_CUBETAS"],
+      "movimientos": [
+        {"personaje": "ElBrian", "tipo": "caminar", "de": "banqueta_norte_izq", "a": "frente_izq", "inicio_s": 0.2, "fin_s": 2.2}
+      ],
+      "acciones": [
+        {"personaje": "ElBrian", "accion": "explicar_idea", "inicio_s": 2.2, "fin_s": 6.0, "intensidad": 1.15},
+        {"personaje": "ElKevin", "accion": "desprecio_absoluto", "inicio_s": 1.5, "fin_s": 6.0},
+        {"personaje": "LaChayo", "accion": "organizar_cooperacion", "inicio_s": 3.2, "fin_s": 6.0}
+      ],
+      "dialogos": [
+        {"personaje": "ElBrian", "inicio_s": 0.5, "modo": "presumido", "texto": "Escuchen bien: vamos a vender agua de sabor premium a vecinos VIP."},
+        {"personaje": "ElKevin", "inicio_s": 3.8, "modo": "sarcasmo", "texto": "Es agua de la llave con sobre de a tres pesos."}
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_abrupto_comico"
+    },
+    {
+      "id": "V5_T02_CUTAWAY_EXITO",
+      "duracion_segundos": 5.0,
+      "escenario": "mansion_lujo",
+      "estilo": "FANTASIA_EPICA",
+      "realidad_temporal": {"accion": "aislada", "tipo": "cutaway", "nombre": "fantasia_empresario", "revertir_al_salir": true},
+      "hora": "mediodia",
+      "clima": "despejado",
+      "camara": {"tipo": "contrapicado_heroico", "objetivo": "ElBrian"},
+      "personajes": [
+        {"id": "ElBrian", "pos": "centro", "mirada": "camara"}
+      ],
+      "vestuario": {"ElBrian": "bryan_03"},
+      "props": [{"id": "billete", "portador": "ElBrian", "mano": "hand_R"}],
+      "acciones": [
+        {"personaje": "ElBrian", "accion": "presumir_dinero", "inicio_s": 0.0, "fin_s": 5.0}
+      ],
+      "hud": {
+        "stats": [
+          {"nombre": "Confianza", "valor": 240, "max": 100},
+          {"nombre": "Credibilidad de Mentira", "valor": -35, "max": 100}
+        ]
+      },
+      "dialogos": [
+        {"personaje": "ElBrian", "inicio_s": 0.5, "modo": "grito", "texto": "¡Pura mentalidad tiburón en zona sur!"}
+      ],
+      "transicion_entrada": "corte_abrupto_comico",
+      "transicion_salida": "corte_abrupto_comico"
+    },
+    {
+      "id": "V5_T03_TRUJILLO_CONFERENCIA",
+      "duracion_segundos": 6.0,
+      "escenario": "inauguracion_obra",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": "plano_medio",
+      "personajes": [
+        {"id": "LicTrujillo", "pos": "atril", "mirada": "camara"},
+        {"id": "ElBrian", "pos": "frente_izq", "mirada": "LicTrujillo"},
+        {"id": "Inc_reportero_1", "pos": "frente_der", "mirada": "LicTrujillo"}
+      ],
+      "props": [
+        {"id": "carpeta", "portador": "LicTrujillo", "mano": "hand_L"},
+        {"id": "microfono", "portador": "Inc_reportero_1", "mano": "hand_R"}
+      ],
+      "acciones": [
+        {"personaje": "LicTrujillo", "accion": "discurso_politico", "inicio_s": 0.0, "fin_s": 4.0},
+        {"personaje": "LicTrujillo", "accion": "posar_foto_politico", "inicio_s": 4.0, "fin_s": 6.0},
+        {"personaje": "ElBrian", "accion": "confusion", "inicio_s": 1.5, "fin_s": 6.0}
+      ],
+      "dialogos": [
+        {"personaje": "LicTrujillo", "inicio_s": 0.4, "modo": "normal", "texto": "Hoy declaramos el puesto de aguas como obra estratégica de la alcaldía."}
+      ],
+      "transicion_entrada": "corte_abrupto_comico",
+      "transicion_salida": "barrido_lateral"
+    },
+    {
+      "id": "V5_T04_REMATE_TIENDA",
+      "duracion_segundos": 6.0,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "atardecer",
+      "clima": "despejado",
+      "camara": "mostrador_dos",
+      "personajes": [
+        {"id": "DonaLety", "pos": "detras_mostrador", "mirada": "ElBrian"},
+        {"id": "ElBrian", "pos": "cliente_mostrador_1", "mirada": "DonaLety"},
+        {"id": "ElKevin", "pos": "cliente_mostrador_2", "mirada": "DonaLety"}
+      ],
+      "vestuario": {"ElBrian": "base"},
+      "props": [{"id": "libreta", "portador": "DonaLety", "mano": "hand_L"}],
+      "fx_comedia": [{"tipo": "gota_sudor", "personaje": "ElBrian", "inicio_s": 3.2, "fin_s": 6.0}],
+      "ritmo_comico": "silencio_post_remate",
+      "acciones": [
+        {"personaje": "DonaLety", "accion": "descubrir_mentira", "inicio_s": 0.0, "fin_s": 3.2},
+        {"personaje": "ElBrian", "accion": "camara_post_estupidez", "inicio_s": 3.2, "fin_s": 6.0},
+        {"personaje": "ElKevin", "accion": "aplauso_sarcastico", "inicio_s": 3.4, "fin_s": 6.0}
+      ],
+      "dialogos": [
+        {"personaje": "DonaLety", "inicio_s": 0.4, "modo": "normal", "texto": "Primero págame los sobres de saborizante que me sacaste fiados."},
+        {"personaje": "ElBrian", "inicio_s": 3.8, "modo": "susurro", "texto": "Eso se clasifica como deuda pública, Doña Lety."}
+      ],
+      "transicion_entrada": "barrido_lateral",
+      "transicion_salida": "corte_directo"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "toma_id": "T20_REGRESO_CASA_MAMA",
+  "restauro_realidad_al_salir": false,
+  "estado_fin_toma": {
+    "episodio_id": "EP_T06_TEST_YAW_314",
+    "escenario_actual": "interior_casa_brian_sala_cocina",
+    "hora": "noche",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {
+      "ElBrian": "base",
+      "Mama": "base",
+      "ElKevin": "kevin_01",
+      "LaChayo": "chayo_01",
+      "ElGuero": "guero_02",
+      "Ximena": "ximena_01",
+      "LaValeria": "valeria_01"
+    },
+    "posiciones": {
+      "ElBrian": "izquierda",
+      "Mama": "derecha",
+      "ElKevin": "derecha",
+      "MaestraVero": "escritorio_maestra",
+      "LaChayo": "banqueta_norte_izq",
+      "ElMike": "izquierda",
+      "ElGuero": "izquierda",
+      "Ximena": "derecha",
+      "DonaLety": "detras_mostrador",
+      "LaValeria": "banqueta_norte_izq",
+      "DonBeto": "izquierda",
+      "Tyson_Pitbull": "derecha",
+      "LicTrujillo": "centro",
+      "Inc_reportero_1": "frente_der",
+      "ElSanti": "izquierda"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "inventar_excusa",
+      "Mama": "descubrir_mentira",
+      "ElKevin": "dudar_explicacion",
+      "MaestraVero": "descubrir_mentira",
+      "LaChayo": "organizar_cooperacion",
+      "ElMike": "reclamar_penal",
+      "ElGuero": "reparar_con_cinta",
+      "Ximena": "decepcion_intelectual",
+      "DonaLety": "sospecha",
+      "LaValeria": "sonrisa_superioridad",
+      "DonBeto": "explicacion_absurda",
+      "Tyson_Pitbull": "inclinar_cabeza",
+      "LicTrujillo": "sonrisa_falsa",
+      "ElSanti": "mostrar_preocupacion"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      },
+      "boletos_rifa": {
+        "prop_id": "boletos_rifa",
+        "portador": "LaChayo",
+        "slot": "hand_R"
+      },
+      "balon": {
+        "prop_id": "balon",
+        "portador": "ElMike",
+        "slot": "hand_R"
+      },
+      "cinta_adhesiva": {
+        "prop_id": "cinta_adhesiva",
+        "portador": "ElGuero",
+        "slot": "hand_R"
+      },
+      "libreta": {
+        "prop_id": "libreta",
+        "portador": "Ximena",
+        "slot": "hand_L"
+      },
+      "celular": {
+        "prop_id": "celular",
+        "portador": "ElSanti",
+        "slot": "hand_R"
+      },
+      "carpeta": {
+        "prop_id": "carpeta",
+        "portador": "LicTrujillo",
+        "slot": "hand_L"
+      },
+      "microfono": {
+        "prop_id": "microfono",
+        "portador": "Inc_reportero_1",
+        "slot": "hand_R"
+      },
+      "taco": {
+        "prop_id": "taco",
+        "portador": "ElBrian",
+        "slot": "hand_R"
+      },
+      "refresco": {
+        "prop_id": "refresco",
+        "portador": "ElKevin",
+        "slot": "hand_R"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [
+      "GAG_09_DONA_CUBETAS"
+    ],
+    "relaciones_temporales": []
+  },
+  "estado_salida_para_siguiente": {
+    "episodio_id": "EP_T06_TEST_YAW_314",
+    "escenario_actual": "interior_casa_brian_sala_cocina",
+    "hora": "noche",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {
+      "ElBrian": "base",
+      "Mama": "base",
+      "ElKevin": "kevin_01",
+      "LaChayo": "chayo_01",
+      "ElGuero": "guero_02",
+      "Ximena": "ximena_01",
+      "LaValeria": "valeria_01"
+    },
+    "posiciones": {
+      "ElBrian": "izquierda",
+      "Mama": "derecha",
+      "ElKevin": "derecha",
+      "MaestraVero": "escritorio_maestra",
+      "LaChayo": "banqueta_norte_izq",
+      "ElMike": "izquierda",
+      "ElGuero": "izquierda",
+      "Ximena": "derecha",
+      "DonaLety": "detras_mostrador",
+      "LaValeria": "banqueta_norte_izq",
+      "DonBeto": "izquierda",
+      "Tyson_Pitbull": "derecha",
+      "LicTrujillo": "centro",
+      "Inc_reportero_1": "frente_der",
+      "ElSanti": "izquierda"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "inventar_excusa",
+      "Mama": "descubrir_mentira",
+      "ElKevin": "dudar_explicacion",
+      "MaestraVero": "descubrir_mentira",
+      "LaChayo": "organizar_cooperacion",
+      "ElMike": "reclamar_penal",
+      "ElGuero": "reparar_con_cinta",
+      "Ximena": "decepcion_intelectual",
+      "DonaLety": "sospecha",
+      "LaValeria": "sonrisa_superioridad",
+      "DonBeto": "explicacion_absurda",
+      "Tyson_Pitbull": "inclinar_cabeza",
+      "LicTrujillo": "sonrisa_falsa",
+      "ElSanti": "mostrar_preocupacion"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      },
+      "boletos_rifa": {
+        "prop_id": "boletos_rifa",
+        "portador": "LaChayo",
+        "slot": "hand_R"
+      },
+      "balon": {
+        "prop_id": "balon",
+        "portador": "ElMike",
+        "slot": "hand_R"
+      },
+      "cinta_adhesiva": {
+        "prop_id": "cinta_adhesiva",
+        "portador": "ElGuero",
+        "slot": "hand_R"
+      },
+      "libreta": {
+        "prop_id": "libreta",
+        "portador": "Ximena",
+        "slot": "hand_L"
+      },
+      "celular": {
+        "prop_id": "celular",
+        "portador": "ElSanti",
+        "slot": "hand_R"
+      },
+      "carpeta": {
+        "prop_id": "carpeta",
+        "portador": "LicTrujillo",
+        "slot": "hand_L"
+      },
+      "microfono": {
+        "prop_id": "microfono",
+        "portador": "Inc_reportero_1",
+        "slot": "hand_R"
+      },
+      "taco": {
+        "prop_id": "taco",
+        "portador": "ElBrian",
+        "slot": "hand_R"
+      },
+      "refresco": {
+        "prop_id": "refresco",
+        "portador": "ElKevin",
+        "slot": "hand_R"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [
+      "GAG_09_DONA_CUBETAS"
+    ],
+    "relaciones_temporales": []
+  }
+}

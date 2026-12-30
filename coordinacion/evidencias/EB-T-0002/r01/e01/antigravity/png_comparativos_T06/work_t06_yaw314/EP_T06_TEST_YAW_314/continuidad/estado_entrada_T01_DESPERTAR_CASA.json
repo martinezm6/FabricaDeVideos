@@ -1,0 +1,29 @@
+{
+  "toma_id": "T01_DESPERTAR_CASA",
+  "vestuarios_efectivos": {
+    "ElBrian": "pijama",
+    "Mama": "base"
+  },
+  "props_efectivos_inicio": [],
+  "estado_entrada": {
+    "episodio_id": "EP_T06_TEST_YAW_314",
+    "escenario_actual": null,
+    "hora": "atardecer",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {},
+    "posiciones": {},
+    "orientaciones": {},
+    "expresiones": {},
+    "props_portadores": {},
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [],
+    "relaciones_temporales": []
+  }
+}

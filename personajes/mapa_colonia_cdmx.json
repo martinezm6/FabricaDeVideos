@@ -1,0 +1,220 @@
+{
+  "colonia": "Colonia San Judas del Sur (Alcaldía Iztapalapa / Sur-Oriente CDMX)",
+  "vialidades": {
+    "avenida_principal": {
+      "nombre": "AV. INSURGENTES DEL SUR",
+      "orientacion": "Este-Oeste",
+      "rango_x": [-48.0, 54.0],
+      "arroyo_y": [2.0, 12.6],
+      "camellon_y": [7.0, 7.6],
+      "banqueta_sur_y": [-2.4, 2.0],
+      "banqueta_norte_y": [12.6, 16.4],
+      "elementos": ["camellon con jacarandas", "poste C5 con alerta sismica y boton de panico", "parada de pesero/microbus", "topes amarillos", "pasos peatonales", "coladeras"]
+    },
+    "calles": [
+      {
+        "nombre": "CALLE EMILIANO ZAPATA",
+        "orientacion": "Norte-Sur (Oeste)",
+        "arroyo_x": [-23.0, -16.6],
+        "conecta": "Divide Cuadra 1 (Esquina/Punto) y Cuadra 2 (Corazon Comercial)"
+      },
+      {
+        "nombre": "CALLE 16 DE SEPTIEMBRE",
+        "orientacion": "Norte-Sur (Este)",
+        "arroyo_x": [12.6, 19.0],
+        "conecta": "Divide Cuadra 2 (Comercial) y Cuadra 3 (Cancha y Zona Pudiente)"
+      },
+      {
+        "nombre": "CALLE FRANCISCO I. MADERO",
+        "orientacion": "Este-Oeste (Norte)",
+        "arroyo_y": [28.6, 34.6],
+        "conecta": "Calle secundaria residencial y acceso al Tianguis (Cuadra 5)"
+      },
+      {
+        "nombre": "CALLEJÓN DEL AGUACATE",
+        "orientacion": "Norte-Sur (Extremo Oeste)",
+        "arroyo_x": [-42.0, -36.8],
+        "conecta": "Callejon angosto donde esta El Punto (tenis colgados del cable) y la esquina de los adictos"
+      }
+    ]
+  },
+  "niveles_poder_adquisitivo": {
+    "1_calle": "Sin vivienda fija: esquina baldia con cartones, sillon roto, tambo metalico y bardas grafiteadas.",
+    "2_humilde": "1 piso de tabique/block gris sin aplanar, techo de lamina galvanizada con llantas/piedras, puerta oxidada, tinaco viejo.",
+    "3_popular": "2 pisos de autoconstruccion en colores vivos, herreria sencilla, cortina o porton manual, varillas expuestas en azotea, tinaco Rotoplas.",
+    "4_media": "2 pisos bien aplanados y terminados, acabados limpios, barandal moderno, antena Sky/Totalplay, macetas cuidadas, sin obra negra.",
+    "5_alta": "3 pisos estilo residencial moderno (cantera/piedra, fachada blanca/grafito y madera, porton electrico, camara de seguridad, cristal en balcon y faroles)."
+  },
+  "cuadras": [
+    {
+      "id": "cuadra_1",
+      "nombre": "Cuadra 1 — La Esquina Caliente y El Punto",
+      "limites": "Entre Callejón del Aguacate y C. Emiliano Zapata, norte de Av. Insurgentes del Sur",
+      "negocios_servicios": [
+        "Depósito de Chelas 'EL BARRIL'",
+        "Vulcanizadora 'EL RÁPIDO'",
+        "Cerrajería 'EL LLAVÍN'",
+        "Esquina baldía de los drogadictos (sentados en sillón roto/huacales/cartones platicando alrededor de una fogata en tambo metálico quemando basura)",
+        "EL PUNTO (portón negro con mirilla y tenis colgados del cable de luz justo arriba en Callejón del Aguacate)"
+      ]
+    },
+    {
+      "id": "cuadra_2",
+      "nombre": "Cuadra 2 — Corazón Comercial del Barrio",
+      "limites": "Entre C. Emiliano Zapata y C. 16 de Septiembre, norte de Av. Insurgentes del Sur",
+      "negocios_servicios": [
+        "Puesto de Tacos 'EL GÜERO' (esquina)",
+        "Tortillería 'SAN JUDITAS'",
+        "Abarrotes 'LA GUADALUPANA'",
+        "Estética Unisex 'KAREN'",
+        "Farmacia Genérica 'LA SALUD' (Consultorio $50)",
+        "Tlapalería 'EL TORNILLO'",
+        "Puesto de Tamales con sombrilla"
+      ]
+    },
+    {
+      "id": "cuadra_3",
+      "nombre": "Cuadra 3 — Canchita y Zona Residencial Alta",
+      "limites": "Al este de C. 16 de Septiembre, norte de Av. Insurgentes del Sur",
+      "negocios_servicios": [
+        "Canchita de Fútbol 'BARRIO SAN JUDAS' (con mural)",
+        "Purificadora de Agua 'CRISTALINA'",
+        "Panadería 'LA ESPIGA DE ORO'",
+        "Parada de Microbús / Pesero CDMX"
+      ]
+    },
+    {
+      "id": "cuadra_4",
+      "nombre": "Cuadra 4 — La Cuadra del Brian",
+      "limites": "Entre C. Emiliano Zapata y C. 16 de Septiembre, sur de Av. Insurgentes del Sur",
+      "negocios_servicios": [
+        "Papelería y Ciber 'EL LÁPIZ'",
+        "Pollería 'EL POLLO FELIZ'",
+        "Lavandería 'BURBUJAS'",
+        "Altar esquinero de la Virgen de Guadalupe"
+      ]
+    },
+    {
+      "id": "cuadra_5",
+      "nombre": "Cuadra 5 — El Tianguis y Calle Madero",
+      "limites": "Al norte de Calle Francisco I. Madero",
+      "negocios_servicios": [
+        "Tianguis callejero (lonas rosa, azul y naranja con huacales)",
+        "Carnicería 'LA SELECTA'",
+        "Peluquería 'DON PEPE'"
+      ]
+    },
+    {
+      "id": "cuadra_6",
+      "nombre": "Cuadra 6 — Taller, Fonda y Capilla (Cierre Sur 360°)",
+      "limites": "Sur-Oeste y Sur-Este de Av. Insurgentes del Sur",
+      "negocios_servicios": [
+        "Taller Mecánico 'EL MAESTRO'",
+        "Fonda 'DOÑA MARY' (Comida Corrida)",
+        "Capilla de San Judas Tadeo y Parquecito con kiosco"
+      ]
+    }
+  ],
+  "viviendas_personajes": {
+    "VALERIA": {
+      "nivel": "5_alta",
+      "cuadra": "cuadra_3",
+      "direccion": "Av. Insurgentes del Sur #302 (esquina este de la cancha)",
+      "coords": [34.5, 19.2, 0.0],
+      "descripcion": "Residencia moderna de 3 pisos, fachada blanca/grafito con piedra cantera, porton electrico, camara de seguridad y balcon de cristal."
+    },
+    "EL_SANTI": {
+      "nivel": "5_alta",
+      "cuadra": "cuadra_3",
+      "direccion": "Av. Insurgentes del Sur #308",
+      "coords": [41.0, 19.2, 0.0],
+      "descripcion": "Casa moderna clase media-alta de 2.5 pisos beige/madera con cochera techada y jardinera limpia."
+    },
+    "LETY": {
+      "nivel": "4_media",
+      "cuadra": "cuadra_2",
+      "direccion": "Av. Insurgentes del Sur #204 (arriba de Abarrotes La Guadalupana)",
+      "coords": [-4.5, 18.6, 0.0],
+      "descripcion": "2 pisos bien aplanados y pintados rosa mexicano, negocio consolidado abajo, antena Sky, balcon con macetas."
+    },
+    "GUERO": {
+      "nivel": "4_media",
+      "cuadra": "cuadra_5",
+      "direccion": "Calle Francisco I. Madero #118",
+      "coords": [5.5, 37.6, 0.0],
+      "descripcion": "Casa remodelada de 2 pisos crema/cafe con herreria moderna y acabados limpios (papa con buen empleo del norte)."
+    },
+    "ABUE_LUPITA": {
+      "nivel": "4_media",
+      "cuadra": "cuadra_5",
+      "direccion": "Calle Francisco I. Madero #110",
+      "coords": [-0.5, 37.6, 0.0],
+      "descripcion": "Casita tradicional cuidada de 2 pisos con teja, macetas de barro y herreria clasica."
+    },
+    "BRIAN_Y_MAMA": {
+      "nivel": "3_popular",
+      "cuadra": "cuadra_4",
+      "direccion": "Av. Insurgentes del Sur #205 (frente a La Guadalupana)",
+      "coords": [-4.0, -5.8, 0.0],
+      "descripcion": "Casa popular terracota de 2 pisos, porton azul, varillas expuestas en azotea, barda de tabique y motoneta del Brian afuera."
+    },
+    "MIKE": {
+      "nivel": "3_popular",
+      "cuadra": "cuadra_2",
+      "direccion": "Av. Insurgentes del Sur #206 (arriba de Estetica Karen)",
+      "coords": [0.8, 18.6, 0.0],
+      "descripcion": "Departamento en segundo piso color menta arriba de la estetica donde trabaja su mama."
+    },
+    "CHAYO": {
+      "nivel": "3_popular",
+      "cuadra": "cuadra_5",
+      "direccion": "Calle Francisco I. Madero #102 (frente al tianguis)",
+      "coords": [-6.5, 37.6, 0.0],
+      "descripcion": "Casa popular amarilla/terracota de 2 pisos con tendedero y varillas, pegada al tianguis."
+    },
+    "LA_YULI": {
+      "nivel": "3_popular",
+      "cuadra": "cuadra_2",
+      "direccion": "Av. Insurgentes del Sur #210 (arriba de Tlapaleria El Tornillo)",
+      "coords": [10.4, 18.6, 0.0],
+      "descripcion": "Departamento de renta en planta alta de colores vivos arriba de la tlapaleria."
+    },
+    "TIO_BETO": {
+      "nivel": "3_popular",
+      "cuadra": "cuadra_4",
+      "direccion": "Av. Insurgentes del Sur #211",
+      "coords": [6.5, -5.8, 0.0],
+      "descripcion": "Casa azul cielo de 2 pisos con local de polleria al lado y botes apartando lugar."
+    },
+    "KEVIN": {
+      "nivel": "2_humilde",
+      "cuadra": "cuadra_4",
+      "direccion": "Av. Insurgentes del Sur #201 (esquina Zapata)",
+      "coords": [-9.6, -5.8, 0.0],
+      "descripcion": "Casa humilde de 1 piso en block desgastado + cuarto de lamina arriba y bicis del taller de su tio."
+    },
+    "DON_CHEPE": {
+      "nivel": "2_humilde",
+      "cuadra": "cuadra_1",
+      "direccion": "Calle Emiliano Zapata #14 (cerca de la vulca)",
+      "coords": [-26.2, 24.8, 0.0],
+      "descripcion": "Cuarto sencillo de tabique rojo sin aplanar con techo de lamina galvanizada y llantas encima."
+    },
+    "ADICTOS_HOMELESS": {
+      "personajes": ["DON_BETO", "EL_FLACO_H", "EL_CHUY", "EL_GUICHO"],
+      "nivel": "1_calle",
+      "cuadra": "cuadra_1",
+      "direccion": "Esquina de Callejón del Aguacate y Av. Insurgentes del Sur (a pasos de El Punto)",
+      "coords": [-34.5, 16.5, 0.0],
+      "puesta_en_escena_default": "Sentados en semicírculo (sillón roto, huacales/botes y cartones) platicando y gesticulando alrededor de una fogata dentro del tambo metálico oxidado donde queman basura/cartón/madera (con luz cálida parpadeante y humo sutil).",
+      "descripcion": "Esquina baldia con barda grafiteada, sillon viejo roto, cartones, fogata en tambo metalico quemando basura y botellas; justo al doblar esta El Punto con los tenis colgados en el cable de luz."
+    }
+  },
+  "camaras_preset": {
+    "panoramica_colonia": { "loc": [-38.0, -34.0, 32.0], "target": [2.0, 14.0, 1.0], "lens": 20 },
+    "avenida_comercial": { "loc": [-4.5, -2.0, 1.65], "target": [-4.5, 12.0, 2.2], "lens": 24 },
+    "zona_pudiente_vs_cancha": { "loc": [24.0, 1.5, 2.4], "target": [33.5, 19.0, 3.0], "lens": 24 },
+    "el_punto_y_esquina": { "loc": [-35.5, 5.0, 1.9], "target": [-35.5, 20.0, 2.4], "lens": 24 },
+    "cuadra_brian_y_kevin": { "loc": [-6.5, 4.5, 2.0], "target": [-6.5, -6.5, 2.0], "lens": 24 }
+  }
+}

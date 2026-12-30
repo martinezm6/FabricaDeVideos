@@ -1,0 +1,49 @@
+{
+  "toma_id": "T02_SALIDA_UNIFORME",
+  "vestuarios_efectivos": {
+    "ElBrian": "uniforme_escolar",
+    "ElKevin": "uniforme_escolar"
+  },
+  "props_efectivos_inicio": [
+    {
+      "id": "cuaderno",
+      "instancia_id": "cuaderno_brian",
+      "portador": "ElBrian",
+      "slot": "hand_L",
+      "pos": null,
+      "rot": null,
+      "heredar": false,
+      "heredado_continuidad": false
+    }
+  ],
+  "estado_entrada": {
+    "episodio_id": "EP_PRUEBA_T_DIA_EN_SAN_JUDAS",
+    "escenario_actual": "interior_casa_brian_sala_cocina",
+    "hora": "manana",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {
+      "ElBrian": "pijama",
+      "Mama": "base"
+    },
+    "posiciones": {
+      "ElBrian": "izquierda",
+      "Mama": "derecha"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "tener_sueno",
+      "Mama": "reclamar"
+    },
+    "props_portadores": {},
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [],
+    "relaciones_temporales": []
+  }
+}

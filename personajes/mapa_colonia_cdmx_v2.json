@@ -1,0 +1,87 @@
+{
+  "nombre": "Colonia San Judas del Sur v2",
+  "dimensiones_m": [
+    190,
+    150
+  ],
+  "calles_ew": {
+    "av_insurgentes": 0.0,
+    "calle_zapata": 30.0,
+    "calle_16sept": -30.0
+  },
+  "calles_ns": {
+    "calle_madero": -46.0,
+    "calle_juarez": 0.0,
+    "calle_hidalgo": 46.0
+  },
+  "callejon_del_aguacate": {
+    "x": -23.0,
+    "y_inicio": 5.65,
+    "y_fin": 25.8,
+    "ancho_m": 3.8,
+    "fogata": [
+      -23.0,
+      16.5
+    ],
+    "el_punto_tenis": [
+      -23.0,
+      21.8
+    ]
+  },
+  "casas_pudientes_revueltas": [
+    [
+      -36,
+      10
+    ],
+    [
+      14,
+      10
+    ],
+    [
+      -14,
+      -10
+    ],
+    [
+      34,
+      -10
+    ]
+  ],
+  "casas_pobres": [
+    [
+      -10,
+      10
+    ],
+    [
+      -36,
+      -10
+    ],
+    [
+      24,
+      10
+    ],
+    [
+      -36,
+      20
+    ],
+    [
+      34,
+      20
+    ],
+    [
+      14,
+      -20
+    ],
+    [
+      -26,
+      -20
+    ]
+  ],
+  "plaza_kiosco": [
+    24.0,
+    -15.0
+  ],
+  "cancha_rapida": [
+    19.0,
+    20.5
+  ]
+}

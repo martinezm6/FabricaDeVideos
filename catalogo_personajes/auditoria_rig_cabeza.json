@@ -1,0 +1,122 @@
+{
+  "ElBrian": {
+    "issues": [],
+    "has_headwear": true,
+    "apodo": "El Brian"
+  },
+  "ElKevin": {
+    "issues": [],
+    "has_headwear": true,
+    "apodo": "El Kevin"
+  },
+  "ElMike": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "El Mike"
+  },
+  "ElGuero": {
+    "issues": [],
+    "has_headwear": true,
+    "apodo": "El Güero"
+  },
+  "LaChayo": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "La Chayo"
+  },
+  "Ximena": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "Ximena"
+  },
+  "ElSanti": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "El Santi"
+  },
+  "Mama": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "Doña Rosaura"
+  },
+  "DonRicardo": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "Don Ricardo"
+  },
+  "DonaLety": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "Doña Lety"
+  },
+  "DonTono": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "Don Toño"
+  },
+  "TioRafa": {
+    "issues": [],
+    "has_headwear": true,
+    "apodo": "Tío Rafa"
+  },
+  "SenoraPatricia": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "Señora Patricia"
+  },
+  "MaestraVero": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "Maestra Vero"
+  },
+  "LaValeria": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "La Valeria"
+  },
+  "LaYuli": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "La Yuli"
+  },
+  "DonaMeche": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "Doña Meche"
+  },
+  "AbueLupita": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "Abue Lupita"
+  },
+  "DonChepe": {
+    "issues": [],
+    "has_headwear": true,
+    "apodo": "Don Chepe"
+  },
+  "TioBeto": {
+    "issues": [],
+    "has_headwear": true,
+    "apodo": "Tío Beto (El Pollero)"
+  },
+  "DonBeto": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "Don Beto"
+  },
+  "ElFlaco": {
+    "issues": [],
+    "has_headwear": true,
+    "apodo": "El Flaco"
+  },
+  "ElChuy": {
+    "issues": [],
+    "has_headwear": true,
+    "apodo": "El Chuy"
+  },
+  "ElGuicho": {
+    "issues": [],
+    "has_headwear": false,
+    "apodo": "El Güicho"
+  }
+}

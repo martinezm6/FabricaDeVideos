@@ -1,0 +1,86 @@
+{
+  "toma_id": "T04_SUENO_RETRO_COLONIA",
+  "restauro_realidad_al_salir": false,
+  "estado_fin_toma": {
+    "episodio_id": "EP_T06_TEST_YAW_314",
+    "escenario_actual": "COLONIA_CALLE_BRIAN",
+    "hora": "mediodia",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "sueno_clase_brian",
+      "tipo": "sueno",
+      "profundidad": 1
+    },
+    "vestuarios": {
+      "ElBrian": "bryan_03",
+      "Mama": "base",
+      "ElKevin": "uniforme_escolar"
+    },
+    "posiciones": {
+      "ElBrian": "banqueta_norte_centro",
+      "Mama": "derecha",
+      "ElKevin": "banqueta_norte_der",
+      "MaestraVero": "escritorio_maestra"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "FLOTAR_GRAVEDAD_BAJA",
+      "Mama": "reclamar",
+      "ElKevin": "CORRER_SIN_AVANZAR",
+      "MaestraVero": "explicar_idea"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [],
+    "relaciones_temporales": []
+  },
+  "estado_salida_para_siguiente": {
+    "episodio_id": "EP_T06_TEST_YAW_314",
+    "escenario_actual": "COLONIA_CALLE_BRIAN",
+    "hora": "mediodia",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "sueno_clase_brian",
+      "tipo": "sueno",
+      "profundidad": 1
+    },
+    "vestuarios": {
+      "ElBrian": "bryan_03",
+      "Mama": "base",
+      "ElKevin": "uniforme_escolar"
+    },
+    "posiciones": {
+      "ElBrian": "banqueta_norte_centro",
+      "Mama": "derecha",
+      "ElKevin": "banqueta_norte_der",
+      "MaestraVero": "escritorio_maestra"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "FLOTAR_GRAVEDAD_BAJA",
+      "Mama": "reclamar",
+      "ElKevin": "CORRER_SIN_AVANZAR",
+      "MaestraVero": "explicar_idea"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [],
+    "relaciones_temporales": []
+  }
+}

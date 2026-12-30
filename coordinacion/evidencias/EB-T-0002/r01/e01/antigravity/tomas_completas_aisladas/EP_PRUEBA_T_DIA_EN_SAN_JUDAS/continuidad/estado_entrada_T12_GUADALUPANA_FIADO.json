@@ -1,0 +1,103 @@
+{
+  "toma_id": "T12_GUADALUPANA_FIADO",
+  "vestuarios_efectivos": {
+    "DonaLety": "base",
+    "ElBrian": "bryan_01",
+    "ElKevin": "kevin_01"
+  },
+  "props_efectivos_inicio": [
+    {
+      "id": "cuaderno",
+      "instancia_id": "cuaderno_brian",
+      "portador": "ElBrian",
+      "slot": "hand_L",
+      "pos": null,
+      "rot": null,
+      "heredado_continuidad": true
+    },
+    {
+      "id": "bolsa_papas",
+      "instancia_id": "papas_brian",
+      "portador": "DonaLety",
+      "slot": "hand_R",
+      "pos": null,
+      "rot": null,
+      "heredar": false,
+      "heredado_continuidad": false
+    }
+  ],
+  "estado_entrada": {
+    "episodio_id": "EP_PRUEBA_T_DIA_EN_SAN_JUDAS",
+    "escenario_actual": "laboratorio_ficticio",
+    "hora": "tarde",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {
+      "ElBrian": "bryan_01",
+      "Mama": "base",
+      "ElKevin": "kevin_01",
+      "LaChayo": "chayo_01",
+      "ElGuero": "guero_02",
+      "Ximena": "ximena_01"
+    },
+    "posiciones": {
+      "ElBrian": "centro",
+      "Mama": "derecha",
+      "ElKevin": "banqueta_norte_der",
+      "MaestraVero": "escritorio_maestra",
+      "LaChayo": "banqueta_norte_izq",
+      "ElMike": "izquierda",
+      "ElGuero": "izquierda",
+      "Ximena": "derecha"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "negociar",
+      "Mama": "reclamar",
+      "ElKevin": "girar_ojos",
+      "MaestraVero": "descubrir_mentira",
+      "LaChayo": "organizar_cooperacion",
+      "ElMike": "reclamar_penal",
+      "ElGuero": "reparar_con_cinta",
+      "Ximena": "decepcion_intelectual"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      },
+      "boletos_rifa": {
+        "prop_id": "boletos_rifa",
+        "portador": "LaChayo",
+        "slot": "hand_R"
+      },
+      "balon": {
+        "prop_id": "balon",
+        "portador": "ElMike",
+        "slot": "hand_R"
+      },
+      "cinta_adhesiva": {
+        "prop_id": "cinta_adhesiva",
+        "portador": "ElGuero",
+        "slot": "hand_R"
+      },
+      "libreta": {
+        "prop_id": "libreta",
+        "portador": "Ximena",
+        "slot": "hand_L"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [
+      "GAG_09_DONA_CUBETAS"
+    ],
+    "relaciones_temporales": []
+  }
+}

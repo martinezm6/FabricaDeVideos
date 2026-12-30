@@ -1,0 +1,1881 @@
+{
+  "version_motor": "5.0.0",
+  "fecha_utc": "2026-12-30T04:28:05Z",
+  "episodio_id": "EP_PRUEBA_T_DIA_EN_SAN_JUDAS",
+  "titulo": "Un Dia Muy Normal en San Judas del Sur",
+  "modo_produccion": "animatic",
+  "ok": true,
+  "video_exportado": "validacion_T_episodio_largo.mp4",
+  "metricas_tiempo_y_rendimiento": {
+    "tiempo_total_reloj_s": 920.723,
+    "tiempo_construccion_escenas_s": 380.509,
+    "tiempo_render_blender_s": 466.492,
+    "memoria_pico_rss_mb": 1618.6,
+    "tomas_totales": 22,
+    "tomas_procesadas": 22,
+    "cache_hits": 1,
+    "cache_misses": 21,
+    "frames_totales_episodio": 5550,
+    "duracion_final_s": 185.0,
+    "frames_renderizados_ahora": 912,
+    "frames_reutilizados_cache": 277,
+    "recuperaciones_camara_automaticas": 5
+  },
+  "recursos_cargados": {
+    "personajes": [
+      "DonBeto",
+      "DonaLety",
+      "ElBrian",
+      "ElGuero",
+      "ElKevin",
+      "ElMike",
+      "ElSanti",
+      "LaChayo",
+      "LaValeria",
+      "LicTrujillo",
+      "MaestraVero",
+      "Mama",
+      "Ximena"
+    ],
+    "animales": [
+      "Tyson_Pitbull"
+    ],
+    "incidentales": [
+      "Inc_reportero_1"
+    ],
+    "escenarios": [
+      "COLONIA_CALLEJON",
+      "COLONIA_CALLE_BRIAN",
+      "COLONIA_CANCHA",
+      "COLONIA_GUADALUPANA",
+      "COLONIA_KIOSCO",
+      "COLONIA_PLACITA",
+      "estadio",
+      "estudio_noticias",
+      "inauguracion_obra",
+      "interior_casa_brian_sala_cocina",
+      "interior_habitacion_brian",
+      "interior_la_guadalupana",
+      "interior_salon_clases",
+      "laboratorio_ficticio",
+      "mansion_lujo",
+      "mente_sala_control",
+      "taqueria"
+    ],
+    "vestuarios": [
+      "base",
+      "bryan_01",
+      "bryan_03",
+      "chayo_01",
+      "guero_02",
+      "jersey",
+      "kevin_01",
+      "mike_01",
+      "pijama",
+      "uniforme_escolar",
+      "valeria_01",
+      "valeria_03",
+      "ximena_01"
+    ],
+    "props": [
+      "balon",
+      "boletos_rifa",
+      "bolsa_papas",
+      "carpeta",
+      "celular",
+      "cinta_adhesiva",
+      "cuaderno",
+      "libreta",
+      "microfono",
+      "refresco",
+      "taco",
+      "trofeo"
+    ],
+    "camaras": [
+      "AUTO",
+      "contrapicado_heroico",
+      "conversacion_dos",
+      "cuarta_pared",
+      "grupo_tres_mas",
+      "mostrador_dos",
+      "plano_abierto",
+      "plano_medio",
+      "reaccion",
+      "seguimiento_caminata"
+    ],
+    "actuaciones": [
+      "CORRER_SIN_AVANZAR",
+      "FLOTAR_GRAVEDAD_BAJA",
+      "aceptar_derrota",
+      "acomodar_cabello_selfie",
+      "aplauso_sarcastico",
+      "bostezar",
+      "camara_post_estupidez",
+      "celebrar",
+      "celebrar_prematuro",
+      "confusion",
+      "curiosidad",
+      "decepcion_intelectual",
+      "descubrir_mentira",
+      "despertar_sobresaltado",
+      "desprecio_absoluto",
+      "discurso_politico",
+      "dudar_explicacion",
+      "explicacion_absurda",
+      "explicar_idea",
+      "fingir_indignacion",
+      "girar_ojos",
+      "hacerse_desentendido",
+      "inclinar_cabeza",
+      "incredulidad",
+      "inventar_excusa",
+      "mentir_nervioso",
+      "mirada_reojo",
+      "mostrar_preocupacion",
+      "negociar",
+      "organizar_cooperacion",
+      "orgullo",
+      "posar_foto_politico",
+      "posar_heroico",
+      "presumir",
+      "quedarse_dormido",
+      "reaccion_exagerada",
+      "reclamar",
+      "reclamar_penal",
+      "reir_exagerado",
+      "reparar_con_cinta",
+      "revisar_libreta",
+      "sonrisa_falsa",
+      "sonrisa_superioridad",
+      "sospecha",
+      "tener_idea",
+      "tener_sueno",
+      "tropezar_comico"
+    ],
+    "estilos": [
+      "FANTASIA_EPICA",
+      "NOTICIERO",
+      "REALIDAD",
+      "RECUERDO_INFANCIA",
+      "SUENO_LEVE",
+      "SUENO_RETRO",
+      "TELENOVELA"
+    ],
+    "transiciones": [
+      "barrido_lateral",
+      "cambio_canal",
+      "corte_abrupto_comico",
+      "corte_directo",
+      "despertar_repentino",
+      "entrada_flashback",
+      "entrada_sueno",
+      "fundido_negro",
+      "salida_flashback"
+    ],
+    "efectos": [
+      "gota_sudor",
+      "signo_exclamacion",
+      "triple_interrogacion"
+    ],
+    "gags": [
+      "GAG_09_DONA_CUBETAS"
+    ],
+    "vehiculos": []
+  },
+  "continuidad": {
+    "tipo": "CONTINUIDAD_PARCIAL",
+    "canon_modificado": false,
+    "alertas": []
+  },
+  "tomas": [
+    {
+      "toma_id": "T01_DESPERTAR_CASA",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 1.277,
+      "tiempo_render_s": 7.372,
+      "memoria_rss_mb": 681.3,
+      "frames_renderizados": 41,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 240,
+      "camara": {
+        "toma_id": "T01_DESPERTAR_CASA",
+        "camara_solicitada": "conversacion_dos",
+        "camara_resuelta": "conversacion_dos",
+        "ok": true,
+        "intentos": 4,
+        "recuperacion_aplicada": true,
+        "cam_loc": [
+          -0.4,
+          -5.688,
+          1.986
+        ],
+        "lens": 30.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 1,
+                "object": "ElBrian",
+                "message": "Cabeza de 'ElBrian' recortada fuera del encuadre (uv=(0.01, 0.59, z=4.09))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 1,
+                "object": "Mama",
+                "message": "Cabeza de 'Mama' recortada fuera del encuadre (uv=(1.00, 0.60, z=4.09))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 60,
+                "object": "ElBrian",
+                "message": "Personaje 'ElBrian' FUERA DEL ENCUADRE (cabeza uv=(-0.04, 0.60, z=4.00))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 120,
+                "object": "ElBrian",
+                "message": "Cabeza de 'ElBrian' recortada fuera del encuadre (uv=(0.02, 0.60, z=4.07))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              -0.4,
+              -4.54,
+              1.866
+            ],
+            "lens": 30.0
+          },
+          {
+            "paso": 1,
+            "estrategia": "recalcular_objetivo_gorras",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 60,
+                "object": "ElBrian",
+                "message": "Personaje 'ElBrian' FUERA DEL ENCUADRE (cabeza uv=(-0.01, 0.62, z=4.19))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              -0.4,
+              -4.745,
+              1.916
+            ],
+            "lens": 30.0
+          },
+          {
+            "paso": 2,
+            "estrategia": "ajustar_altura",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 60,
+                "object": "ElBrian",
+                "message": "Cabeza de 'ElBrian' recortada fuera del encuadre (uv=(0.00, 0.61, z=4.30))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              -0.4,
+              -4.868,
+              2.166
+            ],
+            "lens": 30.0
+          },
+          {
+            "paso": 3,
+            "estrategia": "ajustar_distancia",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -0.4,
+              -5.688,
+              1.986
+            ],
+            "lens": 30.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 240,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElBrian"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "4787849313a23d0be16a82e9",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T01_DESPERTAR_CASA_animatic.mp4"
+    },
+    {
+      "toma_id": "T02_SALIDA_UNIFORME",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 42.173,
+      "tiempo_render_s": 39.044,
+      "memoria_rss_mb": 1463.8,
+      "frames_renderizados": 41,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 240,
+      "camara": {
+        "toma_id": "T02_SALIDA_UNIFORME",
+        "camara_solicitada": "seguimiento_caminata",
+        "camara_resuelta": "seguimiento_caminata",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -13.996,
+          -2.404,
+          1.748
+        ],
+        "lens": 26.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -13.996,
+              -2.404,
+              1.748
+            ],
+            "lens": 26.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 240,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElBrian",
+          "ElKevin"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "663d2a45c20ca4860fd9842b",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T02_SALIDA_UNIFORME_animatic.mp4"
+    },
+    {
+      "toma_id": "T03_SALON_CLASES",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 3.111,
+      "tiempo_render_s": 10.211,
+      "memoria_rss_mb": 704.3,
+      "frames_renderizados": 48,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 280,
+      "camara": {
+        "toma_id": "T03_SALON_CLASES",
+        "camara_solicitada": "AUTO",
+        "camara_resuelta": "grupo_tres_mas",
+        "ok": true,
+        "intentos": 2,
+        "recuperacion_aplicada": true,
+        "cam_loc": [
+          -1.366,
+          -3.602,
+          1.885
+        ],
+        "lens": 24.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 1,
+                "object": "ElKevin",
+                "message": "Personaje 'ElKevin' FUERA DEL ENCUADRE (cabeza uv=(1.00, 0.56, z=2.98))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 70,
+                "object": "ElKevin",
+                "message": "Cabeza de 'ElKevin' recortada fuera del encuadre (uv=(0.99, 0.57, z=3.11))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 140,
+                "object": "ElKevin",
+                "message": "Personaje 'ElKevin' FUERA DEL ENCUADRE (cabeza uv=(1.00, 0.56, z=2.98))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 210,
+                "object": "ElKevin",
+                "message": "Personaje 'ElKevin' FUERA DEL ENCUADRE (cabeza uv=(1.00, 0.56, z=2.99))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 280,
+                "object": "ElKevin",
+                "message": "Personaje 'ElKevin' FUERA DEL ENCUADRE (cabeza uv=(1.00, 0.56, z=2.98))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              -1.366,
+              -3.397,
+              1.835
+            ],
+            "lens": 24.0
+          },
+          {
+            "paso": 1,
+            "estrategia": "recalcular_objetivo_gorras",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -1.366,
+              -3.602,
+              1.885
+            ],
+            "lens": 24.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 280,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElBrian",
+          "ElKevin"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "8a47718d79530240e10775ef",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T03_SALON_CLASES_animatic.mp4"
+    },
+    {
+      "toma_id": "T04_SUENO_RETRO_COLONIA",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 37.959,
+      "tiempo_render_s": 48.223,
+      "memoria_rss_mb": 1475.5,
+      "frames_renderizados": 48,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 280,
+      "camara": {
+        "toma_id": "T04_SUENO_RETRO_COLONIA",
+        "camara_solicitada": "plano_medio",
+        "camara_resuelta": "plano_medio",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -13.275,
+          0.26,
+          2.259
+        ],
+        "lens": 28.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -13.275,
+              0.26,
+              2.259
+            ],
+            "lens": 28.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 280,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "SUENO_RETRO",
+        "lod_stats": {
+          "nivel": "retro",
+          "antes": {
+            "total": 95940,
+            "personajes": 10084,
+            "escenario": 85856
+          },
+          "despues": {
+            "total": 66456,
+            "personajes": 5600,
+            "escenario": 60856
+          },
+          "reduccion_total_pct": 30.7,
+          "reduccion_personajes_pct": 44.5,
+          "reduccion_escenario_pct": 29.1,
+          "objetos_simplificados": 825,
+          "piezas_protegidas": 49
+        },
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "dbd1ea59102dd013b2cac349",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T04_SUENO_RETRO_COLONIA_animatic.mp4"
+    },
+    {
+      "toma_id": "T05_SUENO_MENTE_CONTROL",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 0.816,
+      "tiempo_render_s": 6.777,
+      "memoria_rss_mb": 666.4,
+      "frames_renderizados": 41,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 240,
+      "camara": {
+        "toma_id": "T05_SUENO_MENTE_CONTROL",
+        "camara_solicitada": "plano_abierto",
+        "camara_resuelta": "plano_abierto",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -0.008,
+          -3.943,
+          2.033
+        ],
+        "lens": 22.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -0.008,
+              -3.943,
+              2.033
+            ],
+            "lens": 22.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 240,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "SUENO_LEVE",
+        "lod_stats": {
+          "nivel": "leve",
+          "antes": {
+            "total": 7408,
+            "personajes": 5568,
+            "escenario": 1840
+          },
+          "despues": {
+            "total": 6184,
+            "personajes": 4920,
+            "escenario": 1264
+          },
+          "reduccion_total_pct": 16.5,
+          "reduccion_personajes_pct": 11.6,
+          "reduccion_escenario_pct": 31.3,
+          "objetos_simplificados": 60,
+          "piezas_protegidas": 26
+        },
+        "fx_3d": [
+          {
+            "tipo": "triple_interrogacion",
+            "personaje": "ElBrian",
+            "f0": 106,
+            "f1": 240
+          }
+        ],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "6747372c24f13d10aee3767f",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T05_SUENO_MENTE_CONTROL_animatic.mp4"
+    },
+    {
+      "toma_id": "T06_DESPERTAR_SALON",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 1.315,
+      "tiempo_render_s": 7.876,
+      "memoria_rss_mb": 689.4,
+      "frames_renderizados": 41,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 240,
+      "camara": {
+        "toma_id": "T06_DESPERTAR_SALON",
+        "camara_solicitada": "reaccion",
+        "camara_resuelta": "reaccion",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -2.582,
+          -2.798,
+          2.041
+        ],
+        "lens": 38.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -2.582,
+              -2.798,
+              2.041
+            ],
+            "lens": 38.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 240,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "MaestraVero"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [
+          {
+            "tipo": "gota_sudor",
+            "personaje": "ElBrian",
+            "f0": 76,
+            "f1": 240
+          }
+        ],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "89d55f7ed6b4e03954e8a939",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T06_DESPERTAR_SALON_animatic.mp4"
+    },
+    {
+      "toma_id": "T07_SALIDA_ESCUELA_CAMBIO_ROPA",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 54.032,
+      "tiempo_render_s": 39.059,
+      "memoria_rss_mb": 1498.3,
+      "frames_renderizados": 43,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 248,
+      "camara": {
+        "toma_id": "T07_SALIDA_ESCUELA_CAMBIO_ROPA",
+        "camara_solicitada": "grupo_tres_mas",
+        "camara_resuelta": "grupo_tres_mas",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -14.001,
+          -3.634,
+          1.879
+        ],
+        "lens": 24.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -14.001,
+              -3.634,
+              1.879
+            ],
+            "lens": 24.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 248,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElBrian",
+          "ElKevin",
+          "LaChayo"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "46733c8390b6d8728ac72b4c",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T07_SALIDA_ESCUELA_CAMBIO_ROPA_animatic.mp4"
+    },
+    {
+      "toma_id": "T08_FLASHBACK_INFANCIA",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 36.688,
+      "tiempo_render_s": 38.516,
+      "memoria_rss_mb": 1474.5,
+      "frames_renderizados": 44,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 255,
+      "camara": {
+        "toma_id": "T08_FLASHBACK_INFANCIA",
+        "camara_solicitada": "plano_medio",
+        "camara_resuelta": "plano_medio",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          35.81,
+          32.703,
+          2.325
+        ],
+        "lens": 28.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              35.81,
+              32.703,
+              2.325
+            ],
+            "lens": 28.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 255,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElMike"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "RECUERDO_INFANCIA",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "bf72bc8994b9d50aa334f3ab",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T08_FLASHBACK_INFANCIA_animatic.mp4"
+    },
+    {
+      "toma_id": "T09_CANCHA_RETA",
+      "mode": "animatic",
+      "ok": true,
+      "desde_cache": true,
+      "motivo_cache": "cache_mp4_valida",
+      "hash": "5189d7085babdb645fe98237",
+      "tiempo_construccion_s": 0.0,
+      "tiempo_render_s": 0.0,
+      "frames_renderizados": 0,
+      "frames_reutilizados": 277
+    },
+    {
+      "toma_id": "T10_CUTAWAY_1_ESTADIO",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 0.578,
+      "tiempo_render_s": 7.532,
+      "memoria_rss_mb": 736.4,
+      "frames_renderizados": 41,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 240,
+      "camara": {
+        "toma_id": "T10_CUTAWAY_1_ESTADIO",
+        "camara_solicitada": "contrapicado_heroico",
+        "camara_resuelta": "contrapicado_heroico",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -0.005,
+          -3.4,
+          0.974
+        ],
+        "lens": 24.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -0.005,
+              -3.4,
+              0.974
+            ],
+            "lens": 24.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 240,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "FANTASIA_EPICA",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "4a156378bb80a0c6d3999826",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T10_CUTAWAY_1_ESTADIO_animatic.mp4"
+    },
+    {
+      "toma_id": "T11_LABORATORIO_GUERO",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 1.17,
+      "tiempo_render_s": 9.078,
+      "memoria_rss_mb": 904.4,
+      "frames_renderizados": 41,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 240,
+      "camara": {
+        "toma_id": "T11_LABORATORIO_GUERO",
+        "camara_solicitada": "conversacion_dos",
+        "camara_resuelta": "conversacion_dos",
+        "ok": true,
+        "intentos": 4,
+        "recuperacion_aplicada": true,
+        "cam_loc": [
+          0.0,
+          -5.607,
+          2.107
+        ],
+        "lens": 30.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 1,
+                "object": "ElGuero",
+                "message": "Personaje 'ElGuero' FUERA DEL ENCUADRE (cabeza uv=(-0.03, 0.61, z=4.08))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 1,
+                "object": "Ximena",
+                "message": "Personaje 'Ximena' FUERA DEL ENCUADRE (cabeza uv=(1.03, 0.44, z=4.12))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 60,
+                "object": "Ximena",
+                "message": "Personaje 'Ximena' FUERA DEL ENCUADRE (cabeza uv=(1.02, 0.44, z=4.12))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 120,
+                "object": "Ximena",
+                "message": "Personaje 'Ximena' FUERA DEL ENCUADRE (cabeza uv=(1.02, 0.44, z=4.11))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 180,
+                "object": "ElGuero",
+                "message": "Personaje 'ElGuero' FUERA DEL ENCUADRE (cabeza uv=(-0.01, 0.61, z=4.09))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 180,
+                "object": "Ximena",
+                "message": "Personaje 'Ximena' FUERA DEL ENCUADRE (cabeza uv=(1.03, 0.43, z=4.11))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 240,
+                "object": "ElGuero",
+                "message": "Personaje 'ElGuero' FUERA DEL ENCUADRE (cabeza uv=(-0.02, 0.61, z=4.08))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 240,
+                "object": "Ximena",
+                "message": "Personaje 'Ximena' FUERA DEL ENCUADRE (cabeza uv=(1.02, 0.44, z=4.11))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              0.0,
+              -4.459,
+              1.987
+            ],
+            "lens": 30.0
+          },
+          {
+            "paso": 1,
+            "estrategia": "recalcular_objetivo_gorras",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 1,
+                "object": "ElGuero",
+                "message": "Personaje 'ElGuero' FUERA DEL ENCUADRE (cabeza uv=(-0.01, 0.63, z=4.27))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 1,
+                "object": "Ximena",
+                "message": "Personaje 'Ximena' FUERA DEL ENCUADRE (cabeza uv=(1.01, 0.46, z=4.34))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 60,
+                "object": "Ximena",
+                "message": "Cabeza de 'Ximena' recortada fuera del encuadre (uv=(0.99, 0.47, z=4.34))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 120,
+                "object": "Ximena",
+                "message": "Cabeza de 'Ximena' recortada fuera del encuadre (uv=(0.99, 0.46, z=4.33))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 180,
+                "object": "ElGuero",
+                "message": "Cabeza de 'ElGuero' recortada fuera del encuadre (uv=(0.02, 0.63, z=4.27))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 180,
+                "object": "Ximena",
+                "message": "Cabeza de 'Ximena' recortada fuera del encuadre (uv=(1.00, 0.46, z=4.33))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 240,
+                "object": "ElGuero",
+                "message": "Cabeza de 'ElGuero' recortada fuera del encuadre (uv=(0.01, 0.63, z=4.27))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 240,
+                "object": "Ximena",
+                "message": "Cabeza de 'Ximena' recortada fuera del encuadre (uv=(0.99, 0.46, z=4.33))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              0.0,
+              -4.664,
+              2.037
+            ],
+            "lens": 30.0
+          },
+          {
+            "paso": 2,
+            "estrategia": "ajustar_altura",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 1,
+                "object": "ElGuero",
+                "message": "Cabeza de 'ElGuero' recortada fuera del encuadre (uv=(0.00, 0.62, z=4.38))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 1,
+                "object": "Ximena",
+                "message": "Cabeza de 'Ximena' recortada fuera del encuadre (uv=(0.99, 0.46, z=4.50))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 180,
+                "object": "Ximena",
+                "message": "Cabeza de 'Ximena' recortada fuera del encuadre (uv=(0.98, 0.46, z=4.49))."
+              },
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 240,
+                "object": "ElGuero",
+                "message": "Cabeza de 'ElGuero' recortada fuera del encuadre (uv=(0.02, 0.62, z=4.38))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              0.0,
+              -4.787,
+              2.287
+            ],
+            "lens": 30.0
+          },
+          {
+            "paso": 3,
+            "estrategia": "ajustar_distancia",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              0.0,
+              -5.607,
+              2.107
+            ],
+            "lens": 30.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 240,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElGuero",
+          "Ximena"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "b6492308ddb9c12d75ae8598",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T11_LABORATORIO_GUERO_animatic.mp4"
+    },
+    {
+      "toma_id": "T12_GUADALUPANA_FIADO",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 2.76,
+      "tiempo_render_s": 10.708,
+      "memoria_rss_mb": 741.8,
+      "frames_renderizados": 46,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 270,
+      "camara": {
+        "toma_id": "T12_GUADALUPANA_FIADO",
+        "camara_solicitada": "mostrador_dos",
+        "camara_resuelta": "mostrador_dos",
+        "ok": true,
+        "intentos": 3,
+        "recuperacion_aplicada": true,
+        "cam_loc": [
+          0.502,
+          -3.738,
+          2.238
+        ],
+        "lens": 28.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 67,
+                "object": "ElKevin",
+                "message": "Cabeza de 'ElKevin' recortada fuera del encuadre (uv=(0.01, 0.53, z=2.97))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 135,
+                "object": "ElKevin",
+                "message": "Personaje 'ElKevin' FUERA DEL ENCUADRE (cabeza uv=(-0.01, 0.52, z=3.19))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              0.421,
+              -3.458,
+              1.938
+            ],
+            "lens": 28.0
+          },
+          {
+            "paso": 1,
+            "estrategia": "recalcular_objetivo_gorras",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 135,
+                "object": "ElKevin",
+                "message": "Cabeza de 'ElKevin' recortada fuera del encuadre (uv=(0.02, 0.54, z=3.37))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              0.472,
+              -3.633,
+              1.988
+            ],
+            "lens": 28.0
+          },
+          {
+            "paso": 2,
+            "estrategia": "ajustar_altura",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              0.502,
+              -3.738,
+              2.238
+            ],
+            "lens": 28.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 270,
+        "transferencias_ejecutadas": 1,
+        "oyentes_automaticos": [
+          "DonaLety",
+          "ElBrian",
+          "ElKevin"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "9ad17510705a73413bca316f",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T12_GUADALUPANA_FIADO_animatic.mp4"
+    },
+    {
+      "toma_id": "T13_VALERIA_BANQUETA",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 41.02,
+      "tiempo_render_s": 40.828,
+      "memoria_rss_mb": 1618.6,
+      "frames_renderizados": 41,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 240,
+      "camara": {
+        "toma_id": "T13_VALERIA_BANQUETA",
+        "camara_solicitada": "conversacion_dos",
+        "camara_resuelta": "conversacion_dos",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -14.715,
+          0.329,
+          2.078
+        ],
+        "lens": 30.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -14.715,
+              0.329,
+              2.078
+            ],
+            "lens": 30.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 240,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElBrian"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "7fdb1d9a6fa6b22c394d4894",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T13_VALERIA_BANQUETA_animatic.mp4"
+    },
+    {
+      "toma_id": "T14_CUTAWAY_2_MANSION",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 0.583,
+      "tiempo_render_s": 6.79,
+      "memoria_rss_mb": 681.2,
+      "frames_renderizados": 41,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 240,
+      "camara": {
+        "toma_id": "T14_CUTAWAY_2_MANSION",
+        "camara_solicitada": "plano_medio",
+        "camara_resuelta": "plano_medio",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -0.01,
+          -4.097,
+          1.954
+        ],
+        "lens": 28.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -0.01,
+              -4.097,
+              1.954
+            ],
+            "lens": 28.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 240,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "TELENOVELA",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "d8b584d7e6866e07a5249711",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T14_CUTAWAY_2_MANSION_animatic.mp4"
+    },
+    {
+      "toma_id": "T15_CALLEJON_CONSEJO",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 51.926,
+      "tiempo_render_s": 43.271,
+      "memoria_rss_mb": 1468.4,
+      "frames_renderizados": 46,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 270,
+      "camara": {
+        "toma_id": "T15_CALLEJON_CONSEJO",
+        "camara_solicitada": "grupo_tres_mas",
+        "camara_resuelta": "grupo_tres_mas",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -25.997,
+          7.346,
+          1.833
+        ],
+        "lens": 24.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -25.997,
+              7.346,
+              1.833
+            ],
+            "lens": 24.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 270,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "f5c858d26d16bbe27fb65dcb",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T15_CALLEJON_CONSEJO_animatic.mp4"
+    },
+    {
+      "toma_id": "T16_INAUGURACION_TRUJILLO",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 49.122,
+      "tiempo_render_s": 43.542,
+      "memoria_rss_mb": 1479.2,
+      "frames_renderizados": 46,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 270,
+      "camara": {
+        "toma_id": "T16_INAUGURACION_TRUJILLO",
+        "camara_solicitada": "plano_medio",
+        "camara_resuelta": "plano_medio",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -18.009,
+          -5.312,
+          2.588
+        ],
+        "lens": 28.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -18.009,
+              -5.312,
+              2.588
+            ],
+            "lens": 28.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 270,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElBrian",
+          "Inc_reportero_1"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "27131adbb65562dc8cc837cc",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T16_INAUGURACION_TRUJILLO_animatic.mp4"
+    },
+    {
+      "toma_id": "T17_NOTICIERO_SATIRA",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 0.48,
+      "tiempo_render_s": 5.602,
+      "memoria_rss_mb": 648.4,
+      "frames_renderizados": 41,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 240,
+      "camara": {
+        "toma_id": "T17_NOTICIERO_SATIRA",
+        "camara_solicitada": "plano_medio",
+        "camara_resuelta": "plano_medio",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          0.012,
+          -4.447,
+          2.08
+        ],
+        "lens": 28.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              0.012,
+              -4.447,
+              2.08
+            ],
+            "lens": 28.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 240,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "NOTICIERO",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "65aa152de0a99773c5de0b14",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T17_NOTICIERO_SATIRA_animatic.mp4"
+    },
+    {
+      "toma_id": "T18_TAQUERIA_NOCHE",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 1.423,
+      "tiempo_render_s": 9.09,
+      "memoria_rss_mb": 710.5,
+      "frames_renderizados": 46,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 270,
+      "camara": {
+        "toma_id": "T18_TAQUERIA_NOCHE",
+        "camara_solicitada": "conversacion_dos",
+        "camara_resuelta": "conversacion_dos",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          0.0,
+          -6.391,
+          1.814
+        ],
+        "lens": 30.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              0.0,
+              -6.391,
+              1.814
+            ],
+            "lens": 30.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 270,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElBrian",
+          "ElKevin"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "56eb3bab92960b547cde7d9e",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T18_TAQUERIA_NOCHE_animatic.mp4"
+    },
+    {
+      "toma_id": "T19_KIOSCO_NOCHE_SANTI",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 33.268,
+      "tiempo_render_s": 36.484,
+      "memoria_rss_mb": 1506.3,
+      "frames_renderizados": 41,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 240,
+      "camara": {
+        "toma_id": "T19_KIOSCO_NOCHE_SANTI",
+        "camara_solicitada": "conversacion_dos",
+        "camara_resuelta": "conversacion_dos",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          25.005,
+          -31.852,
+          1.954
+        ],
+        "lens": 30.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              25.005,
+              -31.852,
+              1.954
+            ],
+            "lens": 30.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 240,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElBrian"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "dcec2848ee61d28f3fcd2a9c",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T19_KIOSCO_NOCHE_SANTI_animatic.mp4"
+    },
+    {
+      "toma_id": "T20_REGRESO_CASA_MAMA",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 1.222,
+      "tiempo_render_s": 9.691,
+      "memoria_rss_mb": 867.2,
+      "frames_renderizados": 46,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 270,
+      "camara": {
+        "toma_id": "T20_REGRESO_CASA_MAMA",
+        "camara_solicitada": "conversacion_dos",
+        "camara_resuelta": "conversacion_dos",
+        "ok": true,
+        "intentos": 2,
+        "recuperacion_aplicada": true,
+        "cam_loc": [
+          -0.4,
+          -4.745,
+          1.916
+        ],
+        "lens": 30.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_HEAD_CLIPPED",
+                "frame": 1,
+                "object": "Mama",
+                "message": "Cabeza de 'Mama' recortada fuera del encuadre (uv=(0.99, 0.60, z=4.08))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              -0.4,
+              -4.54,
+              1.866
+            ],
+            "lens": 30.0
+          },
+          {
+            "paso": 1,
+            "estrategia": "recalcular_objetivo_gorras",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -0.4,
+              -4.745,
+              1.916
+            ],
+            "lens": 30.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 270,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElBrian",
+          "Mama"
+        ],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "a84cb6cdcd9a6efc7fe310a9",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T20_REGRESO_CASA_MAMA_animatic.mp4"
+    },
+    {
+      "toma_id": "T21_HABITACION_CASTIGO",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 0.553,
+      "tiempo_render_s": 6.509,
+      "memoria_rss_mb": 652.6,
+      "frames_renderizados": 42,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 245,
+      "camara": {
+        "toma_id": "T21_HABITACION_CASTIGO",
+        "camara_solicitada": "plano_medio",
+        "camara_resuelta": "plano_medio",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -0.018,
+          -4.547,
+          1.875
+        ],
+        "lens": 28.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -0.018,
+              -4.547,
+              1.875
+            ],
+            "lens": 28.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 245,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [
+          {
+            "tipo": "signo_exclamacion",
+            "personaje": "ElBrian",
+            "f0": 139,
+            "f1": 240
+          }
+        ],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "409b7c20abc381761b8bb407",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T21_HABITACION_CASTIGO_animatic.mp4"
+    },
+    {
+      "toma_id": "T22_CIERRE_CUARTA_PARED",
+      "mode": "animatic",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 19.033,
+      "tiempo_render_s": 40.289,
+      "memoria_rss_mb": 1424.3,
+      "frames_renderizados": 47,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 275,
+      "camara": {
+        "toma_id": "T22_CIERRE_CUARTA_PARED",
+        "camara_solicitada": "cuarta_pared",
+        "camara_resuelta": "cuarta_pared",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -14.001,
+          2.12,
+          1.779
+        ],
+        "lens": 36.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -14.001,
+              2.12,
+              1.779
+            ],
+            "lens": 36.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 275,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [],
+        "cuarta_pared_frames": 275
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "e81d5729e72612561af6d1e9",
+      "clip_toma": "producciones/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T22_CIERRE_CUARTA_PARED_animatic.mp4"
+    }
+  ],
+  "control_calidad": {
+    "episodio_id": "EP_PRUEBA_T_DIA_EN_SAN_JUDAS",
+    "video": "validacion_T_episodio_largo.mp4",
+    "mode": "animatic",
+    "verificacion_automatica": {
+      "ok": true,
+      "errores": [],
+      "advertencias": [],
+      "ffprobe": {
+        "ok": true,
+        "width": 360,
+        "height": 640,
+        "codec": "h264",
+        "fps": 30.0,
+        "frames": 5550,
+        "duration_s": 185.0,
+        "size_bytes": 8286408,
+        "streams_audio": 0
+      },
+      "esperado": {
+        "resolucion": [
+          360,
+          640
+        ],
+        "fps": 30,
+        "frames": 5550,
+        "duracion_s": 185.0,
+        "streams_audio": 0
+      },
+      "hoja_contacto": "hoja_contacto_T.png",
+      "muestras_analizadas": 22
+    },
+    "revision_visual_humana": {
+      "estado": "PENDIENTE",
+      "nota": "Las comprobaciones automaticas verifican integridad tecnica y senal basica; inspeccionar visualmente la hoja de contacto y el video antes de declarar aprobacion artistica."
+    }
+  },
+  "errores": [],
+  "advertencias": []
+}

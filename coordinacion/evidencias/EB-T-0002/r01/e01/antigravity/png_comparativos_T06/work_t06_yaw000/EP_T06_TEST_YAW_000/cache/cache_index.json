@@ -1,0 +1,14 @@
+{
+  "shots": {
+    "T06_DESPERTAR_SALON:storyboard": {
+      "shot_id": "T06_DESPERTAR_SALON",
+      "mode": "storyboard",
+      "hash": "bcd011b3a24c19171356e0bc",
+      "status": "completed",
+      "meta": {
+        "frames": 240,
+        "tiempo_render_s": 1.299
+      }
+    }
+  }
+}

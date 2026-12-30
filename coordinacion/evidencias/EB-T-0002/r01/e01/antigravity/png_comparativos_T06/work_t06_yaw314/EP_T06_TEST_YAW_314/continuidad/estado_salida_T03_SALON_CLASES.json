@@ -1,0 +1,86 @@
+{
+  "toma_id": "T03_SALON_CLASES",
+  "restauro_realidad_al_salir": false,
+  "estado_fin_toma": {
+    "episodio_id": "EP_T06_TEST_YAW_314",
+    "escenario_actual": "interior_salon_clases",
+    "hora": "manana",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {
+      "ElBrian": "uniforme_escolar",
+      "Mama": "base",
+      "ElKevin": "uniforme_escolar"
+    },
+    "posiciones": {
+      "ElBrian": "pupitre_brian",
+      "Mama": "derecha",
+      "ElKevin": "pupitre_kevin",
+      "MaestraVero": "escritorio_maestra"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "quedarse_dormido",
+      "Mama": "reclamar",
+      "ElKevin": "mirada_reojo",
+      "MaestraVero": "explicar_idea"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [],
+    "relaciones_temporales": []
+  },
+  "estado_salida_para_siguiente": {
+    "episodio_id": "EP_T06_TEST_YAW_314",
+    "escenario_actual": "interior_salon_clases",
+    "hora": "manana",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {
+      "ElBrian": "uniforme_escolar",
+      "Mama": "base",
+      "ElKevin": "uniforme_escolar"
+    },
+    "posiciones": {
+      "ElBrian": "pupitre_brian",
+      "Mama": "derecha",
+      "ElKevin": "pupitre_kevin",
+      "MaestraVero": "escritorio_maestra"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "quedarse_dormido",
+      "Mama": "reclamar",
+      "ElKevin": "mirada_reojo",
+      "MaestraVero": "explicar_idea"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [],
+    "relaciones_temporales": []
+  }
+}

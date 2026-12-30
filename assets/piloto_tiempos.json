@@ -1,0 +1,154 @@
+{
+  "total_dur": 33.09,
+  "fps": 30,
+  "total_frames": 993,
+  "tomas": {
+    "T1": {
+      "start": 0.0,
+      "end": 7.954
+    },
+    "T2": {
+      "start": 7.954,
+      "end": 12.197
+    },
+    "T3": {
+      "start": 12.197,
+      "end": 17.508
+    },
+    "T4": {
+      "start": 17.508,
+      "end": 23.904
+    },
+    "T5": {
+      "start": 23.904,
+      "end": 28.448
+    },
+    "T6": {
+      "start": 28.448,
+      "end": 33.09
+    }
+  },
+  "clips": [
+    {
+      "id": "L1",
+      "toma": "T1",
+      "personaje": "BRIAN",
+      "texto": "A ver, chavos, sean honestos... ¿en toda la colonia hay alguien con mejor nave que mi motoneta?",
+      "pausa_post": 0.35,
+      "karaoke_hi": [
+        "HONESTOS",
+        "COLONIA",
+        "MOTONETA"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_piloto_audio\\L1.wav",
+      "start": 0.45,
+      "end": 5.261,
+      "dur": 4.811
+    },
+    {
+      "id": "L2",
+      "toma": "T1",
+      "personaje": "KEVIN",
+      "texto": "Pues la neta no, Brian, sí te quedó bien chida.",
+      "pausa_post": 0.3,
+      "karaoke_hi": [
+        "NETA",
+        "CHIDA"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_piloto_audio\\L2.wav",
+      "start": 5.611,
+      "end": 7.654,
+      "dur": 2.043
+    },
+    {
+      "id": "L3",
+      "toma": "T2",
+      "personaje": "MIKE",
+      "texto": "No manches, Brian, date la vuelta tantito y mira allá por la cancha.",
+      "pausa_post": 0.35,
+      "karaoke_hi": [
+        "VUELTA",
+        "CANCHA"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_piloto_audio\\L3.wav",
+      "start": 7.954,
+      "end": 11.847,
+      "dur": 3.893
+    },
+    {
+      "id": "L4",
+      "toma": "T3",
+      "personaje": "VALERIA",
+      "texto": "Ay, permiso, niños, que voy a sacar la camioneta y no me vayan a rayar el rin.",
+      "pausa_post": 0.4,
+      "karaoke_hi": [
+        "NIÑOS",
+        "CAMIONETA",
+        "RIN"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_piloto_audio\\L4.wav",
+      "start": 12.197,
+      "end": 17.108,
+      "dur": 4.911
+    },
+    {
+      "id": "L5",
+      "toma": "T4",
+      "personaje": "KEVIN",
+      "texto": "Uy... esa sí es nave, güey.",
+      "pausa_post": 0.25,
+      "karaoke_hi": [
+        "NAVE"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_piloto_audio\\L5.wav",
+      "start": 17.508,
+      "end": 20.239,
+      "dur": 2.73
+    },
+    {
+      "id": "L6",
+      "toma": "T4",
+      "personaje": "BRIAN",
+      "texto": "Puro gasto en gasolina, compa... la mía cabe hasta en el callejón.",
+      "pausa_post": 0.35,
+      "karaoke_hi": [
+        "GASOLINA",
+        "CALLEJÓN"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_piloto_audio\\L6.wav",
+      "start": 20.489,
+      "end": 23.554,
+      "dur": 3.065
+    },
+    {
+      "id": "L7",
+      "toma": "T5",
+      "personaje": "DON_BETO",
+      "texto": "La vida es como el tráfico de la ciudad, mijo... unos en camioneta y otros aquí en la fogata.",
+      "pausa_post": 0.45,
+      "karaoke_hi": [
+        "TRÁFICO",
+        "CAMIONETA",
+        "FOGATA"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_piloto_audio\\L7.wav",
+      "start": 23.904,
+      "end": 27.998,
+      "dur": 4.094
+    },
+    {
+      "id": "L8",
+      "toma": "T6",
+      "personaje": "BRIAN",
+      "texto": "Bueno... al menos a mí no me cobran pensión. ¿O sí?",
+      "pausa_post": 1.2,
+      "karaoke_hi": [
+        "PENSIÓN"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_piloto_audio\\L8.wav",
+      "start": 28.448,
+      "end": 31.49,
+      "dur": 3.042
+    }
+  ]
+}

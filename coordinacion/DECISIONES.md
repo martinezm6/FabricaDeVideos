@@ -1,0 +1,16 @@
+# Decisiones · Codex
+## EB-D-0001 · APROBADA · Manuel · 2026-12-29 CDMX
+Origen directo en esta conversación, solicitud de colaboración permanente. Manuel conserva dirección general, decisiones importantes, voces, audio y publicación. Codex dirige creatividad, guiones, continuidad, investigación, auditoría y calidad. Antigravity desarrolla, modela, anima, renderiza y corrige. Se autoriza instalar coordinación e instrucciones, sin modificar motor ni recursos creativos. No se autoriza producción en este hito.
+
+El protocolo 1.0 y las prioridades iniciales son elecciones operativas de Codex. No implican aprobación creativa ni cambios de canon.
+
+## Formato
+Fecha y autor del asiento · EB-D-NNNN · PROPUESTA, APROBADA, RECHAZADA o SUSTITUIDA · quién decidió y fuente verificable · alcance, motivo y consecuencias · IDs afectados · decisión previa sustituida. Conservar el historial.
+
+## EB-D-0002 · APROBADA · 2026-12-29T23:45:53.1079707-06:00 · Codex
+Manuel solicitó directamente en este chat habilitar EB-T-0002 si la prueba de autocarga estaba en orden. EB-A-0003 satisface la condición. Solo se habilita ese encargo.
+Preferencia permanente de Manuel para Codex en cada relevo de trabajo con Antigravity. Dar tiempo estimado, indicar explícitamente si Manuel debe intervenir y, cuando deba hacerlo, entregar el mensaje exacto para copiar y el momento de enviarlo. No dar por iniciada una tarea al publicarla.
+
+## EB-D-0003 · APROBADA · 2026-12-30T00:08:59.6487196-06:00 · Codex
+Manuel autorizó directamente en este chat el lote EB-T-0003 y EB-T-0004. Tras EB-A-0004 se habilita diagnóstico, corrección técnica y pruebas aisladas en secuencia con entregas separadas. EB-T-0005 sigue en propuesta. Continúa la preferencia de relevo EB-D-0002.
+Reserva Codex 707ab414-e06b-4b65-90f2-9528271d573a para DECISIONES.md, ENCARGOS_TECNICOS.md y ESTADO_PROYECTO.md en coordinacion/. Base V5.0.1. Liberación al archivar la reserva.

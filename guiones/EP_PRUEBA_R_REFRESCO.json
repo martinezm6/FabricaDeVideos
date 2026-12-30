@@ -1,0 +1,316 @@
+{
+  "episodio_id": "EP_PRUEBA_R_REFRESCO",
+  "titulo": "El Refresco de la Concordia",
+  "tipo_continuidad": "CONTINUIDAD_PARCIAL",
+  "sinopsis": "Brian entra a La Guadalupana para comprar un refresco frio, negocia con Dona Lety frente al mostrador, recibe la botella en mano derecha y sale presumiendo ante Kevin sin saber que la devolvio fiada.",
+  "consecuencias_permanentes": [
+    "Brian tiene un refresco mas anotado en la libreta de Dona Lety."
+  ],
+  "censura_subtitulos": "sin_censura",
+  "semilla": 502,
+  "tomas": [
+    {
+      "id": "R01_EXTERIOR_ENTRADA",
+      "duracion_segundos": 4.0,
+      "escenario": "COLONIA_GUADALUPANA",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": "seguimiento_caminata",
+      "personajes": [
+        {
+          "id": "ElBrian",
+          "pos": "banqueta_norte_izq",
+          "mirada": "ElKevin"
+        },
+        {
+          "id": "ElKevin",
+          "pos": "banqueta_norte_der",
+          "mirada": "ElBrian"
+        }
+      ],
+      "vestuario": {
+        "ElBrian": "base",
+        "ElKevin": "base"
+      },
+      "movimientos": [
+        {
+          "personaje": "ElBrian",
+          "tipo": "caminar",
+          "de": "banqueta_norte_izq",
+          "a": "junto_a_puerta",
+          "inicio_s": 0.4,
+          "fin_s": 3.4
+        }
+      ],
+      "acciones": [
+        {
+          "personaje": "ElKevin",
+          "accion": "dudar_explicacion",
+          "inicio_s": 1.0,
+          "fin_s": 4.0
+        }
+      ],
+      "dialogos": [
+        {
+          "personaje": "ElBrian",
+          "inicio_s": 0.3,
+          "modo": "presumido",
+          "texto": "Espérame aquí, Kevin. Ahorita salgo con mi refresco bien frío."
+        }
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo"
+    },
+    {
+      "id": "R02_INTERIOR_LLEGADA",
+      "duracion_segundos": 4.0,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": "mostrador_dos",
+      "personajes": [
+        {
+          "id": "DonaLety",
+          "pos": "detras_mostrador",
+          "mirada": "ElBrian"
+        },
+        {
+          "id": "ElBrian",
+          "pos": "izquierda",
+          "mirada": "DonaLety"
+        }
+      ],
+      "props": [
+        {
+          "id": "refresco",
+          "instancia_id": "refresco_brian",
+          "portador": "DonaLety",
+          "mano": "hand_R"
+        }
+      ],
+      "movimientos": [
+        {
+          "personaje": "ElBrian",
+          "tipo": "entrar",
+          "de": "izquierda",
+          "a": "cliente_mostrador_1",
+          "inicio_s": 0.2,
+          "fin_s": 2.4,
+          "yaw_final": 2.45
+        }
+      ],
+      "acciones": [
+        {
+          "personaje": "DonaLety",
+          "accion": "esperar_respuesta",
+          "inicio_s": 0.0,
+          "fin_s": 2.5
+        },
+        {
+          "personaje": "ElBrian",
+          "accion": "pedir_permiso",
+          "inicio_s": 2.4,
+          "fin_s": 4.0
+        }
+      ],
+      "dialogos": [
+        {
+          "personaje": "ElBrian",
+          "inicio_s": 1.6,
+          "modo": "normal",
+          "texto": "Buenas tardes, Doña Lety, ¿me fía un refresco de los fríos?"
+        }
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo"
+    },
+    {
+      "id": "R03_MOSTRADOR_ENTREGA",
+      "duracion_segundos": 5.0,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": "mostrador_dos",
+      "personajes": [
+        {
+          "id": "DonaLety",
+          "pos": "detras_mostrador",
+          "mirada": "ElBrian"
+        },
+        {
+          "id": "ElBrian",
+          "pos": "cliente_mostrador_1",
+          "mirada": "DonaLety"
+        }
+      ],
+      "transferencias_props": [
+        {
+          "prop_id": "refresco",
+          "instancia_id": "refresco_brian",
+          "de": "DonaLety",
+          "a": "superficie_mostrador",
+          "superficie": "superficie_mostrador",
+          "tiempo_s": 1.4
+        },
+        {
+          "prop_id": "refresco",
+          "instancia_id": "refresco_brian",
+          "de": "superficie_mostrador",
+          "a": "ElBrian",
+          "mano": "hand_R",
+          "tiempo_s": 3.0
+        }
+      ],
+      "acciones": [
+        {
+          "personaje": "DonaLety",
+          "accion": "entregar_objeto",
+          "inicio_s": 0.6,
+          "fin_s": 2.1
+        },
+        {
+          "personaje": "DonaLety",
+          "accion": "brazos_cruzados",
+          "inicio_s": 2.2,
+          "fin_s": 5.0
+        },
+        {
+          "personaje": "ElBrian",
+          "accion": "orgullo",
+          "inicio_s": 3.2,
+          "fin_s": 5.0
+        }
+      ],
+      "dialogos": [
+        {
+          "personaje": "DonaLety",
+          "inicio_s": 0.4,
+          "modo": "sarcasmo",
+          "texto": "Ahí está tu refresco, pero ya sabes que tu mamá pasa a las seis."
+        },
+        {
+          "personaje": "ElBrian",
+          "inicio_s": 3.1,
+          "modo": "presumido",
+          "texto": "Gracias Doña Lety, luego le abono con intereses."
+        }
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo"
+    },
+    {
+      "id": "R04_INTERIOR_SALIDA",
+      "duracion_segundos": 3.5,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": {
+        "tipo": "mostrador_dos",
+        "lente": 22,
+        "look_room": -0.55
+      },
+      "personajes": [
+        {
+          "id": "DonaLety",
+          "pos": "detras_mostrador",
+          "mirada": "ElBrian"
+        },
+        {
+          "id": "ElBrian",
+          "pos": "cliente_mostrador_1",
+          "mirada": "izquierda"
+        }
+      ],
+      "movimientos": [
+        {
+          "personaje": "ElBrian",
+          "tipo": "salir",
+          "de": "cliente_mostrador_1",
+          "a": [-1.20, -0.85, 0.0],
+          "inicio_s": 0.3,
+          "fin_s": 3.1
+        }
+      ],
+      "acciones": [
+        {
+          "personaje": "DonaLety",
+          "accion": "ceja_lenta",
+          "inicio_s": 0.8,
+          "fin_s": 3.5
+        }
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "barrido_lateral"
+    },
+    {
+      "id": "R05_EXTERIOR_CONTINUIDAD_KEVIN",
+      "duracion_segundos": 4.5,
+      "escenario": "COLONIA_GUADALUPANA",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": "conversacion_dos",
+      "personajes": [
+        {
+          "id": "ElBrian",
+          "pos": "banqueta_norte_centro",
+          "mirada": "ElKevin"
+        },
+        {
+          "id": "ElKevin",
+          "pos": "banqueta_norte_der",
+          "mirada": "ElBrian"
+        }
+      ],
+      "acciones": [
+        {
+          "personaje": "ElBrian",
+          "accion": "presumir",
+          "inicio_s": 0.0,
+          "fin_s": 2.4
+        },
+        {
+          "personaje": "ElKevin",
+          "accion": "desprecio_absoluto",
+          "inicio_s": 1.0,
+          "fin_s": 4.5
+        },
+        {
+          "personaje": "ElBrian",
+          "accion": "camara_post_estupidez",
+          "inicio_s": 2.8,
+          "fin_s": 4.5
+        }
+      ],
+      "fx_comedia": [
+        {
+          "tipo": "gota_sudor",
+          "personaje": "ElBrian",
+          "inicio_s": 2.8,
+          "fin_s": 4.5
+        }
+      ],
+      "ritmo_comico": "silencio_post_remate",
+      "dialogos": [
+        {
+          "personaje": "ElBrian",
+          "inicio_s": 0.3,
+          "modo": "presumido",
+          "texto": "¿Ves? Puro crédito bancario de alto nivel."
+        },
+        {
+          "personaje": "ElKevin",
+          "inicio_s": 2.2,
+          "modo": "sarcasmo",
+          "texto": "Ahí viene tu mamá cruzando la esquina."
+        }
+      ],
+      "transicion_entrada": "barrido_lateral",
+      "transicion_salida": "corte_directo"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "version": "5.0.0",
+  "nombre": "EL BRIAN — V5.0 AUTOMATIZACIÓN COMPLETA DE PRODUCCIÓN JSON A VIDEO",
+  "fecha_actualizacion_utc": "2026-12-30T04:30:00Z",
+  "estado_general": "COMPLETADO_Y_VALIDADO",
+  "respaldo_pre_v5": "_backups/pre_v5_20261229",
+  "audio_intacto_verificado_sha256": true,
+  "cero_logica_especifica_por_episodio": true,
+  "modulos_implementados": [
+    "producir_episodio.py",
+    "motor_v5/__init__.py",
+    "motor_v5/entorno.py",
+    "motor_v5/registro_recursos.py",
+    "motor_v5/compilador_guion.py",
+    "motor_v5/planificador_timeline.py",
+    "motor_v5/gestor_continuidad.py",
+    "motor_v5/posicionamiento_automatico.py",
+    "motor_v5/constructor_escenas.py",
+    "motor_v5/director_actuacion.py",
+    "motor_v5/director_fotografia.py",
+    "motor_v5/ejecutor_efectos.py",
+    "motor_v5/gestor_cache.py",
+    "motor_v5/ejecutor_render.py",
+    "motor_v5/ensamblador_episodio.py",
+    "motor_v5/control_calidad_visual.py",
+    "motor_v5/reporte_produccion.py",
+    "motor_v5/director_automatico.py",
+    "motor_v5/pruebas_s_errores_recuperacion.py"
+  ],
+  "fases": [
+    {
+      "fase": 1,
+      "nombre": "Auditoría de módulos y respaldo recuperable",
+      "estado": "COMPLETADO",
+      "evidencia": "_backups/pre_v5_20261229/"
+    },
+    {
+      "fase": 2,
+      "nombre": "Registro central AST, compilador JSON y planificador temporal",
+      "estado": "COMPLETADO",
+      "evidencia": "ESQUEMA_GUION_V5.json, RECURSOS_GUIONISTA_V5.json"
+    },
+    {
+      "fase": 3,
+      "nombre": "Continuidad automática, posicionamiento semántico y constructor de escenas",
+      "estado": "COMPLETADO",
+      "evidencia": "gestor_continuidad.py, posicionamiento_automatico.py, constructor_escenas.py"
+    },
+    {
+      "fase": 4,
+      "nombre": "Dirección de actuación 6 capas, fotografía con recuperación anti-oclusión/encuadre y efectos",
+      "estado": "COMPLETADO",
+      "evidencia": "director_actuacion.py, director_fotografia.py, ejecutor_efectos.py"
+    },
+    {
+      "fase": 5,
+      "nombre": "Caché SHA-256, render reanudable, ensamblaje sin audio y QC visual",
+      "estado": "COMPLETADO",
+      "evidencia": "gestor_cache.py, ejecutor_render.py, ensamblador_episodio.py, control_calidad_visual.py"
+    },
+    {
+      "fase": 6,
+      "nombre": "Validaciones reales Q, R, S y T con inspección visual",
+      "estado": "COMPLETADO",
+      "evidencia": {
+        "prueba_Q": {
+          "video": "validacion_Q_json_a_video.mp4",
+          "reporte": "reporte_Q.json",
+          "hoja_contacto": "hoja_contacto_Q.png",
+          "ok": true,
+          "inspeccion_visual": "APROBADA",
+          "resolucion": "1080x1920",
+          "fps": 30.0,
+          "frames": 840,
+          "duracion_s": 28.0,
+          "streams_audio": 0,
+          "memoria_pico_rss_mb": 1715.4,
+          "recuperaciones_camara": 1
+        },
+        "prueba_R": {
+          "video": "validacion_R_segundo_episodio.mp4",
+          "reporte": "reporte_R.json",
+          "hoja_contacto": "hoja_contacto_R.png",
+          "ok": true,
+          "inspeccion_visual": "APROBADA",
+          "resolucion": "1080x1920",
+          "fps": 30.0,
+          "frames": 630,
+          "duracion_s": 21.0,
+          "streams_audio": 0,
+          "memoria_pico_rss_mb": 1564.9,
+          "cache_hits_reanudacion": 3,
+          "recuperaciones_camara": 1
+        },
+        "prueba_S": {
+          "reporte": "reporte_prueba_S.json",
+          "ok": true,
+          "aprobados": 16,
+          "total": 16
+        },
+        "prueba_T": {
+          "video": "validacion_T_episodio_largo.mp4",
+          "reporte": "reporte_T.json",
+          "hoja_contacto": "hoja_contacto_T.png",
+          "ok": true,
+          "inspeccion_visual": "APROBADA_CON_OBSERVACION_MENOR_T06",
+          "modo": "animatic",
+          "resolucion": "360x640",
+          "fps": 30.0,
+          "frames": 5550,
+          "duracion_s": 185.0,
+          "tomas": 22,
+          "streams_audio": 0,
+          "memoria_pico_rss_mb": 1618.6,
+          "recuperaciones_camara": 5
+        }
+      }
+    },
+    {
+      "fase": 7,
+      "nombre": "Documentación V5, ejemplos validados y paquete TRANSFERENCIA_GUIONISTA_V5.zip",
+      "estado": "COMPLETADO",
+      "evidencia": "TRANSFERENCIA_GUIONISTA_V5.zip, REPORTE_VALIDACION_V5.md, GUIA_GUIONES_V5.md"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "episodio_id": "EJEMPLO_INTERACCION_OBJETOS_V5",
+  "titulo": "El Mandado con Cambio de Portador",
+  "tipo_continuidad": "CONTINUIDAD_PARCIAL",
+  "sinopsis": "Ejemplo canonico de interaccion fisica con mostrador, transferencia de objetos de mano a superficie y de superficie a mano, y herencia automatica de continuidad entre tomas.",
+  "censura_subtitulos": "sin_censura",
+  "semilla": 510,
+  "tomas": [
+    {
+      "id": "OBJ_T01_MOSTRADOR",
+      "duracion_segundos": 5.0,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": "mostrador_dos",
+      "personajes": [
+        {"id": "DonaLety", "pos": "detras_mostrador", "mirada": "ElBrian"},
+        {"id": "ElBrian", "pos": "cliente_mostrador_1", "mirada": "DonaLety"}
+      ],
+      "props": [
+        {"id": "refresco", "instancia_id": "soda_01", "portador": "DonaLety", "mano": "hand_R"},
+        {"id": "libreta", "instancia_id": "libreta_lety", "portador": "DonaLety", "mano": "hand_L"}
+      ],
+      "transferencias_props": [
+        {
+          "prop_id": "refresco",
+          "instancia_id": "soda_01",
+          "de": "DonaLety",
+          "a": "superficie_mostrador",
+          "superficie": "superficie_mostrador",
+          "tiempo_s": 1.6
+        },
+        {
+          "prop_id": "refresco",
+          "instancia_id": "soda_01",
+          "de": "superficie_mostrador",
+          "a": "ElBrian",
+          "mano": "hand_R",
+          "tiempo_s": 3.2
+        }
+      ],
+      "acciones": [
+        {"personaje": "DonaLety", "accion": "entregar_objeto", "inicio_s": 1.0, "fin_s": 2.2},
+        {"personaje": "DonaLety", "accion": "brazos_cruzados", "inicio_s": 2.3, "fin_s": 5.0},
+        {"personaje": "ElBrian", "accion": "orgullo", "inicio_s": 3.4, "fin_s": 5.0}
+      ],
+      "dialogos": [
+        {"personaje": "DonaLety", "inicio_s": 0.4, "modo": "normal", "texto": "Aquí está tu refresco, Brian. No te hagas el loco con la libreta."},
+        {"personaje": "ElBrian", "inicio_s": 3.3, "modo": "presumido", "texto": "Tranquila Doña Lety, mi palabra vale oro."}
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo"
+    },
+    {
+      "id": "OBJ_T02_CONTINUIDAD_CALLE",
+      "duracion_segundos": 4.0,
+      "escenario": "COLONIA_GUADALUPANA",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": "conversacion_dos",
+      "personajes": [
+        {"id": "ElBrian", "pos": "banqueta_norte_centro", "mirada": "ElKevin"},
+        {"id": "ElKevin", "pos": "banqueta_norte_der", "mirada": "ElBrian"}
+      ],
+      "instrucciones_direccion": "Brian conserva automaticamente 'soda_01' en hand_R por continuidad sin redeclarar props.",
+      "acciones": [
+        {"personaje": "ElBrian", "accion": "presumir", "inicio_s": 0.0, "fin_s": 2.5},
+        {"personaje": "ElKevin", "accion": "incredulidad", "inicio_s": 0.8, "fin_s": 4.0}
+      ],
+      "dialogos": [
+        {"personaje": "ElBrian", "inicio_s": 0.4, "modo": "presumido", "texto": "Mira, crédito aprobado al instante."},
+        {"personaje": "ElKevin", "inicio_s": 2.2, "modo": "sarcasmo", "texto": "Aprobado a cuenta del regaño de tu mamá."}
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "toma_id": "T03_SALON_CLASES",
+  "vestuarios_efectivos": {
+    "MaestraVero": "base",
+    "ElBrian": "uniforme_escolar",
+    "ElKevin": "uniforme_escolar"
+  },
+  "props_efectivos_inicio": [
+    {
+      "id": "cuaderno",
+      "instancia_id": "cuaderno_brian",
+      "portador": "ElBrian",
+      "slot": "hand_L",
+      "pos": null,
+      "rot": null,
+      "heredado_continuidad": true
+    }
+  ],
+  "estado_entrada": {
+    "episodio_id": "EP_PRUEBA_T_DIA_EN_SAN_JUDAS",
+    "escenario_actual": "COLONIA_CALLE_BRIAN",
+    "hora": "manana",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {
+      "ElBrian": "uniforme_escolar",
+      "Mama": "base",
+      "ElKevin": "uniforme_escolar"
+    },
+    "posiciones": {
+      "ElBrian": "banqueta_norte_centro",
+      "Mama": "derecha",
+      "ElKevin": "banqueta_norte_der"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "tener_sueno",
+      "Mama": "reclamar",
+      "ElKevin": "desprecio_absoluto"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [],
+    "relaciones_temporales": []
+  }
+}

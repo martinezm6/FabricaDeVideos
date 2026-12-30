@@ -1,0 +1,2023 @@
+{
+  "version": "2.0",
+  "serie": "El Brian",
+  "principio_estilo": {
+    "estetica": "3D low-poly/mid-poly facetada con bevel suave, cabezas grandes, ojos blancos grandes, pupilas negras redondas, chapetes, manos tipo manopla sin dedos articulados",
+    "color_y_render": "Colores vivos y calidos mexicanos, AgX - Punchy, compositor atardecer_cdmx (Bloom sutil + vineta ligera), lentes 22-42 mm, motion blur, 9:16 1080x1920 @ 30 fps",
+    "rigs_obligatorios": {
+      "humanos": "personajes/rig_vivo.py (v2: codos pEL/pER, rodillas pKL/pKR, pupilas, cejas, parpadeo, sentado 90°, formas A-H/X, anclajes de mano)",
+      "animales": "personajes/rig_animal.py"
+    },
+    "duracion_episodios": "Variable (30-65s cortos, 2-3 min medios, 5-10 min largos, especiales o multiparte)"
+  },
+  "oficial": {
+    "colonia": {
+      "nombre_visible": "Colonia San Judas del Sur",
+      "dimensiones_m": [
+        260,
+        210
+      ],
+      "calles": {
+        "av_insurgentes": {
+          "nombre_interno": "av_insurgentes",
+          "alias_visible_propuesto": "Avenida San Judas",
+          "carriles": 2,
+          "ancho_m": 7.8
+        },
+        "calle_zapata": {
+          "nombre_interno": "calle_zapata",
+          "alias_visible": "Calle Emiliano Zapata",
+          "carriles": 2,
+          "ancho_m": 6.8
+        },
+        "calle_16sept": {
+          "nombre_interno": "calle_16sept",
+          "alias_visible": "Calle 16 de Septiembre",
+          "carriles": 2,
+          "ancho_m": 6.8
+        },
+        "calle_madero": {
+          "nombre_interno": "calle_madero",
+          "alias_visible": "Calle Francisco I. Madero",
+          "carriles": 2,
+          "ancho_m": 6.8
+        },
+        "calle_juarez": {
+          "nombre_interno": "calle_juarez",
+          "alias_visible": "Calle Benito Juarez",
+          "carriles": 2,
+          "ancho_m": 6.8
+        },
+        "calle_hidalgo": {
+          "nombre_interno": "calle_hidalgo",
+          "alias_visible": "Calle Hidalgo",
+          "carriles": 2,
+          "ancho_m": 6.8
+        },
+        "diagonal_san_judas_ne": {
+          "angulo_deg": 26
+        },
+        "calle_del_cerro_sw": {
+          "angulo_deg": -19
+        },
+        "callejon_del_aguacate": {
+          "x": -26.0,
+          "y_rango": [
+            5.65,
+            26.8
+          ],
+          "ancho_m": 4.0,
+          "fogata": [
+            -26.0,
+            16.8
+          ],
+          "el_punto": [
+            -26.0,
+            22.4
+          ]
+        }
+      },
+      "hitos": {
+        "placita_monumento": {
+          "centro": [
+            35.8,
+            41.4
+          ],
+          "vertices": [
+            [
+              17.5,
+              37.1
+            ],
+            [
+              50.2,
+              37.1
+            ],
+            [
+              50.2,
+              52.8
+            ]
+          ]
+        },
+        "plaza_kiosco": [
+          25.0,
+          -22.0
+        ],
+        "cancha_rapida": [
+          19.0,
+          21.5
+        ],
+        "cablebus_norte": {
+          "y": 72.0,
+          "z": 19.0
+        }
+      },
+      "resumen_94_viviendas": {
+        "total": 94,
+        "cuadras_principales": 70,
+        "desglose_cuadras_principales": {
+          "pudiente": 6,
+          "medio_y_mixto": 51,
+          "pobre": 13
+        },
+        "ladera_norte_terrazas": 24,
+        "nota_aclaratoria": "Los 70 inmuebles de cuadras principales (6+51+13) mas las 24 casas asentadas sobre las 2 terrazas con calle de la ladera norte suman exactamente 94 inmuebles sin doble conteo."
+      },
+      "inventario_94_viviendas": [
+        {
+          "id": "EDIF_AVN_01",
+          "mesh_ref": "AVN_-47",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#300",
+          "posicion_xy": [
+            -47,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "mixto",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Martínez",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "COMERCIO_AV01_199",
+          "mesh_ref": "AVS_-47",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#199",
+          "posicion_xy": [
+            -47,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "mixto",
+          "viviendas_interiores": 1,
+          "habitantes": "Tío Rafa — Taller de bicicletas 'El Rayo'",
+          "interior_animable_disponible": true
+        },
+        {
+          "id": "EDIF_AVN_03",
+          "mesh_ref": "AVN_-37",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#304",
+          "posicion_xy": [
+            -37,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "pudiente",
+          "plantas": 3,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Sánchez",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "CASA_AV01_201",
+          "mesh_ref": "AVS_-37",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#201",
+          "posicion_xy": [
+            -37,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Hernández (Kevin, sus papás; cerca del taller de Tío Rafa)",
+          "interior_animable_disponible": true
+        },
+        {
+          "id": "COMERCIO_AV01_204",
+          "mesh_ref": "AVN_-14",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#204",
+          "posicion_xy": [
+            -14,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "mixto",
+          "viviendas_interiores": 1,
+          "habitantes": "Doña Lety — Abarrotes 'La Guadalupana' (arriba vivienda + El Micho)",
+          "interior_animable_disponible": true
+        },
+        {
+          "id": "CASA_AV01_205",
+          "mesh_ref": "AVS_-14",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#205",
+          "posicion_xy": [
+            -14,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "pudiente",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Ramírez López (Brian, Doña Rosaura, Don Ricardo, Ximena, Tyson)",
+          "interior_animable_disponible": true
+        },
+        {
+          "id": "COMERCIO_AV01_206",
+          "mesh_ref": "AVN_10",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#206",
+          "posicion_xy": [
+            10,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "mixto",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Cruz (Mike, su mamá en Estética Karen y su hermano cumbiero)",
+          "interior_animable_disponible": true
+        },
+        {
+          "id": "COMERCIO_AV01_214",
+          "mesh_ref": "AVS_10",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#214",
+          "posicion_xy": [
+            10,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "mixto",
+          "viviendas_interiores": 1,
+          "habitantes": "Señora Patricia — Papelería 'El Estudiante'",
+          "interior_animable_disponible": true
+        },
+        {
+          "id": "CASA_AV01_215",
+          "mesh_ref": "AVN_19.5",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#215",
+          "posicion_xy": [
+            19.5,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "pudiente",
+          "plantas": 3,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Valeria Ortiz (casa pudiente revuelta + La Princesa)",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "COMERCIO_AV01_222",
+          "mesh_ref": "AVS_19.5",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#222",
+          "posicion_xy": [
+            19.5,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "mixto",
+          "viviendas_interiores": 1,
+          "habitantes": "Tío Beto (El Pollero) — vivienda junto a la pollería",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "CASA_AV01_217",
+          "mesh_ref": "AVN_29",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#217",
+          "posicion_xy": [
+            29,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia de El Santi (vecino inmediato de Valeria)",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_AVS_12",
+          "mesh_ref": "AVS_29",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#322",
+          "posicion_xy": [
+            29,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia González",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "COMERCIO_AV01_210",
+          "mesh_ref": "AVN_39",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#210",
+          "posicion_xy": [
+            39,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "mixto",
+          "viviendas_interiores": 1,
+          "habitantes": "La Yuli (departamento arriba de Tlapalería/Papelería)",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_AVS_14",
+          "mesh_ref": "AVS_39",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#326",
+          "posicion_xy": [
+            39,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "pudiente",
+          "plantas": 3,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Torres",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "COMERCIO_AV01_212",
+          "mesh_ref": "AVN_47",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#212",
+          "posicion_xy": [
+            47,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "mixto",
+          "viviendas_interiores": 1,
+          "habitantes": "Don Toño — Tortillería 'La Espiga'",
+          "interior_animable_disponible": true
+        },
+        {
+          "id": "EDIF_AVS_16",
+          "mesh_ref": "AVS_47",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#330",
+          "posicion_xy": [
+            47,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "mixto",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Flores",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_AVN_17",
+          "mesh_ref": "AVN_-70",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#332",
+          "posicion_xy": [
+            -70,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "pudiente",
+          "plantas": 3,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Rivera",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_AVS_18",
+          "mesh_ref": "AVS_-70",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#334",
+          "posicion_xy": [
+            -70,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Castillo",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_AVN_19",
+          "mesh_ref": "AVN_-80",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#336",
+          "posicion_xy": [
+            -80,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "mixto",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Vargas",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_AVS_20",
+          "mesh_ref": "AVS_-80",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#338",
+          "posicion_xy": [
+            -80,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Morales",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_AVN_21",
+          "mesh_ref": "AVN_70",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#340",
+          "posicion_xy": [
+            70,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Delgado",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_AVS_22",
+          "mesh_ref": "AVS_70",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#342",
+          "posicion_xy": [
+            70,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "pudiente",
+          "plantas": 3,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Navarro",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_AVN_23",
+          "mesh_ref": "AVN_80",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#344",
+          "posicion_xy": [
+            80,
+            10.2
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Domínguez",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_AVS_24",
+          "mesh_ref": "AVS_80",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#346",
+          "posicion_xy": [
+            80,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Aguilar",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "CASA_ZAP_108",
+          "mesh_ref": "ZPS_-46",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#108",
+          "posicion_xy": [
+            -46,
+            22.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Don Chepe (cerca de la vulcanizadora)",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "CASA_ZAP_124",
+          "mesh_ref": "ZPS_-36",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#124",
+          "posicion_xy": [
+            -36,
+            22.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Maestra Vero (Escuela Primaria Rosario Castellanos)",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPS_27",
+          "mesh_ref": "ZPS_-12",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#352",
+          "posicion_xy": [
+            -12,
+            22.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Méndez",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPS_28",
+          "mesh_ref": "ZPS_34",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#354",
+          "posicion_xy": [
+            34,
+            22.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Reyes",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPS_29",
+          "mesh_ref": "ZPS_44",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#356",
+          "posicion_xy": [
+            44,
+            22.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Herrera",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPS_30",
+          "mesh_ref": "ZPS_-70",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#358",
+          "posicion_xy": [
+            -70,
+            22.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Medina",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPS_31",
+          "mesh_ref": "ZPS_-80",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#360",
+          "posicion_xy": [
+            -80,
+            22.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Castro",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPS_32",
+          "mesh_ref": "ZPS_70",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#362",
+          "posicion_xy": [
+            70,
+            22.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Guzmán",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPS_33",
+          "mesh_ref": "ZPS_80",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#364",
+          "posicion_xy": [
+            80,
+            22.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Muñoz",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "CASA_MAD_102",
+          "mesh_ref": "ZPN_-46",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#102",
+          "posicion_xy": [
+            -46,
+            42.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Mendoza (La Chayo, sus 4 hermanos mayores y La Manchitas)",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "CASA_MAD_106",
+          "mesh_ref": "ZPN_-36",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#106",
+          "posicion_xy": [
+            -36,
+            42.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Doña Meche (observadora oficial del chisme de la calle)",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "CASA_MAD_110",
+          "mesh_ref": "ZPN_-24",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#110",
+          "posicion_xy": [
+            -24,
+            42.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Abue Lupita (casa tradicional con macetas)",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "CASA_MAD_118",
+          "mesh_ref": "ZPN_-12",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#118",
+          "posicion_xy": [
+            -12,
+            42.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Gómez (El Güero, sus papás norteños y el cotorro)",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPN_38",
+          "mesh_ref": "ZPN_66",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#374",
+          "posicion_xy": [
+            66,
+            42.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Rojas",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPN_39",
+          "mesh_ref": "ZPN_76",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#376",
+          "posicion_xy": [
+            76,
+            42.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Contreras",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPN_40",
+          "mesh_ref": "ZPN_-68",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#378",
+          "posicion_xy": [
+            -68,
+            42.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Salazar",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_ZPN_41",
+          "mesh_ref": "ZPN_-78",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#380",
+          "posicion_xy": [
+            -78,
+            42.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Peña",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16N_42",
+          "mesh_ref": "S16N_-46",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#382",
+          "posicion_xy": [
+            -46,
+            -22.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Cabrera",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16N_43",
+          "mesh_ref": "S16N_-36",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#384",
+          "posicion_xy": [
+            -36,
+            -22.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Estrada",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16N_44",
+          "mesh_ref": "S16N_-16",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#386",
+          "posicion_xy": [
+            -16,
+            -22.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Campos",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16N_45",
+          "mesh_ref": "S16N_12",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#388",
+          "posicion_xy": [
+            12,
+            -22.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Fuentes",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16N_46",
+          "mesh_ref": "S16N_38",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#390",
+          "posicion_xy": [
+            38,
+            -22.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Vega",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16N_47",
+          "mesh_ref": "S16N_46",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#392",
+          "posicion_xy": [
+            46,
+            -22.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Ibarra",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16N_48",
+          "mesh_ref": "S16N_-70",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#394",
+          "posicion_xy": [
+            -70,
+            -22.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Sandoval",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16N_49",
+          "mesh_ref": "S16N_70",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#396",
+          "posicion_xy": [
+            70,
+            -22.0
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Carrillo",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16S_50",
+          "mesh_ref": "S16S_12",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#398",
+          "posicion_xy": [
+            12,
+            -42.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Mejía",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16S_51",
+          "mesh_ref": "S16S_22",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#400",
+          "posicion_xy": [
+            22,
+            -42.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Chávez",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16S_52",
+          "mesh_ref": "S16S_32",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#402",
+          "posicion_xy": [
+            32,
+            -42.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Silva",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16S_53",
+          "mesh_ref": "S16S_42",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#404",
+          "posicion_xy": [
+            42,
+            -42.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Lara",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16S_54",
+          "mesh_ref": "S16S_68",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#406",
+          "posicion_xy": [
+            68,
+            -42.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Ortega",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_S16S_55",
+          "mesh_ref": "S16S_78",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#408",
+          "posicion_xy": [
+            78,
+            -42.0
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Lozano",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_FILL_56",
+          "mesh_ref": "FILL_-70_20",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#410",
+          "posicion_xy": [
+            -70,
+            20
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Nava",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_FILL_57",
+          "mesh_ref": "FILL_-80_-22",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#412",
+          "posicion_xy": [
+            -80,
+            -22
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Espinoza",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_FILL_58",
+          "mesh_ref": "FILL_70_-22",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#414",
+          "posicion_xy": [
+            70,
+            -22
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Guerrero",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_FILL_59",
+          "mesh_ref": "FILL_80_-22",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#416",
+          "posicion_xy": [
+            80,
+            -22
+          ],
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Pacheco",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_FILL_60",
+          "mesh_ref": "FILL_-4_-10.2",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#418",
+          "posicion_xy": [
+            -4,
+            -10.2
+          ],
+          "rotacion_deg": 180.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Solís",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_DIAGNE_61",
+          "mesh_ref": "DIAGNE_0",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#420",
+          "posicion_xy": [
+            13.9,
+            48.6
+          ],
+          "rotacion_deg": 26.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Esquivel",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_DIAGNE_62",
+          "mesh_ref": "DIAGNE_1",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#422",
+          "posicion_xy": [
+            21.8,
+            52.5
+          ],
+          "rotacion_deg": 26.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Juárez",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_DIAGNE_63",
+          "mesh_ref": "DIAGNE_2",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#424",
+          "posicion_xy": [
+            29.7,
+            56.3
+          ],
+          "rotacion_deg": 26.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Rangel",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_DIAGNE_64",
+          "mesh_ref": "DIAGNE_3",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#426",
+          "posicion_xy": [
+            37.6,
+            60.2
+          ],
+          "rotacion_deg": 26.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Bautista",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_DIAGNE_65",
+          "mesh_ref": "DIAGNE_4",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#428",
+          "posicion_xy": [
+            45.5,
+            64.1
+          ],
+          "rotacion_deg": 26.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Serrano",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_DIAGSW_66",
+          "mesh_ref": "DIAGSW_0",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#430",
+          "posicion_xy": [
+            -53.9,
+            -50.8
+          ],
+          "rotacion_deg": 161.0,
+          "nivel_arquitectonico": "pobre",
+          "plantas": 1,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Bravo",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_DIAGSW_67",
+          "mesh_ref": "DIAGSW_1",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#432",
+          "posicion_xy": [
+            -45.6,
+            -53.7
+          ],
+          "rotacion_deg": 161.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Tapia",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_DIAGSW_68",
+          "mesh_ref": "DIAGSW_2",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#434",
+          "posicion_xy": [
+            -37.3,
+            -56.6
+          ],
+          "rotacion_deg": 161.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Cuevas",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_DIAGSW_69",
+          "mesh_ref": "DIAGSW_3",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#436",
+          "posicion_xy": [
+            -28.9,
+            -59.4
+          ],
+          "rotacion_deg": 161.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Montes",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "EDIF_DIAGSW_70",
+          "mesh_ref": "DIAGSW_4",
+          "zona": "cuadras_principales",
+          "numero_exterior": "#438",
+          "posicion_xy": [
+            -20.6,
+            -62.3
+          ],
+          "rotacion_deg": 161.0,
+          "nivel_arquitectonico": "medio",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Cortés",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_01",
+          "mesh_ref": "lad_0_0",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-01",
+          "posicion_xy": [
+            -74.0,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Durán",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_02",
+          "mesh_ref": "lad_0_1",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-02",
+          "posicion_xy": [
+            -60.5,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Beltrán",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_03",
+          "mesh_ref": "lad_0_2",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-03",
+          "posicion_xy": [
+            -47.1,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Gallegos",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_04",
+          "mesh_ref": "lad_0_3",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-04",
+          "posicion_xy": [
+            -33.6,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Maldonado",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_05",
+          "mesh_ref": "lad_0_4",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-05",
+          "posicion_xy": [
+            -20.2,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Pineda",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_06",
+          "mesh_ref": "lad_0_5",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-06",
+          "posicion_xy": [
+            -6.7,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Téllez",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_07",
+          "mesh_ref": "lad_0_6",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-07",
+          "posicion_xy": [
+            6.7,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Zamora",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_08",
+          "mesh_ref": "lad_0_7",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-08",
+          "posicion_xy": [
+            20.2,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Barrera",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_09",
+          "mesh_ref": "lad_0_8",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-09",
+          "posicion_xy": [
+            33.6,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Esquivel-Cruz",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_10",
+          "mesh_ref": "lad_0_9",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-10",
+          "posicion_xy": [
+            47.1,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Orozco",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_11",
+          "mesh_ref": "lad_0_10",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-11",
+          "posicion_xy": [
+            60.5,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Villalobos",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N1_12",
+          "mesh_ref": "lad_0_11",
+          "zona": "ladera_terraza_1",
+          "numero_exterior": "#L1-12",
+          "posicion_xy": [
+            74.0,
+            73.4
+          ],
+          "elevacion_z": 2.8,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Arellano",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_01",
+          "mesh_ref": "lad_1_0",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-01",
+          "posicion_xy": [
+            -74.0,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Trejo",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_02",
+          "mesh_ref": "lad_1_1",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-02",
+          "posicion_xy": [
+            -60.5,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Valencia",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_03",
+          "mesh_ref": "lad_1_2",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-03",
+          "posicion_xy": [
+            -47.1,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Peralta",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_04",
+          "mesh_ref": "lad_1_3",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-04",
+          "posicion_xy": [
+            -33.6,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Rosas",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_05",
+          "mesh_ref": "lad_1_4",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-05",
+          "posicion_xy": [
+            -20.2,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Olvera",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_06",
+          "mesh_ref": "lad_1_5",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-06",
+          "posicion_xy": [
+            -6.7,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Cisneros",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_07",
+          "mesh_ref": "lad_1_6",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-07",
+          "posicion_xy": [
+            6.7,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Becerra",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_08",
+          "mesh_ref": "lad_1_7",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-08",
+          "posicion_xy": [
+            20.2,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Ávila",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_09",
+          "mesh_ref": "lad_1_8",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-09",
+          "posicion_xy": [
+            33.6,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Paredes",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_10",
+          "mesh_ref": "lad_1_9",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-10",
+          "posicion_xy": [
+            47.1,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia León",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_11",
+          "mesh_ref": "lad_1_10",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-11",
+          "posicion_xy": [
+            60.5,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Corona",
+          "interior_animable_disponible": false
+        },
+        {
+          "id": "LADERA_N2_12",
+          "mesh_ref": "lad_1_11",
+          "zona": "ladera_terraza_2",
+          "numero_exterior": "#L2-12",
+          "posicion_xy": [
+            74.0,
+            86.4
+          ],
+          "elevacion_z": 8.4,
+          "rotacion_deg": 0.0,
+          "nivel_arquitectonico": "popular_ladera",
+          "plantas": 2,
+          "uso": "residencial",
+          "viviendas_interiores": 1,
+          "habitantes": "Familia Tapia-Ruiz",
+          "interior_animable_disponible": false
+        }
+      ]
+    },
+    "escuela": {
+      "nombre": "Escuela Primaria Rosario Castellanos",
+      "escenario_tipo": "Escenario modular independiente (interiores_modulares.py)",
+      "grados_ninos": {
+        "BRIAN": "6to de primaria",
+        "KEVIN": "5to de primaria",
+        "CHAYO": "6to de primaria",
+        "MIKE": "1ro de secundaria",
+        "GUERO": "1ro de secundaria",
+        "XIMENA": "2do de primaria"
+      }
+    },
+    "personajes_existentes_17": {
+      "BRIAN": {
+        "nombre": "Brian Yael Ramirez Lopez",
+        "edad": 12,
+        "escala": 1.0,
+        "vivienda_id": "CASA_AV01_205",
+        "modelo": "implementado (build_lineup.py)",
+        "equipo": "America",
+        "mascota": "El Tyson"
+      },
+      "KEVIN": {
+        "nombre": "Kevin Mateo Hernandez",
+        "edad": 11,
+        "escala": 0.86,
+        "vivienda_id": "CASA_AV01_201",
+        "modelo": "implementado (build_lineup.py)",
+        "equipo": "Pumas",
+        "familiares": "Padres trabajadores y su tio Rafa (taller de bicis El Rayo)"
+      },
+      "LETY": {
+        "nombre": "Dona Leticia Morales Vazquez",
+        "edad": 50,
+        "escala": 1.06,
+        "vivienda_id": "COMERCIO_AV01_204",
+        "modelo": "implementado (build_lineup.py)",
+        "equipo": "Cruz Azul",
+        "hijos": "Arturo (taxista en Tsuru rosa/blanco) y Lupita hija (puesto en mercado)",
+        "mascota": "El Micho"
+      },
+      "MAMA": {
+        "nombre": "Dona Rosaura Lopez de Ramirez",
+        "edad": 38,
+        "escala": 1.03,
+        "vivienda_id": "CASA_AV01_205",
+        "modelo": "implementado (build_lineup.py)",
+        "equipo": "America"
+      },
+      "GUERO": {
+        "nombre": "Brandon Uriel Gomez",
+        "edad": 13,
+        "escala": 1.1,
+        "vivienda_id": "CASA_MAD_118",
+        "modelo": "implementado (build_lineup.py)",
+        "equipo": "Santos Laguna",
+        "familiares": "Sus papas Hector y Silvia (de Torreon) y un cotorro"
+      },
+      "MIKE": {
+        "nombre": "Michael Josue Cruz",
+        "edad": 13,
+        "escala": 1.12,
+        "vivienda_id": "COMERCIO_AV01_206",
+        "modelo": "implementado (build_lineup.py)",
+        "equipo": "Chivas",
+        "familiares": "Su mama Carmen (trabaja en Estetica Karen) y su hermano mayor Giovani (toca cumbia)"
+      },
+      "CHAYO": {
+        "nombre": "Rosario Itzel Mendoza",
+        "edad": 12,
+        "escala": 0.86,
+        "vivienda_id": "CASA_MAD_102",
+        "modelo": "implementado (build_lineup.py)",
+        "equipo": "Toluca",
+        "familiares": "4 hermanos mayores (Beto, Hugo, Memo y Saul)",
+        "mascota": "La Manchitas"
+      },
+      "VALERIA": {
+        "nombre": "Valeria Regina Ortiz",
+        "edad": 19,
+        "escala": 1.06,
+        "vivienda_id": "CASA_AV01_215",
+        "modelo": "implementado (build_lineup.py)",
+        "ocupacion": "Creadora de contenido / unas y pestanas",
+        "familiares": "Su tia Karen (duena de Estetica Karen)",
+        "mascota": "La Princesa",
+        "nota_convivencia": "Vecina adulta; interaccion vecinal apropiada con los ninos"
+      },
+      "EL_SANTI": {
+        "nombre": "Santiago 'El Santi' Morales",
+        "edad": 14,
+        "escala": 0.88,
+        "vivienda_id": "CASA_AV01_217",
+        "modelo": "implementado (build_nuevos_5.py)",
+        "ocupacion": "Estudiante de secundaria, aficionado a gadgets/internet"
+      },
+      "LA_YULI": {
+        "nombre": "Yuliana 'La Yuli' Paredes",
+        "edad": 18,
+        "escala": 1.0,
+        "vivienda_id": "COMERCIO_AV01_210",
+        "modelo": "implementado (build_nuevos_5.py)",
+        "ocupacion": "Estudiante de prepa/diseno y clienta de musica indie"
+      },
+      "TIO_BETO": {
+        "nombre": "Roberto 'Tio Beto El Pollero' Salas",
+        "edad": 49,
+        "escala": 1.04,
+        "vivienda_id": "COMERCIO_AV01_222",
+        "modelo": "implementado (build_nuevos_5.py)",
+        "diferenciacion": "Siempre llamarlo 'Tio Beto' o 'El Pollero' para distinguirlo claramente de Don Beto del callejon"
+      },
+      "ABUE_LUPITA": {
+        "nombre": "Dona Guadalupe 'Abue Lupita' Reyes",
+        "edad": 71,
+        "escala": 0.84,
+        "vivienda_id": "CASA_MAD_110",
+        "modelo": "implementado (build_nuevos_5.py)"
+      },
+      "DON_CHEPE": {
+        "nombre": "Jose 'Don Chepe' Navarro",
+        "edad": 66,
+        "escala": 0.98,
+        "vivienda_id": "CASA_ZAP_108",
+        "modelo": "implementado (build_nuevos_5.py)"
+      },
+      "DON_BETO": {
+        "nombre": "Don Alberto 'Don Beto' (del Callejon)",
+        "edad": 62,
+        "escala": 0.98,
+        "zona": "Callejon del Aguacate",
+        "modelo": "implementado (build_homeless_barrio.py)",
+        "profundidad_narrativa": "Conoce la historia de la colonia desde hace 40 anos y cuenta anecdotas sabias"
+      },
+      "EL_FLACO_H": {
+        "nombre": "El Flaco (del Callejon)",
+        "edad": 36,
+        "escala": 1.0,
+        "zona": "Callejon del Aguacate",
+        "modelo": "implementado (build_homeless_barrio.py)",
+        "profundidad_narrativa": "Sabe hacer reparaciones sencillas de cables, radios y bicis"
+      },
+      "EL_CHUY": {
+        "nombre": "El Chuy (del Callejon)",
+        "edad": 48,
+        "escala": 0.94,
+        "zona": "Callejon del Aguacate",
+        "modelo": "implementado (build_homeless_barrio.py)",
+        "profundidad_narrativa": "Muy observador; cuida a las palomas y perros comunitarios del barrio"
+      },
+      "EL_GUICHO": {
+        "nombre": "El Guicho (del Callejon)",
+        "edad": 41,
+        "escala": 0.96,
+        "zona": "Callejon del Aguacate",
+        "modelo": "implementado (build_homeless_barrio.py)",
+        "profundidad_narrativa": "Cuenta anecdotas deportivas exageradas y anima las retas"
+      }
+    },
+    "personajes_nuevos_7": {
+      "DON_RICARDO": {
+        "nombre": "Don Ricardo Ramirez",
+        "edad": 40,
+        "escala": 1.14,
+        "rol": "Papa de Brian y Ximena, chofer de transporte publico",
+        "vivienda_id": "CASA_AV01_205",
+        "modelo": "implementado (build_nuevos_7_canon.py)",
+        "accesorio": "Llavero del transporte; la motoneta familiar esta asociada a el"
+      },
+      "XIMENA": {
+        "nombre": "Ximena Ramirez Lopez",
+        "edad": 7,
+        "escala": 0.69,
+        "rol": "Hermana menor de Brian (2do primaria)",
+        "vivienda_id": "CASA_AV01_205",
+        "modelo": "implementado (build_nuevos_7_canon.py)",
+        "accesorio": "Mochila/cuaderno de dibujos y pasadores amarillos"
+      },
+      "DON_TONO": {
+        "nombre": "Don Tono (Antonio Perez)",
+        "edad": 46,
+        "escala": 1.11,
+        "rol": "Dueno de Tortilleria La Espiga",
+        "vivienda_id": "COMERCIO_AV01_212",
+        "modelo": "implementado (build_nuevos_7_canon.py)",
+        "accesorio": "Mandil beige de trabajo"
+      },
+      "DONA_MECHE": {
+        "nombre": "Dona Meche (Mercedes Ruiz)",
+        "edad": 64,
+        "escala": 0.96,
+        "rol": "Vecina sociable y cronista del chisme",
+        "vivienda_id": "CASA_MAD_106",
+        "modelo": "implementado (build_nuevos_7_canon.py)",
+        "accesorio": "Lentes y bolsa de mandado"
+      },
+      "MAESTRA_VERO": {
+        "nombre": "Maestra Veronica 'Vero' Campos",
+        "edad": 32,
+        "escala": 1.07,
+        "rol": "Maestra de 6to en Primaria Rosario Castellanos",
+        "vivienda_id": "CASA_ZAP_124",
+        "modelo": "implementado (build_nuevos_7_canon.py)",
+        "accesorio": "Carpeta de asistencia"
+      },
+      "TIO_RAFA": {
+        "nombre": "Tio Rafael 'Rafa' Hernandez",
+        "edad": 34,
+        "escala": 1.13,
+        "rol": "Tio de Kevin, mecanico en Taller El Rayo",
+        "vivienda_id": "COMERCIO_AV01_199",
+        "modelo": "implementado (build_nuevos_7_canon.py)",
+        "accesorio": "Trapo de taller / gorra"
+      },
+      "SENORA_PATRICIA": {
+        "nombre": "Senora Patricia Vega",
+        "edad": 42,
+        "escala": 1.04,
+        "rol": "Duena de Papeleria El Estudiante",
+        "vivienda_id": "COMERCIO_AV01_214",
+        "modelo": "implementado (build_nuevos_7_canon.py)",
+        "accesorio": "Lentes rectangulares, mandil azul y cuaderno de pedidos"
+      }
+    },
+    "interiores_implementados": [
+      "interior_tortilleria",
+      "interior_casa_brian_sala_cocina",
+      "interior_la_guadalupana",
+      "interior_salon_clases",
+      "interior_habitacion_brian",
+      "interior_habitacion_ximena",
+      "interior_casa_kevin",
+      "interior_papeleria",
+      "interior_estetica_karen",
+      "interior_taller_bicicletas"
+    ]
+  },
+  "propuestas_pendientes": [
+    "Cambio de rotulo visible de Av. Insurgentes del Sur a 'Avenida San Judas' (manteniendo alias interno av_insurgentes)",
+    "Arco narrativo futuro: transicion de Brian y Chayo a secundaria",
+    "Modelado 3D opcional de familiares mencionados (hermanos de Chayo, papas de Kevin/Guero, tia Karen, hijos de Dona Lety)",
+    "Interiores detallados de negocios secundarios (panaderia, purificadora, lavanderia, paleteria, recauderia)",
+    "Escenario completo de patio y direccion de Escuela Primaria Rosario Castellanos"
+  ],
+  "variantes_temporales": {
+    "vestimenta": [
+      "base",
+      "uniforme_escolar",
+      "deportivo",
+      "pijama",
+      "invierno",
+      "fiesta",
+      "jersey",
+      "trabajo"
+    ],
+    "horarios": [
+      "manana",
+      "mediodia",
+      "tarde",
+      "atardecer",
+      "noche"
+    ],
+    "clima_y_temporadas": [
+      "despejado",
+      "lluvia",
+      "nublado",
+      "primavera_jacarandas",
+      "papel_picado",
+      "dia_de_muertos",
+      "navidad"
+    ],
+    "regla": "Todas las variantes son temporales y restaurables inmediatamente al estado base sin modificar archivos maestros."
+  }
+}

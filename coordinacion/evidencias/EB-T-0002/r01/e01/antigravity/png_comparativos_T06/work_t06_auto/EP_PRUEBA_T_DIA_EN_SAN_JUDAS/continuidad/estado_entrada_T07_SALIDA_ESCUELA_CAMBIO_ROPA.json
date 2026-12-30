@@ -1,0 +1,70 @@
+{
+  "toma_id": "T07_SALIDA_ESCUELA_CAMBIO_ROPA",
+  "vestuarios_efectivos": {
+    "ElBrian": "bryan_01",
+    "ElKevin": "kevin_01",
+    "LaChayo": "chayo_01"
+  },
+  "props_efectivos_inicio": [
+    {
+      "id": "cuaderno",
+      "instancia_id": "cuaderno_brian",
+      "portador": "ElBrian",
+      "slot": "hand_L",
+      "pos": null,
+      "rot": null,
+      "heredado_continuidad": true
+    },
+    {
+      "id": "boletos_rifa",
+      "instancia_id": "boletos_rifa",
+      "portador": "LaChayo",
+      "slot": "hand_R",
+      "pos": null,
+      "rot": null,
+      "heredar": false,
+      "heredado_continuidad": false
+    }
+  ],
+  "estado_entrada": {
+    "episodio_id": "EP_PRUEBA_T_DIA_EN_SAN_JUDAS",
+    "escenario_actual": "interior_salon_clases",
+    "hora": "mediodia",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {
+      "ElBrian": "uniforme_escolar",
+      "Mama": "base",
+      "ElKevin": "uniforme_escolar"
+    },
+    "posiciones": {
+      "ElBrian": "pupitre_brian",
+      "Mama": "derecha",
+      "ElKevin": "pupitre_kevin",
+      "MaestraVero": "escritorio_maestra"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "mentir_nervioso",
+      "Mama": "reclamar",
+      "ElKevin": "mirada_reojo",
+      "MaestraVero": "descubrir_mentira"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [],
+    "relaciones_temporales": []
+  }
+}

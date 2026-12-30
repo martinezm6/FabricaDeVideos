@@ -1,0 +1,196 @@
+{
+  "prueba": "PRUEBA_S_ERRORES_Y_RECUPERACION",
+  "ok": true,
+  "aprobados": 16,
+  "total": 16,
+  "casos": [
+    {
+      "caso": "01_personaje_inexistente",
+      "ok": true,
+      "codigo_esperado": "UNKNOWN_CHARACTER",
+      "codigos_obtenidos": [
+        "UNKNOWN_CHARACTER"
+      ],
+      "detalle": {
+        "path": "$.tomas[0].personajes[2].id",
+        "code": "UNKNOWN_CHARACTER",
+        "mensaje": "[S01] Personaje inexistente: 'ElGokuInexistente'.",
+        "sugerencias": [
+          "Inc_estudiante_1",
+          "Inc_cliente_1",
+          "Inc_manifestante_1",
+          "ElKevin",
+          "ElGuero"
+        ]
+      }
+    },
+    {
+      "caso": "02_escenario_inexistente",
+      "ok": true,
+      "codigo_esperado": "UNKNOWN_SCENARIO",
+      "codigos_obtenidos": [
+        "UNKNOWN_SCENARIO"
+      ],
+      "detalle": {
+        "path": "$.tomas[0].escenario",
+        "code": "UNKNOWN_SCENARIO",
+        "mensaje": "[S01] Escenario inexistente: 'ESTACION_ESPACIAL_FAKE'.",
+        "sugerencias": [
+          "COLONIA_CALLEJON",
+          "COLONIA_CALLE_BRIAN",
+          "ESTUDIO_NEUTRO",
+          "COLONIA_KIOSCO",
+          "COLONIA_CANCHA"
+        ]
+      }
+    },
+    {
+      "caso": "03_actuacion_inexistente",
+      "ok": true,
+      "codigo_esperado": "UNKNOWN_ACTION",
+      "codigos_obtenidos": [
+        "UNKNOWN_ACTION"
+      ],
+      "detalle": {
+        "path": "$.tomas[0].acciones[1].accion",
+        "code": "UNKNOWN_ACTION",
+        "mensaje": "[S01] Actuacion desconocida 'volar_laser_falso'. Sugerencias: ['reclamar_exagerado', 'ignorar_deliberado', 'encontrar_inesperado', 'correr_sueno', 'arrepentimiento_falso']"
+      }
+    },
+    {
+      "caso": "04_vestuario_incompatible",
+      "ok": true,
+      "codigo_esperado": "INCOMPATIBLE_OUTFIT",
+      "codigos_obtenidos": [
+        "INCOMPATIBLE_OUTFIT"
+      ],
+      "detalle": {
+        "path": "$.tomas[0].vestuario.ElKevin",
+        "code": "INCOMPATIBLE_OUTFIT",
+        "mensaje": "[S01] Vestuario 'bryan_01' es exclusivo de 'ElBrian' y no es compatible con 'ElKevin'. Opciones compatibles para 'ElKevin': ['base', 'uniforme_escolar', 'uniforme_conalep', 'deportivo', 'pijama', 'invierno', 'fiesta', 'jersey']"
+      }
+    },
+    {
+      "caso": "05_prop_inexistente",
+      "ok": true,
+      "codigo_esperado": "UNKNOWN_PROP",
+      "codigos_obtenidos": [
+        "UNKNOWN_PROP"
+      ],
+      "detalle": {
+        "path": "$.tomas[0].props[1].id",
+        "code": "UNKNOWN_PROP",
+        "mensaje": "[S01] Prop inexistente: 'sable_de_luz_fake'.",
+        "sugerencias": [
+          "boletos_rifa",
+          "sombrilla",
+          "billetera",
+          "objeto_reciclado"
+        ]
+      }
+    },
+    {
+      "caso": "06_duracion_negativa",
+      "ok": true,
+      "codigo_esperado": "INVALID_DURATION",
+      "codigos_obtenidos": [
+        "INVALID_DURATION",
+        "ACTION_OUT_OF_RANGE"
+      ],
+      "detalle": {
+        "path": "$.tomas[0].duracion_segundos",
+        "code": "INVALID_DURATION",
+        "mensaje": "[S01] 'duracion_segundos' debe ser un numero positivo (recibido: -3.5)."
+      }
+    },
+    {
+      "caso": "07_accion_fuera_de_intervalo",
+      "ok": true,
+      "codigo_esperado": "ACTION_OUT_OF_RANGE",
+      "codigos_obtenidos": [
+        "ACTION_OUT_OF_RANGE"
+      ],
+      "detalle": {
+        "path": "$.tomas[0].acciones[1]",
+        "code": "ACTION_OUT_OF_RANGE",
+        "mensaje": "[S01] Accion 'confusion' de 'ElKevin' tiene intervalo [0.5, 5.0] fuera de la duracion de la toma [0, 2.0]."
+      }
+    },
+    {
+      "caso": "09_personajes_superpuestos",
+      "ok": true,
+      "codigo_esperado": "OVERLAPPING_CHARACTERS",
+      "codigos_obtenidos": [
+        "OVERLAPPING_CHARACTERS"
+      ],
+      "detalle": {
+        "path": "$.tomas[0].personajes[1].pos",
+        "code": "OVERLAPPING_CHARACTERS",
+        "mensaje": "[S01] Personaje 'ElKevin' se superpone con 'ElBrian' en la misma posicion 'izquierda'."
+      }
+    },
+    {
+      "caso": "10_salida_realidad_inexistente",
+      "ok": true,
+      "codigo_esperado": "EXIT_NONEXISTENT_REALITY",
+      "codigos_obtenidos": [
+        "EXIT_NONEXISTENT_REALITY"
+      ],
+      "detalle": {
+        "path": "$.tomas[0].realidad_temporal",
+        "code": "EXIT_NONEXISTENT_REALITY",
+        "mensaje": "[S01] Intento de salir de una realidad temporal ('sueno_que_no_existe') cuando no hay ninguna realidad temporal activa."
+      }
+    },
+    {
+      "caso": "11_conflicto_de_objetos",
+      "ok": true,
+      "codigo_esperado": "PROP_HAND_CONFLICT",
+      "codigos_obtenidos": [
+        "PROP_HAND_CONFLICT"
+      ],
+      "detalle": {
+        "path": "$.tomas[0].props[1]",
+        "code": "PROP_HAND_CONFLICT",
+        "mensaje": "[S01] Conflicto de objetos: 'ElBrian' ya sostiene 'refresco' en 'hand_R' y no puede sostener 'celular' simultaneamente en la misma mano."
+      }
+    },
+    {
+      "caso": "08_camara_obstruida_detectada",
+      "ok": true,
+      "etapa": "render_toma",
+      "error_detectado": "CameraRecoveryFailedError: Toma 'S08_OBS' fallo validacion de camara tras 1 intento(s): [CAM-CHECK:FAIL] Toma 'S08_OBS_a0' (Cam 'Cam_S08_OBS_a0', frames=[1, 3, 7, 11, 15]): 15 errores, 0 advertencias\n  ERROR   [CAMERA_INSIDE_SOLID] f=1: Cámara en (0.0, 2.95, 1"
+    },
+    {
+      "caso": "12_interrupcion_y_reanudacion",
+      "ok": true,
+      "S01_cache_hit": true,
+      "S02_renderizada": true
+    },
+    {
+      "caso": "13_frame_corrupto_detectado_y_reparado",
+      "ok": true,
+      "png_detectado_corrupto": true,
+      "png_reparado": true,
+      "S02_re_renderizada": true,
+      "S01_mantuvo_cache": true
+    },
+    {
+      "caso": "14_cache_desactualizada_detectada",
+      "ok": true,
+      "S02_invalidada_y_regenerada": true
+    },
+    {
+      "caso": "15_modificacion_una_sola_toma",
+      "ok": true,
+      "S01_reutilizada_sin_rerender": true,
+      "S02_regenerada": true
+    },
+    {
+      "caso": "16_reanudacion_episodio_100pct_cache",
+      "ok": true,
+      "cache_hits": 2,
+      "total_tomas": 2
+    }
+  ]
+}

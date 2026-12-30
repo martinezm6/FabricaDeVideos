@@ -1,0 +1,156 @@
+{
+  "BRIAN": {
+    "estilo": "chaka_swagger",
+    "paso_freq": 1.6,
+    "bob": 0.09,
+    "lean": -0.10,
+    "sway": 0.09,
+    "arm_swing": 0.55,
+    "head_bob": 0.08,
+    "blink_rate": 90,
+    "acciones_firma": ["ajuste_gorra", "giro_4ta_pared", "patada_chueca"]
+  },
+  "KEVIN": {
+    "estilo": "nervioso_rapido",
+    "paso_freq": 2.4,
+    "bob": 0.05,
+    "lean": 0.12,
+    "sway": 0.04,
+    "arm_swing": 0.25,
+    "head_bob": 0.12,
+    "blink_rate": 45,
+    "acciones_firma": ["encoger_hombros", "mirar_lados", "risa_contenida"]
+  },
+  "LETY": {
+    "estilo": "firme_pausado",
+    "paso_freq": 1.1,
+    "bob": 0.025,
+    "lean": 0.0,
+    "sway": 0.02,
+    "arm_swing": 0.18,
+    "head_bob": 0.02,
+    "blink_rate": 110,
+    "acciones_firma": ["bajar_lentes", "abrir_libreta", "negar_cabeza"]
+  },
+  "MAMA": {
+    "estilo": "decidido_practico",
+    "paso_freq": 1.7,
+    "bob": 0.04,
+    "lean": 0.06,
+    "sway": 0.03,
+    "arm_swing": 0.35,
+    "head_bob": 0.03,
+    "blink_rate": 85,
+    "acciones_firma": ["entregar_servilleta", "mirada_fija_cocina"]
+  },
+  "GUERO": {
+    "estilo": "suelto_norteno",
+    "paso_freq": 1.5,
+    "bob": 0.07,
+    "lean": -0.05,
+    "sway": 0.07,
+    "arm_swing": 0.42,
+    "head_bob": 0.05,
+    "blink_rate": 95,
+    "acciones_firma": ["senalar_burla", "tiro_fuerte"]
+  },
+  "MIKE": {
+    "estilo": "ritmico_cumbia",
+    "paso_freq": 1.8,
+    "bob": 0.10,
+    "lean": -0.04,
+    "sway": 0.10,
+    "arm_swing": 0.50,
+    "head_bob": 0.09,
+    "blink_rate": 80,
+    "acciones_firma": ["paso_cumbia", "freestyle_mano"]
+  },
+  "CHAYO": {
+    "estilo": "energico_cortito",
+    "paso_freq": 2.3,
+    "bob": 0.07,
+    "lean": 0.04,
+    "sway": 0.09,
+    "arm_swing": 0.45,
+    "head_bob": 0.07,
+    "blink_rate": 70,
+    "acciones_firma": ["reclamar_manos", "burla_tierna"]
+  },
+  "VALERIA": {
+    "estilo": "estilizado_cadera",
+    "paso_freq": 1.35,
+    "bob": 0.04,
+    "lean": -0.06,
+    "sway": 0.12,
+    "arm_swing": 0.30,
+    "head_bob": 0.03,
+    "blink_rate": 75,
+    "acciones_firma": ["acomodar_pelo", "mirada_arriba"]
+  },
+  "DON_BETO": {
+    "estilo": "tambaleo_borracho",
+    "paso_freq": 0.85,
+    "bob": 0.05,
+    "lean": 0.14,
+    "sway": 0.22,
+    "arm_swing": 0.20,
+    "head_bob": 0.11,
+    "blink_rate": 130,
+    "acciones_firma": ["brindar_bolsa", "tambaleo_largo"]
+  },
+  "EL_FLACO_H": {
+    "estilo": "arrastrado_sueno",
+    "paso_freq": 0.75,
+    "bob": 0.03,
+    "lean": 0.22,
+    "sway": 0.10,
+    "arm_swing": 0.12,
+    "head_bob": 0.14,
+    "blink_rate": 150,
+    "acciones_firma": ["cabeceo_sueno"]
+  },
+  "EL_CHUY": {
+    "estilo": "pesado_lento",
+    "paso_freq": 0.80,
+    "bob": 0.04,
+    "lean": 0.10,
+    "sway": 0.14,
+    "arm_swing": 0.16,
+    "head_bob": 0.08,
+    "blink_rate": 120,
+    "acciones_firma": ["acomodar_carton"]
+  },
+  "EL_GUICHO": {
+    "estilo": "irregular_ademanes",
+    "paso_freq": 1.4,
+    "bob": 0.08,
+    "lean": -0.03,
+    "sway": 0.18,
+    "arm_swing": 0.65,
+    "head_bob": 0.12,
+    "blink_rate": 65,
+    "acciones_firma": ["gesto_exagerado"]
+  },
+  "TYSON": {
+    "estilo": "trote_pesado",
+    "paso_freq": 1.9,
+    "bob": 0.07,
+    "lean": 0.05,
+    "sway": 0.06,
+    "arm_swing": 0.0,
+    "head_bob": 0.04,
+    "blink_rate": 100,
+    "acciones_firma": ["ladrido_pesado", "retroceso_mosca"]
+  },
+  "PRINCESA": {
+    "estilo": "pasitos_rapidos",
+    "paso_freq": 4.2,
+    "bob": 0.06,
+    "lean": 0.02,
+    "sway": 0.08,
+    "arm_swing": 0.0,
+    "head_bob": 0.09,
+    "blink_rate": 40,
+    "acciones_firma": ["temblor_bravo", "ladrido_agudo"]
+  }
+}

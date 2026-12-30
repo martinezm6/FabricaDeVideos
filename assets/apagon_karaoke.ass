@@ -1,0 +1,166 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial Black,68,&H00FFFFFF,&H0033D6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,460,1
+Style: Gancho,Arial Black,62,&H00FFFFFF,&H0033D6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,8,70,70,290,1
+Style: CTA,Arial Black,64,&H00FFFFFF,&H0033D6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,460,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:03.40,Gancho,,0,0,0,,Cuando se va la {\c&H33D6FF&}LUZ{\c&HFFFFFF&} en tu colonia
+Dialogue: 0,0:00:00.40,0:00:00.54,Karaoke,,0,0,0,,{\c&H33D6FF&}UN{\c&HFFFFFF&} día tranquilo
+Dialogue: 0,0:00:00.54,0:00:00.62,Karaoke,,0,0,0,,un {\c&H33D6FF&}DÍA{\c&HFFFFFF&} tranquilo
+Dialogue: 0,0:00:00.62,0:00:01.02,Karaoke,,0,0,0,,un día {\c&H33D6FF&}TRANQUILO{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.02,0:00:01.14,Karaoke,,0,0,0,,{\c&H33D6FF&}EN{\c&HFFFFFF&} mi COLONIA
+Dialogue: 0,0:00:01.06,0:00:01.14,Karaoke,,0,0,0,,en {\c&H33D6FF&}MI{\c&HFFFFFF&} COLONIA
+Dialogue: 0,0:00:01.14,0:00:01.70,Karaoke,,0,0,0,,en mi {\c&H33D6FF&}COLONIA{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.70,0:00:01.96,Karaoke,,0,0,0,,{\c&H33D6FF&}HASTA{\c&HFFFFFF&} que truenan
+Dialogue: 0,0:00:01.96,0:00:02.08,Karaoke,,0,0,0,,hasta {\c&H33D6FF&}QUE{\c&HFFFFFF&} truenan
+Dialogue: 0,0:00:02.08,0:00:02.36,Karaoke,,0,0,0,,hasta que {\c&H33D6FF&}TRUENAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.36,0:00:02.86,Karaoke,,0,0,0,,{\c&H33D6FF&}TRANSFORMADOR.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.55,0:00:03.73,Karaoke,,0,0,0,,{\c&H33D6FF&}SE{\c&HFFFFFF&} fue la
+Dialogue: 0,0:00:03.73,0:00:03.93,Karaoke,,0,0,0,,Se {\c&H33D6FF&}FUE{\c&HFFFFFF&} la
+Dialogue: 0,0:00:03.93,0:00:04.09,Karaoke,,0,0,0,,Se fue {\c&H33D6FF&}LA{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.09,0:00:04.67,Karaoke,,0,0,0,,{\c&H33D6FF&}LUZ,{\c&HFFFFFF&} mijito. Mis
+Dialogue: 0,0:00:04.67,0:00:06.11,Karaoke,,0,0,0,,LUZ, {\c&H33D6FF&}MIJITO.{\c&HFFFFFF&} Mis
+Dialogue: 0,0:00:06.11,0:00:06.21,Karaoke,,0,0,0,,LUZ, mijito. {\c&H33D6FF&}MIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.21,0:00:06.83,Karaoke,,0,0,0,,{\c&H33D6FF&}REFRESCOS{\c&HFFFFFF&} se van
+Dialogue: 0,0:00:06.83,0:00:06.99,Karaoke,,0,0,0,,REFRESCOS {\c&H33D6FF&}SE{\c&HFFFFFF&} van
+Dialogue: 0,0:00:06.99,0:00:07.13,Karaoke,,0,0,0,,REFRESCOS se {\c&H33D6FF&}VAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.13,0:00:07.21,Karaoke,,0,0,0,,{\c&H33D6FF&}A{\c&HFFFFFF&} calentar, corran
+Dialogue: 0,0:00:07.21,0:00:08.07,Karaoke,,0,0,0,,a {\c&H33D6FF&}CALENTAR,{\c&HFFFFFF&} corran
+Dialogue: 0,0:00:08.07,0:00:08.41,Karaoke,,0,0,0,,a calentar, {\c&H33D6FF&}CORRAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.41,0:00:08.57,Karaoke,,0,0,0,,{\c&H33D6FF&}POR{\c&HFFFFFF&} el de
+Dialogue: 0,0:00:08.57,0:00:08.69,Karaoke,,0,0,0,,por {\c&H33D6FF&}EL{\c&HFFFFFF&} de
+Dialogue: 0,0:00:08.69,0:00:08.79,Karaoke,,0,0,0,,por el {\c&H33D6FF&}DE{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.79,0:00:08.93,Karaoke,,0,0,0,,{\c&H33D6FF&}LA{\c&HFFFFFF&} LUZ.
+Dialogue: 0,0:00:08.93,0:00:09.11,Karaoke,,0,0,0,,la {\c&H33D6FF&}LUZ.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.54,0:00:10.52,Karaoke,,0,0,0,,{\c&H33D6FF&}BUENO,{\c&HFFFFFF&} aunque no
+Dialogue: 0,0:00:10.52,0:00:11.14,Karaoke,,0,0,0,,Bueno, {\c&H33D6FF&}AUNQUE{\c&HFFFFFF&} no
+Dialogue: 0,0:00:11.14,0:00:11.44,Karaoke,,0,0,0,,Bueno, aunque {\c&H33D6FF&}NO{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.44,0:00:11.64,Karaoke,,0,0,0,,{\c&H33D6FF&}HAYA{\c&HFFFFFF&} luz, no
+Dialogue: 0,0:00:11.64,0:00:12.22,Karaoke,,0,0,0,,haya {\c&H33D6FF&}LUZ,{\c&HFFFFFF&} no
+Dialogue: 0,0:00:12.22,0:00:12.44,Karaoke,,0,0,0,,haya luz, {\c&H33D6FF&}NO{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.44,0:00:12.56,Karaoke,,0,0,0,,{\c&H33D6FF&}TE{\c&HFFFFFF&} escapas de
+Dialogue: 0,0:00:12.56,0:00:12.98,Karaoke,,0,0,0,,te {\c&H33D6FF&}ESCAPAS{\c&HFFFFFF&} de
+Dialogue: 0,0:00:12.98,0:00:13.08,Karaoke,,0,0,0,,te escapas {\c&H33D6FF&}DE{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.08,0:00:13.22,Karaoke,,0,0,0,,{\c&H33D6FF&}IR{\c&HFFFFFF&} por las
+Dialogue: 0,0:00:13.22,0:00:13.38,Karaoke,,0,0,0,,ir {\c&H33D6FF&}POR{\c&HFFFFFF&} las
+Dialogue: 0,0:00:13.38,0:00:13.54,Karaoke,,0,0,0,,ir por {\c&H33D6FF&}LAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.54,0:00:14.02,Karaoke,,0,0,0,,{\c&H33D6FF&}TORTILLAS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.58,0:00:14.74,Karaoke,,0,0,0,,{\c&H33D6FF&}¡AY{\c&HFFFFFF&} no! El
+Dialogue: 0,0:00:14.74,0:00:15.74,Karaoke,,0,0,0,,¡Ay {\c&H33D6FF&}NO!{\c&HFFFFFF&} El
+Dialogue: 0,0:00:15.74,0:00:15.98,Karaoke,,0,0,0,,¡Ay no! {\c&H33D6FF&}EL{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.98,0:00:16.32,Karaoke,,0,0,0,,{\c&H33D6FF&}PORTÓN{\c&HFFFFFF&} eléctrico se
+Dialogue: 0,0:00:16.32,0:00:16.82,Karaoke,,0,0,0,,PORTÓN {\c&H33D6FF&}ELÉCTRICO{\c&HFFFFFF&} se
+Dialogue: 0,0:00:16.82,0:00:16.96,Karaoke,,0,0,0,,PORTÓN eléctrico {\c&H33D6FF&}SE{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.96,0:00:17.32,Karaoke,,0,0,0,,{\c&H33D6FF&}TRABÓ{\c&HFFFFFF&} y sin
+Dialogue: 0,0:00:17.32,0:00:17.44,Karaoke,,0,0,0,,trabó {\c&H33D6FF&}Y{\c&HFFFFFF&} sin
+Dialogue: 0,0:00:17.44,0:00:17.64,Karaoke,,0,0,0,,trabó y {\c&H33D6FF&}SIN{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.64,0:00:17.86,Karaoke,,0,0,0,,{\c&H33D6FF&}WIFI{\c&HFFFFFF&} como subo
+Dialogue: 0,0:00:17.86,0:00:18.16,Karaoke,,0,0,0,,WIFI {\c&H33D6FF&}COMO{\c&HFFFFFF&} subo
+Dialogue: 0,0:00:18.16,0:00:18.60,Karaoke,,0,0,0,,WIFI como {\c&H33D6FF&}SUBO{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.60,0:00:19.00,Karaoke,,0,0,0,,{\c&H33D6FF&}MITITO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.35,0:00:20.07,Karaoke,,0,0,0,,{\c&H33D6FF&}TRANQUILA,{\c&HFFFFFF&} vale. Ahorita
+Dialogue: 0,0:00:20.07,0:00:20.43,Karaoke,,0,0,0,,Tranquila, {\c&H33D6FF&}VALE.{\c&HFFFFFF&} Ahorita
+Dialogue: 0,0:00:20.43,0:00:20.69,Karaoke,,0,0,0,,Tranquila, vale. {\c&H33D6FF&}AHORITA{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.69,0:00:20.79,Karaoke,,0,0,0,,{\c&H33D6FF&}LO{\c&HFFFFFF&} inicio el
+Dialogue: 0,0:00:20.79,0:00:21.07,Karaoke,,0,0,0,,lo {\c&H33D6FF&}INICIO{\c&HFFFFFF&} el
+Dialogue: 0,0:00:21.07,0:00:21.17,Karaoke,,0,0,0,,lo inicio {\c&H33D6FF&}EL{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.17,0:00:21.41,Karaoke,,0,0,0,,{\c&H33D6FF&}MODEM{\c&HFFFFFF&} con los
+Dialogue: 0,0:00:21.41,0:00:21.53,Karaoke,,0,0,0,,modem {\c&H33D6FF&}CON{\c&HFFFFFF&} los
+Dialogue: 0,0:00:21.53,0:00:21.65,Karaoke,,0,0,0,,modem con {\c&H33D6FF&}LOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.65,0:00:21.87,Karaoke,,0,0,0,,{\c&H33D6FF&}DATOS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.40,0:00:22.56,Karaoke,,0,0,0,,{\c&H33D6FF&}NO{\c&HFFFFFF&} manches. En
+Dialogue: 0,0:00:22.56,0:00:23.46,Karaoke,,0,0,0,,No {\c&H33D6FF&}MANCHES.{\c&HFFFFFF&} En
+Dialogue: 0,0:00:23.46,0:00:23.70,Karaoke,,0,0,0,,No manches. {\c&H33D6FF&}EN{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.70,0:00:23.82,Karaoke,,0,0,0,,{\c&H33D6FF&}EL{\c&HFFFFFF&} NORTE nunca
+Dialogue: 0,0:00:23.82,0:00:24.02,Karaoke,,0,0,0,,el {\c&H33D6FF&}NORTE{\c&HFFFFFF&} nunca
+Dialogue: 0,0:00:24.02,0:00:24.24,Karaoke,,0,0,0,,el NORTE {\c&H33D6FF&}NUNCA{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.24,0:00:24.44,Karaoke,,0,0,0,,{\c&H33D6FF&}SE{\c&HFFFFFF&} va la
+Dialogue: 0,0:00:24.44,0:00:24.54,Karaoke,,0,0,0,,se {\c&H33D6FF&}VA{\c&HFFFFFF&} la
+Dialogue: 0,0:00:24.54,0:00:24.64,Karaoke,,0,0,0,,se va {\c&H33D6FF&}LA{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.64,0:00:24.76,Karaoke,,0,0,0,,{\c&H33D6FF&}LUZ{\c&HFFFFFF&} así, compa.
+Dialogue: 0,0:00:24.76,0:00:25.14,Karaoke,,0,0,0,,LUZ {\c&H33D6FF&}ASÍ,{\c&HFFFFFF&} compa.
+Dialogue: 0,0:00:25.14,0:00:25.48,Karaoke,,0,0,0,,LUZ así, {\c&H33D6FF&}COMPA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.55,0:00:27.19,Karaoke,,0,0,0,,{\c&H33D6FF&}ALLÁ,{\c&HFFFFFF&} GÜERO, mejor
+Dialogue: 0,0:00:27.19,0:00:27.63,Karaoke,,0,0,0,,Allá, {\c&H33D6FF&}GÜERO,{\c&HFFFFFF&} mejor
+Dialogue: 0,0:00:27.63,0:00:27.89,Karaoke,,0,0,0,,Allá, GÜERO, {\c&H33D6FF&}MEJOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.89,0:00:28.37,Karaoke,,0,0,0,,{\c&H33D6FF&}AYÚDALE{\c&HFFFFFF&} al Señor
+Dialogue: 0,0:00:28.37,0:00:28.51,Karaoke,,0,0,0,,AYÚDALE {\c&H33D6FF&}AL{\c&HFFFFFF&} Señor
+Dialogue: 0,0:00:28.51,0:00:28.75,Karaoke,,0,0,0,,AYÚDALE al {\c&H33D6FF&}SEÑOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.75,0:00:28.95,Karaoke,,0,0,0,,{\c&H33D6FF&}DE{\c&HFFFFFF&} la Luz.
+Dialogue: 0,0:00:28.95,0:00:29.07,Karaoke,,0,0,0,,de {\c&H33D6FF&}LA{\c&HFFFFFF&} Luz.
+Dialogue: 0,0:00:29.07,0:00:29.27,Karaoke,,0,0,0,,de la {\c&H33D6FF&}LUZ.{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.70,0:00:30.10,Karaoke,,0,0,0,,{\c&H33D6FF&}TRANQUILOS{\c&HFFFFFF&} todos, yo
+Dialogue: 0,0:00:30.10,0:00:30.64,Karaoke,,0,0,0,,Tranquilos {\c&H33D6FF&}TODOS,{\c&HFFFFFF&} yo
+Dialogue: 0,0:00:30.64,0:00:30.76,Karaoke,,0,0,0,,Tranquilos todos, {\c&H33D6FF&}YO{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.76,0:00:30.88,Karaoke,,0,0,0,,{\c&H33D6FF&}YA{\c&HFFFFFF&} le dije
+Dialogue: 0,0:00:30.88,0:00:30.92,Karaoke,,0,0,0,,ya {\c&H33D6FF&}LE{\c&HFFFFFF&} dije
+Dialogue: 0,0:00:30.92,0:00:31.10,Karaoke,,0,0,0,,ya le {\c&H33D6FF&}DIJE{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.10,0:00:31.18,Karaoke,,0,0,0,,{\c&H33D6FF&}AL{\c&HFFFFFF&} de la
+Dialogue: 0,0:00:31.18,0:00:31.24,Karaoke,,0,0,0,,al {\c&H33D6FF&}DE{\c&HFFFFFF&} la
+Dialogue: 0,0:00:31.24,0:00:31.34,Karaoke,,0,0,0,,al de {\c&H33D6FF&}LA{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.34,0:00:31.46,Karaoke,,0,0,0,,{\c&H33D6FF&}LUZ{\c&HFFFFFF&} que cabe
+Dialogue: 0,0:00:31.46,0:00:31.58,Karaoke,,0,0,0,,luz {\c&H33D6FF&}QUE{\c&HFFFFFF&} cabe
+Dialogue: 0,0:00:31.58,0:00:31.74,Karaoke,,0,0,0,,luz que {\c&H33D6FF&}CABE{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.74,0:00:32.00,Karaoke,,0,0,0,,{\c&H33D6FF&}JALAR.{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.40,0:00:32.52,Karaoke,,0,0,0,,{\c&H33D6FF&}NO{\c&HFFFFFF&} te hagas,
+Dialogue: 0,0:00:32.52,0:00:32.66,Karaoke,,0,0,0,,No {\c&H33D6FF&}TE{\c&HFFFFFF&} hagas,
+Dialogue: 0,0:00:32.66,0:00:32.94,Karaoke,,0,0,0,,No te {\c&H33D6FF&}HAGAS,{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.98,0:00:33.40,Karaoke,,0,0,0,,{\c&H33D6FF&}BRIAN,{\c&HFFFFFF&} si tú
+Dialogue: 0,0:00:33.40,0:00:33.48,Karaoke,,0,0,0,,BRIAN, {\c&H33D6FF&}SI{\c&HFFFFFF&} tú
+Dialogue: 0,0:00:33.48,0:00:33.62,Karaoke,,0,0,0,,BRIAN, si {\c&H33D6FF&}TÚ{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.62,0:00:33.68,Karaoke,,0,0,0,,{\c&H33D6FF&}NO{\c&HFFFFFF&} más estabas
+Dialogue: 0,0:00:33.68,0:00:33.80,Karaoke,,0,0,0,,no {\c&H33D6FF&}MÁS{\c&HFFFFFF&} estabas
+Dialogue: 0,0:00:33.80,0:00:34.08,Karaoke,,0,0,0,,no más {\c&H33D6FF&}ESTABAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.08,0:00:34.22,Karaoke,,0,0,0,,{\c&H33D6FF&}VIENDO{\c&HFFFFFF&} desde la
+Dialogue: 0,0:00:34.22,0:00:34.40,Karaoke,,0,0,0,,viendo {\c&H33D6FF&}DESDE{\c&HFFFFFF&} la
+Dialogue: 0,0:00:34.40,0:00:34.58,Karaoke,,0,0,0,,viendo desde {\c&H33D6FF&}LA{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.58,0:00:34.98,Karaoke,,0,0,0,,{\c&H33D6FF&}BANQUETA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.09,0:00:36.31,Karaoke,,0,0,0,,{\c&H33D6FF&}5{\c&HFFFFFF&} minutos sin
+Dialogue: 0,0:00:36.31,0:00:36.65,Karaoke,,0,0,0,,5 {\c&H33D6FF&}MINUTOS{\c&HFFFFFF&} sin
+Dialogue: 0,0:00:36.65,0:00:36.97,Karaoke,,0,0,0,,5 minutos {\c&H33D6FF&}SIN{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.97,0:00:37.21,Karaoke,,0,0,0,,{\c&H33D6FF&}LUZ{\c&HFFFFFF&} y ya
+Dialogue: 0,0:00:37.21,0:00:37.65,Karaoke,,0,0,0,,luz {\c&H33D6FF&}Y{\c&HFFFFFF&} ya
+Dialogue: 0,0:00:37.65,0:00:37.79,Karaoke,,0,0,0,,luz y {\c&H33D6FF&}YA{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.79,0:00:38.17,Karaoke,,0,0,0,,{\c&H33D6FF&}SIENTEN{\c&HFFFFFF&} el FIN
+Dialogue: 0,0:00:38.17,0:00:38.29,Karaoke,,0,0,0,,sienten {\c&H33D6FF&}EL{\c&HFFFFFF&} FIN
+Dialogue: 0,0:00:38.29,0:00:38.45,Karaoke,,0,0,0,,sienten el {\c&H33D6FF&}FIN{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.45,0:00:38.61,Karaoke,,0,0,0,,{\c&H33D6FF&}DEL{\c&HFFFFFF&} mundo. Aquí
+Dialogue: 0,0:00:38.61,0:00:39.13,Karaoke,,0,0,0,,del {\c&H33D6FF&}MUNDO.{\c&HFFFFFF&} Aquí
+Dialogue: 0,0:00:39.13,0:00:39.29,Karaoke,,0,0,0,,del mundo. {\c&H33D6FF&}AQUÍ{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.29,0:00:39.57,Karaoke,,0,0,0,,{\c&H33D6FF&}TENEMOS{\c&HFFFFFF&} CALEFACCIÓN propia,
+Dialogue: 0,0:00:39.57,0:00:40.13,Karaoke,,0,0,0,,tenemos {\c&H33D6FF&}CALEFACCIÓN{\c&HFFFFFF&} propia,
+Dialogue: 0,0:00:40.13,0:00:40.37,Karaoke,,0,0,0,,tenemos CALEFACCIÓN {\c&H33D6FF&}PROPIA,{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.61,0:00:40.73,Karaoke,,0,0,0,,{\c&H33D6FF&}MI{\c&HFFFFFF&} hijo.
+Dialogue: 0,0:00:40.61,0:00:40.71,Karaoke,,0,0,0,,mi {\c&H33D6FF&}HIJO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.20,0:00:41.34,Karaoke,,0,0,0,,{\c&H33D6FF&}YA{\c&HFFFFFF&} VOLVIÓ la
+Dialogue: 0,0:00:41.34,0:00:41.60,Karaoke,,0,0,0,,Ya {\c&H33D6FF&}VOLVIÓ{\c&HFFFFFF&} la
+Dialogue: 0,0:00:41.60,0:00:41.70,Karaoke,,0,0,0,,Ya VOLVIÓ {\c&H33D6FF&}LA{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.70,0:00:41.98,Karaoke,,0,0,0,,{\c&H33D6FF&}LUZ,{\c&HFFFFFF&} doña Leti.
+Dialogue: 0,0:00:41.98,0:00:42.08,Karaoke,,0,0,0,,luz, {\c&H33D6FF&}DOÑA{\c&HFFFFFF&} Leti.
+Dialogue: 0,0:00:42.08,0:00:42.40,Karaoke,,0,0,0,,luz, doña {\c&H33D6FF&}LETI.{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.70,0:00:42.78,Karaoke,,0,0,0,,{\c&H33D6FF&}SE{\c&HFFFFFF&} salvaron las
+Dialogue: 0,0:00:42.78,0:00:43.16,Karaoke,,0,0,0,,Se {\c&H33D6FF&}SALVARON{\c&HFFFFFF&} las
+Dialogue: 0,0:00:43.16,0:00:43.28,Karaoke,,0,0,0,,Se salvaron {\c&H33D6FF&}LAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.28,0:00:43.56,Karaoke,,0,0,0,,{\c&H33D6FF&}COCAS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.04,0:00:44.16,Karaoke,,0,0,0,,{\c&H33D6FF&}UN{\c&HFFFFFF&} día normal
+Dialogue: 0,0:00:44.16,0:00:44.26,Karaoke,,0,0,0,,Un {\c&H33D6FF&}DÍA{\c&HFFFFFF&} normal
+Dialogue: 0,0:00:44.26,0:00:44.54,Karaoke,,0,0,0,,Un día {\c&H33D6FF&}NORMAL{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.54,0:00:44.70,Karaoke,,0,0,0,,{\c&H33D6FF&}EN{\c&HFFFFFF&} mi COLONIA
+Dialogue: 0,0:00:44.70,0:00:44.80,Karaoke,,0,0,0,,en {\c&H33D6FF&}MI{\c&HFFFFFF&} COLONIA
+Dialogue: 0,0:00:44.80,0:00:45.52,Karaoke,,0,0,0,,en mi {\c&H33D6FF&}COLONIA{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.52,0:00:45.74,Karaoke,,0,0,0,,{\c&H33D6FF&}NI{\c&HFFFFFF&} en la
+Dialogue: 0,0:00:45.74,0:00:45.80,Karaoke,,0,0,0,,ni {\c&H33D6FF&}EN{\c&HFFFFFF&} la
+Dialogue: 0,0:00:45.80,0:00:45.90,Karaoke,,0,0,0,,ni en {\c&H33D6FF&}LA{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.90,0:00:46.06,Karaoke,,0,0,0,,{\c&H33D6FF&}TELE{\c&HFFFFFF&} es tanto
+Dialogue: 0,0:00:46.06,0:00:46.24,Karaoke,,0,0,0,,tele {\c&H33D6FF&}ES{\c&HFFFFFF&} tanto
+Dialogue: 0,0:00:46.24,0:00:46.42,Karaoke,,0,0,0,,tele es {\c&H33D6FF&}TANTO{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.42,0:00:46.68,Karaoke,,0,0,0,,{\c&H33D6FF&}DRAMA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.42,0:00:49.52,CTA,,0,0,0,,¿A qué vecino te pareces {\c&H33D6FF&}MÁS{\c&HFFFFFF&}?

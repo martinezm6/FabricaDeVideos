@@ -1,0 +1,114 @@
+{
+  "toma_id": "T08_FLASHBACK_INFANCIA",
+  "restauro_realidad_al_salir": true,
+  "estado_fin_toma": {
+    "episodio_id": "EP_T06_TEST_YAW_314",
+    "escenario_actual": "COLONIA_PLACITA",
+    "hora": "tarde",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "recuerdo_torneo_pasado",
+      "tipo": "recuerdo",
+      "profundidad": 1
+    },
+    "vestuarios": {
+      "ElBrian": "jersey",
+      "Mama": "base",
+      "ElKevin": "kevin_01",
+      "LaChayo": "chayo_01",
+      "ElMike": "jersey"
+    },
+    "posiciones": {
+      "ElBrian": "izquierda",
+      "Mama": "derecha",
+      "ElKevin": "banqueta_norte_der",
+      "MaestraVero": "escritorio_maestra",
+      "LaChayo": "banqueta_norte_izq",
+      "ElMike": "derecha"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "tropezar_comico",
+      "Mama": "reclamar",
+      "ElKevin": "girar_ojos",
+      "MaestraVero": "descubrir_mentira",
+      "LaChayo": "organizar_cooperacion",
+      "ElMike": "reir_exagerado"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      },
+      "boletos_rifa": {
+        "prop_id": "boletos_rifa",
+        "portador": "LaChayo",
+        "slot": "hand_R"
+      },
+      "balon": {
+        "prop_id": "balon",
+        "portador": "ElMike",
+        "slot": "hand_R"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [
+      "GAG_09_DONA_CUBETAS"
+    ],
+    "relaciones_temporales": []
+  },
+  "estado_salida_para_siguiente": {
+    "episodio_id": "EP_T06_TEST_YAW_314",
+    "escenario_actual": "COLONIA_CALLE_BRIAN",
+    "hora": "tarde",
+    "clima": "despejado",
+    "realidad_activa": {
+      "nombre": "REALIDAD",
+      "tipo": "realidad",
+      "profundidad": 0
+    },
+    "vestuarios": {
+      "ElBrian": "bryan_01",
+      "Mama": "base",
+      "ElKevin": "kevin_01",
+      "LaChayo": "chayo_01"
+    },
+    "posiciones": {
+      "ElBrian": "banqueta_norte_centro",
+      "Mama": "derecha",
+      "ElKevin": "banqueta_norte_der",
+      "MaestraVero": "escritorio_maestra",
+      "LaChayo": "banqueta_norte_izq"
+    },
+    "orientaciones": {},
+    "expresiones": {
+      "ElBrian": "presumir",
+      "Mama": "reclamar",
+      "ElKevin": "girar_ojos",
+      "MaestraVero": "descubrir_mentira",
+      "LaChayo": "organizar_cooperacion"
+    },
+    "props_portadores": {
+      "cuaderno_brian": {
+        "prop_id": "cuaderno",
+        "portador": "ElBrian",
+        "slot": "hand_L"
+      },
+      "boletos_rifa": {
+        "prop_id": "boletos_rifa",
+        "portador": "LaChayo",
+        "slot": "hand_R"
+      }
+    },
+    "props_superficies": {},
+    "puertas": {},
+    "vehiculos": {},
+    "gags_activos": [
+      "GAG_09_DONA_CUBETAS"
+    ],
+    "relaciones_temporales": []
+  }
+}

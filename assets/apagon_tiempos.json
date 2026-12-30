@@ -1,0 +1,176 @@
+{
+  "total_dur": 49.625,
+  "fps": 30,
+  "total_frames": 1489,
+  "clips": [
+    {
+      "id": "L01",
+      "personaje": "BRIAN",
+      "texto": "Un día tranquilo en mi colonia... hasta que truena el transformador.",
+      "pausa_post": 0.45,
+      "hi": [
+        "COLONIA",
+        "TRANSFORMADOR"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L01.wav",
+      "start": 0.4,
+      "end": 3.104,
+      "dur": 2.704
+    },
+    {
+      "id": "L02",
+      "personaje": "LETY",
+      "texto": "¡Se fue la luz, mijito! Mis refrescos se van a calentar, corran por el de la luz!",
+      "pausa_post": 0.25,
+      "hi": [
+        "LUZ",
+        "REFRESCOS"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L02.wav",
+      "start": 3.554,
+      "end": 9.29,
+      "dur": 5.736
+    },
+    {
+      "id": "L03",
+      "personaje": "MAMA",
+      "texto": "¡Brian! Aunque no haya luz, no te escapas de ir por las tortillas.",
+      "pausa_post": 0.3,
+      "hi": [
+        "BRIAN",
+        "TORTILLAS"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L03.wav",
+      "start": 9.54,
+      "end": 14.276,
+      "dur": 4.736
+    },
+    {
+      "id": "L04",
+      "personaje": "VALERIA",
+      "texto": "¡Ay no! El portón eléctrico se trabó y sin wifi cómo subo mi TikTok.",
+      "pausa_post": 0.25,
+      "hi": [
+        "PORTÓN",
+        "WIFI",
+        "TIKTOK"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L04.wav",
+      "start": 14.576,
+      "end": 19.098,
+      "dur": 4.522
+    },
+    {
+      "id": "L05",
+      "personaje": "SANTI",
+      "texto": "Tranquila, Vale, ahorita reinicio el módem con los datos.",
+      "pausa_post": 0.3,
+      "hi": [
+        "MÓDEM",
+        "DATOS"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L05.wav",
+      "start": 19.348,
+      "end": 22.097,
+      "dur": 2.749
+    },
+    {
+      "id": "L06",
+      "personaje": "GUERO",
+      "texto": "¡No manches! En el norte nunca se va la luz así, compa.",
+      "pausa_post": 0.25,
+      "hi": [
+        "NORTE",
+        "LUZ"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L06.wav",
+      "start": 22.397,
+      "end": 26.3,
+      "dur": 3.903
+    },
+    {
+      "id": "L07",
+      "personaje": "CHAYO",
+      "texto": "¡Ay ya, Güero, mejor ayúdale al señor de la luz!",
+      "pausa_post": 0.3,
+      "hi": [
+        "GÜERO",
+        "AYÚDALE"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L07.wav",
+      "start": 26.55,
+      "end": 29.397,
+      "dur": 2.847
+    },
+    {
+      "id": "L08",
+      "personaje": "BRIAN",
+      "texto": "Tranquilos todos, yo ya le dije al de la luz qué cable jalar.",
+      "pausa_post": 0.25,
+      "hi": [
+        "CABLE",
+        "JALAR"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L08.wav",
+      "start": 29.697,
+      "end": 32.151,
+      "dur": 2.455
+    },
+    {
+      "id": "L09",
+      "personaje": "MIKE",
+      "texto": "¡No te hagas, Brian, si tú nomás estabas viendo desde la banqueta!",
+      "pausa_post": 0.35,
+      "hi": [
+        "BRIAN",
+        "BANQUETA"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L09.wav",
+      "start": 32.401,
+      "end": 35.743,
+      "dur": 3.342
+    },
+    {
+      "id": "L10",
+      "personaje": "DON_BETO",
+      "texto": "Cinco minutos sin luz y ya sienten el fin del mundo... aquí tenemos calefacción propia, mijo.",
+      "pausa_post": 0.45,
+      "hi": [
+        "FIN",
+        "CALEFACCIÓN"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L10.wav",
+      "start": 36.093,
+      "end": 40.747,
+      "dur": 4.654
+    },
+    {
+      "id": "L11",
+      "personaje": "KEVIN",
+      "texto": "¡Ya volvió la luz, Doña Lety! ¡Se salvaron las cocas!",
+      "pausa_post": 0.3,
+      "hi": [
+        "VOLVIÓ",
+        "COCAS"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L11.wav",
+      "start": 41.197,
+      "end": 43.738,
+      "dur": 2.54
+    },
+    {
+      "id": "L12",
+      "personaje": "BRIAN",
+      "texto": "Un día normal en mi colonia... ni en la tele hay tanto drama.",
+      "pausa_post": 1.15,
+      "hi": [
+        "COLONIA",
+        "DRAMA"
+      ],
+      "file": "C:\\Users\\jaque\\.gemini\\antigravity\\scratch\\fabrica-videos\\assets\\_tmp_apagon_audio\\L12.wav",
+      "start": 44.038,
+      "end": 48.125,
+      "dur": 4.088
+    }
+  ]
+}

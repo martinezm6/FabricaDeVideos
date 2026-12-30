@@ -1,0 +1,277 @@
+{
+  "version_motor": "5.0.1",
+  "tomas": {
+    "T06_DESPERTAR_SALON": {
+      "mp4": "coordinacion/evidencias/EB-T-0002/r01/e01/antigravity/tomas_completas_aisladas/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T06_DESPERTAR_SALON_preview.mp4",
+      "hoja_contacto": "coordinacion/evidencias/EB-T-0002/r01/e01/antigravity/revision_tomas_completas/hoja_toma_completa_T06_DESPERTAR_SALON.png",
+      "frames_muestreados": [
+        1,
+        39,
+        87,
+        135,
+        187,
+        240
+      ],
+      "ffprobe": {
+        "archivo": "T06_DESPERTAR_SALON_preview.mp4",
+        "video_streams": 1,
+        "audio_streams": 0,
+        "codec": "h264",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "30/1",
+        "nb_read_frames": 240,
+        "duration_s": 8.0,
+        "size_bytes": 726864
+      },
+      "camara": {
+        "toma_id": "T06_DESPERTAR_SALON",
+        "camara_solicitada": "reaccion",
+        "camara_resuelta": "reaccion",
+        "objetivo_solicitado": null,
+        "objetivo_resuelto": [
+          "ElBrian"
+        ],
+        "fuente_objetivo": "auto_sujeto_reaccion",
+        "angulo_yaw_solicitado": null,
+        "unidad_angulo_yaw": "radianes",
+        "facing_yaw_base": 3.0528,
+        "facing_yaw_resuelto": 3.0528,
+        "fuente_facing_yaw": "auto_orientacion_sujeto",
+        "wfront_visible": true,
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -1.617,
+          2.214,
+          2.019
+        ],
+        "lens": 38.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -1.617,
+              2.214,
+              2.019
+            ],
+            "lens": 38.0,
+            "facing_yaw": 3.0528,
+            "wfront_visible": true
+          }
+        ]
+      },
+      "tiempo_construccion_s": 1.01,
+      "tiempo_render_s": 53.452,
+      "memoria_rss_mb": 1335.7
+    },
+    "T09_CANCHA_RETA": {
+      "mp4": "coordinacion/evidencias/EB-T-0002/r01/e01/antigravity/tomas_completas_aisladas/EP_PRUEBA_T_DIA_EN_SAN_JUDAS/tomas/T09_CANCHA_RETA_preview.mp4",
+      "hoja_contacto": "coordinacion/evidencias/EB-T-0002/r01/e01/antigravity/revision_tomas_completas/hoja_toma_completa_T09_CANCHA_RETA.png",
+      "frames_muestreados": [
+        1,
+        45,
+        100,
+        156,
+        216,
+        277
+      ],
+      "ffprobe": {
+        "archivo": "T09_CANCHA_RETA_preview.mp4",
+        "video_streams": 1,
+        "audio_streams": 0,
+        "codec": "h264",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "30/1",
+        "nb_read_frames": 277,
+        "duration_s": 9.233,
+        "size_bytes": 552987
+      },
+      "camara": {
+        "toma_id": "T09_CANCHA_RETA",
+        "camara_solicitada": "grupo_tres_mas",
+        "camara_resuelta": "grupo_tres_mas",
+        "objetivo_solicitado": null,
+        "objetivo_resuelto": null,
+        "fuente_objetivo": "todos_los_sujetos",
+        "angulo_yaw_solicitado": null,
+        "unidad_angulo_yaw": "radianes",
+        "facing_yaw_base": 0.0,
+        "facing_yaw_resuelto": 0.0,
+        "fuente_facing_yaw": "escenario_defecto",
+        "wfront_visible": false,
+        "ok": true,
+        "intentos": 2,
+        "recuperacion_aplicada": true,
+        "cam_loc": [
+          18.995,
+          15.647,
+          2.136
+        ],
+        "lens": 22.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": false,
+            "errores": [
+              {
+                "code": "CAMERA_INSIDE_SOLID",
+                "frame": 1,
+                "object": "AVN_19.5_b",
+                "message": "Cámara en (18.99, 12.35, 2.04) está DENTRO del sólido 'AVN_19.5_b'."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 1,
+                "object": "AVN_19.5_st",
+                "message": "Línea de visión hacia 'ElMike' (dist=9.35 m) bloqueada por 'AVN_19.5_st' a 0.89 m de la cámara."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 1,
+                "object": "AVN_19.5_b",
+                "message": "Línea de visión hacia 'ElGuero' (dist=9.35 m) bloqueada por 'AVN_19.5_b' a 1.98 m de la cámara."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 1,
+                "object": "AVN_19.5_b",
+                "message": "Línea de visión hacia 'ElBrian' (dist=9.02 m) bloqueada por 'AVN_19.5_b' a 1.95 m de la cámara."
+              },
+              {
+                "code": "CAMERA_INSIDE_SOLID",
+                "frame": 69,
+                "object": "AVN_19.5_b",
+                "message": "Cámara en (18.99, 12.35, 2.04) está DENTRO del sólido 'AVN_19.5_b'."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 69,
+                "object": "AVN_19.5_st",
+                "message": "Línea de visión hacia 'ElMike' (dist=9.16 m) bloqueada por 'AVN_19.5_st' a 0.91 m de la cámara."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 69,
+                "object": "AVN_19.5_b",
+                "message": "Línea de visión hacia 'ElGuero' (dist=9.23 m) bloqueada por 'AVN_19.5_b' a 1.98 m de la cámara."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 69,
+                "object": "AVN_19.5_b",
+                "message": "Línea de visión hacia 'ElBrian' (dist=8.92 m) bloqueada por 'AVN_19.5_b' a 1.95 m de la cámara."
+              },
+              {
+                "code": "CAMERA_INSIDE_SOLID",
+                "frame": 138,
+                "object": "AVN_19.5_b",
+                "message": "Cámara en (18.99, 12.35, 2.04) está DENTRO del sólido 'AVN_19.5_b'."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 138,
+                "object": "AVN_19.5_st",
+                "message": "Línea de visión hacia 'ElMike' (dist=9.14 m) bloqueada por 'AVN_19.5_st' a 0.91 m de la cámara."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 138,
+                "object": "AVN_19.5_b",
+                "message": "Línea de visión hacia 'ElGuero' (dist=9.18 m) bloqueada por 'AVN_19.5_b' a 1.98 m de la cámara."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 138,
+                "object": "AVN_19.5_b",
+                "message": "Línea de visión hacia 'ElBrian' (dist=8.91 m) bloqueada por 'AVN_19.5_b' a 1.95 m de la cámara."
+              },
+              {
+                "code": "CAMERA_INSIDE_SOLID",
+                "frame": 207,
+                "object": "AVN_19.5_b",
+                "message": "Cámara en (18.99, 12.35, 2.04) está DENTRO del sólido 'AVN_19.5_b'."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 207,
+                "object": "AVN_19.5_st",
+                "message": "Línea de visión hacia 'ElMike' (dist=9.28 m) bloqueada por 'AVN_19.5_st' a 0.91 m de la cámara."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 207,
+                "object": "AVN_19.5_b",
+                "message": "Línea de visión hacia 'ElGuero' (dist=9.20 m) bloqueada por 'AVN_19.5_b' a 1.98 m de la cámara."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 207,
+                "object": "AVN_19.5_b",
+                "message": "Línea de visión hacia 'ElBrian' (dist=8.86 m) bloqueada por 'AVN_19.5_b' a 1.95 m de la cámara."
+              },
+              {
+                "code": "CAMERA_INSIDE_SOLID",
+                "frame": 277,
+                "object": "AVN_19.5_b",
+                "message": "Cámara en (18.99, 12.35, 2.04) está DENTRO del sólido 'AVN_19.5_b'."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 277,
+                "object": "AVN_19.5_st",
+                "message": "Línea de visión hacia 'ElMike' (dist=9.26 m) bloqueada por 'AVN_19.5_st' a 0.90 m de la cámara."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 277,
+                "object": "AVN_19.5_b",
+                "message": "Línea de visión hacia 'ElGuero' (dist=9.19 m) bloqueada por 'AVN_19.5_b' a 1.98 m de la cámara."
+              },
+              {
+                "code": "SUBJECT_LINE_OF_SIGHT_BLOCKED",
+                "frame": 277,
+                "object": "AVN_19.5_b",
+                "message": "Línea de visión hacia 'ElBrian' (dist=8.86 m) bloqueada por 'AVN_19.5_b' a 1.95 m de la cámara."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              18.995,
+              12.352,
+              2.036
+            ],
+            "lens": 24.0,
+            "facing_yaw": 0.0,
+            "wfront_visible": false
+          },
+          {
+            "paso": 1,
+            "estrategia": "acercar_camara_angular_22mm",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              18.995,
+              15.647,
+              2.136
+            ],
+            "lens": 22.0,
+            "facing_yaw": 0.0,
+            "wfront_visible": false
+          }
+        ]
+      },
+      "tiempo_construccion_s": 59.653,
+      "tiempo_render_s": 138.487,
+      "memoria_rss_mb": 1899.3
+    }
+  }
+}

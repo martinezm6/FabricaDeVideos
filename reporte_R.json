@@ -1,0 +1,361 @@
+{
+  "version_motor": "5.0.0",
+  "fecha_utc": "2026-12-30T04:01:18Z",
+  "episodio_id": "EP_PRUEBA_R_REFRESCO",
+  "titulo": "El Refresco de la Concordia",
+  "modo_produccion": "final",
+  "ok": true,
+  "video_exportado": "validacion_R_segundo_episodio.mp4",
+  "metricas_tiempo_y_rendimiento": {
+    "tiempo_total_reloj_s": 219.436,
+    "tiempo_construccion_escenas_s": 32.851,
+    "tiempo_render_blender_s": 163.855,
+    "memoria_pico_rss_mb": 1564.9,
+    "tomas_totales": 5,
+    "tomas_procesadas": 5,
+    "cache_hits": 3,
+    "cache_misses": 2,
+    "frames_totales_episodio": 630,
+    "duracion_final_s": 21.0,
+    "frames_renderizados_ahora": 250,
+    "frames_reutilizados_cache": 390,
+    "recuperaciones_camara_automaticas": 1
+  },
+  "recursos_cargados": {
+    "personajes": [
+      "DonaLety",
+      "ElBrian",
+      "ElKevin"
+    ],
+    "animales": [],
+    "incidentales": [],
+    "escenarios": [
+      "COLONIA_GUADALUPANA",
+      "interior_la_guadalupana"
+    ],
+    "vestuarios": [
+      "base"
+    ],
+    "props": [
+      "refresco"
+    ],
+    "camaras": [
+      "conversacion_dos",
+      "mostrador_dos",
+      "seguimiento_caminata"
+    ],
+    "actuaciones": [
+      "brazos_cruzados",
+      "camara_post_estupidez",
+      "ceja_lenta",
+      "desprecio_absoluto",
+      "dudar_explicacion",
+      "entregar_objeto",
+      "esperar_respuesta",
+      "orgullo",
+      "pedir_permiso",
+      "presumir"
+    ],
+    "estilos": [
+      "REALIDAD"
+    ],
+    "transiciones": [
+      "barrido_lateral",
+      "corte_directo"
+    ],
+    "efectos": [
+      "gota_sudor"
+    ],
+    "gags": [],
+    "vehiculos": []
+  },
+  "continuidad": {
+    "tipo": "CONTINUIDAD_PARCIAL",
+    "canon_modificado": false,
+    "alertas": []
+  },
+  "tomas": [
+    {
+      "toma_id": "R01_EXTERIOR_ENTRADA",
+      "mode": "final",
+      "ok": true,
+      "desde_cache": true,
+      "motivo_cache": "cache_mp4_valida",
+      "hash": "e65b68745c6db2981466d30e",
+      "tiempo_construccion_s": 0.0,
+      "tiempo_render_s": 0.0,
+      "frames_renderizados": 0,
+      "frames_reutilizados": 120
+    },
+    {
+      "toma_id": "R02_INTERIOR_LLEGADA",
+      "mode": "final",
+      "ok": true,
+      "desde_cache": true,
+      "motivo_cache": "cache_mp4_valida",
+      "hash": "c19bbcf7bf6f14b8c9e81b4f",
+      "tiempo_construccion_s": 0.0,
+      "tiempo_render_s": 0.0,
+      "frames_renderizados": 0,
+      "frames_reutilizados": 120
+    },
+    {
+      "toma_id": "R03_MOSTRADOR_ENTREGA",
+      "mode": "final",
+      "ok": true,
+      "desde_cache": true,
+      "motivo_cache": "cache_mp4_valida",
+      "hash": "dc6055b7309971dea70fa837",
+      "tiempo_construccion_s": 0.0,
+      "tiempo_render_s": 0.0,
+      "frames_renderizados": 0,
+      "frames_reutilizados": 150
+    },
+    {
+      "toma_id": "R04_INTERIOR_SALIDA",
+      "mode": "final",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 0.855,
+      "tiempo_render_s": 46.022,
+      "memoria_rss_mb": 889.2,
+      "frames_renderizados": 110,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 110,
+      "camara": {
+        "toma_id": "R04_INTERIOR_SALIDA",
+        "camara_solicitada": "mostrador_dos",
+        "camara_resuelta": "mostrador_dos",
+        "ok": true,
+        "intentos": 4,
+        "recuperacion_aplicada": true,
+        "cam_loc": [
+          0.696,
+          -4.126,
+          2.058
+        ],
+        "lens": 22.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 55,
+                "object": "ElBrian",
+                "message": "Personaje 'ElBrian' FUERA DEL ENCUADRE (cabeza uv=(-0.01, 0.60, z=2.33))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 82,
+                "object": "ElBrian",
+                "message": "Personaje 'ElBrian' FUERA DEL ENCUADRE (cabeza uv=(-0.14, 0.60, z=2.25))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 110,
+                "object": "ElBrian",
+                "message": "Personaje 'ElBrian' FUERA DEL ENCUADRE (cabeza uv=(-0.15, 0.60, z=2.24))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              0.413,
+              -3.144,
+              1.938
+            ],
+            "lens": 22.0
+          },
+          {
+            "paso": 1,
+            "estrategia": "recalcular_objetivo_gorras",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 82,
+                "object": "ElBrian",
+                "message": "Personaje 'ElBrian' FUERA DEL ENCUADRE (cabeza uv=(-0.10, 0.61, z=2.42))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 110,
+                "object": "ElBrian",
+                "message": "Personaje 'ElBrian' FUERA DEL ENCUADRE (cabeza uv=(-0.10, 0.61, z=2.41))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              0.464,
+              -3.319,
+              1.988
+            ],
+            "lens": 22.0
+          },
+          {
+            "paso": 2,
+            "estrategia": "ajustar_altura",
+            "ok": false,
+            "errores": [
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 82,
+                "object": "ElBrian",
+                "message": "Personaje 'ElBrian' FUERA DEL ENCUADRE (cabeza uv=(-0.07, 0.58, z=2.53))."
+              },
+              {
+                "code": "SUBJECT_OUT_OF_FRAME",
+                "frame": 110,
+                "object": "ElBrian",
+                "message": "Personaje 'ElBrian' FUERA DEL ENCUADRE (cabeza uv=(-0.08, 0.58, z=2.52))."
+              }
+            ],
+            "advertencias": [],
+            "cam_loc": [
+              0.494,
+              -3.425,
+              2.238
+            ],
+            "lens": 22.0
+          },
+          {
+            "paso": 3,
+            "estrategia": "ajustar_distancia",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              0.696,
+              -4.126,
+              2.058
+            ],
+            "lens": 22.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 110,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [],
+        "cuarta_pared_frames": 0
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "df0f8203d1ec8008bc665f19",
+      "clip_toma": "producciones/EP_PRUEBA_R_REFRESCO/tomas/R04_INTERIOR_SALIDA_final.mp4"
+    },
+    {
+      "toma_id": "R05_EXTERIOR_CONTINUIDAD_KEVIN",
+      "mode": "final",
+      "ok": true,
+      "error": null,
+      "tiempo_construccion_s": 31.996,
+      "tiempo_render_s": 117.833,
+      "memoria_rss_mb": 1564.9,
+      "frames_renderizados": 140,
+      "frames_reutilizados": 0,
+      "frames_totales_toma": 140,
+      "camara": {
+        "toma_id": "R05_EXTERIOR_CONTINUIDAD_KEVIN",
+        "camara_solicitada": "conversacion_dos",
+        "camara_resuelta": "conversacion_dos",
+        "ok": true,
+        "intentos": 1,
+        "recuperacion_aplicada": false,
+        "cam_loc": [
+          -13.273,
+          0.325,
+          1.974
+        ],
+        "lens": 30.0,
+        "historial": [
+          {
+            "paso": 0,
+            "estrategia": "encuadre_inicial",
+            "ok": true,
+            "errores": [],
+            "advertencias": [],
+            "cam_loc": [
+              -13.273,
+              0.325,
+              1.974
+            ],
+            "lens": 30.0
+          }
+        ]
+      },
+      "actuacion": {
+        "frames_animados": 140,
+        "transferencias_ejecutadas": 0,
+        "oyentes_automaticos": [
+          "ElKevin"
+        ],
+        "cuarta_pared_frames": 51
+      },
+      "efectos_3d": {
+        "estilo": "REALIDAD",
+        "lod_stats": null,
+        "fx_3d": [
+          {
+            "tipo": "gota_sudor",
+            "personaje": "ElBrian",
+            "f0": 90,
+            "f1": 140
+          }
+        ],
+        "cuarta_pared": []
+      },
+      "storyboard_pngs": [],
+      "desde_cache": false,
+      "hash": "0aebf731bf9f2e9c5e49b5ec",
+      "clip_toma": "producciones/EP_PRUEBA_R_REFRESCO/tomas/R05_EXTERIOR_CONTINUIDAD_KEVIN_final.mp4"
+    }
+  ],
+  "control_calidad": {
+    "episodio_id": "EP_PRUEBA_R_REFRESCO",
+    "video": "validacion_R_segundo_episodio.mp4",
+    "mode": "final",
+    "verificacion_automatica": {
+      "ok": true,
+      "errores": [],
+      "advertencias": [],
+      "ffprobe": {
+        "ok": true,
+        "width": 1080,
+        "height": 1920,
+        "codec": "h264",
+        "fps": 30.0,
+        "frames": 630,
+        "duration_s": 21.0,
+        "size_bytes": 4326120,
+        "streams_audio": 0
+      },
+      "esperado": {
+        "resolucion": [
+          1080,
+          1920
+        ],
+        "fps": 30,
+        "frames": 630,
+        "duracion_s": 21.0,
+        "streams_audio": 0
+      },
+      "hoja_contacto": "hoja_contacto_R.png",
+      "muestras_analizadas": 15
+    },
+    "revision_visual_humana": {
+      "estado": "PENDIENTE",
+      "nota": "Las comprobaciones automaticas verifican integridad tecnica y senal basica; inspeccionar visualmente la hoja de contacto y el video antes de declarar aprobacion artistica."
+    }
+  },
+  "errores": [],
+  "advertencias": []
+}

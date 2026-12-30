@@ -1,0 +1,665 @@
+{
+  "lineup_personajes_completo.png": {
+    "title": "EL BRIAN — ELENCO COMPLETO (24 PERSONAJES, ESCALAS CANÓNICAS)",
+    "labels": [
+      {
+        "id": "ElBrian",
+        "label": "El Brian",
+        "px": 198,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElKevin",
+        "label": "El Kevin",
+        "px": 320,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElMike",
+        "label": "El Mike",
+        "px": 442,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElGuero",
+        "label": "El Güero",
+        "px": 564,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "LaChayo",
+        "label": "La Chayo",
+        "px": 686,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "Ximena",
+        "label": "Ximena",
+        "px": 808,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElSanti",
+        "label": "El Santi",
+        "px": 929,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "Mama",
+        "label": "Doña Rosaura",
+        "px": 1051,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonRicardo",
+        "label": "Don Ricardo",
+        "px": 1173,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonaLety",
+        "label": "Doña Lety",
+        "px": 1295,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonTono",
+        "label": "Don Toño",
+        "px": 1417,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "TioRafa",
+        "label": "Tío Rafa",
+        "px": 1539,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "SenoraPatricia",
+        "label": "Señora Patricia",
+        "px": 1660,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "MaestraVero",
+        "label": "Maestra Vero",
+        "px": 1782,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "LaValeria",
+        "label": "La Valeria",
+        "px": 1904,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "LaYuli",
+        "label": "La Yuli",
+        "px": 2026,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonaMeche",
+        "label": "Doña Meche",
+        "px": 2148,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "AbueLupita",
+        "label": "Abue Lupita",
+        "px": 2270,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonChepe",
+        "label": "Don Chepe",
+        "px": 2391,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "TioBeto",
+        "label": "Tío Beto (El Pollero)",
+        "px": 2513,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonBeto",
+        "label": "Don Beto",
+        "px": 2635,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElFlaco",
+        "label": "El Flaco",
+        "px": 2757,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElChuy",
+        "label": "El Chuy",
+        "px": 2879,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElGuicho",
+        "label": "El Güicho",
+        "px": 3001,
+        "py": 661,
+        "row": 0
+      }
+    ],
+    "two_rows": true
+  },
+  "lineup_personajes_posterior.png": {
+    "title": "EL BRIAN — VISTA POSTERIOR DEL ELENCO (24 PERSONAJES)",
+    "labels": [
+      {
+        "id": "ElBrian",
+        "label": "El Brian",
+        "px": 198,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElKevin",
+        "label": "El Kevin",
+        "px": 320,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElMike",
+        "label": "El Mike",
+        "px": 442,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElGuero",
+        "label": "El Güero",
+        "px": 564,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "LaChayo",
+        "label": "La Chayo",
+        "px": 686,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "Ximena",
+        "label": "Ximena",
+        "px": 808,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElSanti",
+        "label": "El Santi",
+        "px": 929,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "Mama",
+        "label": "Doña Rosaura",
+        "px": 1051,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonRicardo",
+        "label": "Don Ricardo",
+        "px": 1173,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonaLety",
+        "label": "Doña Lety",
+        "px": 1295,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonTono",
+        "label": "Don Toño",
+        "px": 1417,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "TioRafa",
+        "label": "Tío Rafa",
+        "px": 1539,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "SenoraPatricia",
+        "label": "Señora Patricia",
+        "px": 1660,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "MaestraVero",
+        "label": "Maestra Vero",
+        "px": 1782,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "LaValeria",
+        "label": "La Valeria",
+        "px": 1904,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "LaYuli",
+        "label": "La Yuli",
+        "px": 2026,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonaMeche",
+        "label": "Doña Meche",
+        "px": 2148,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "AbueLupita",
+        "label": "Abue Lupita",
+        "px": 2270,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonChepe",
+        "label": "Don Chepe",
+        "px": 2391,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "TioBeto",
+        "label": "Tío Beto (El Pollero)",
+        "px": 2513,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "DonBeto",
+        "label": "Don Beto",
+        "px": 2635,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElFlaco",
+        "label": "El Flaco",
+        "px": 2757,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElChuy",
+        "label": "El Chuy",
+        "px": 2879,
+        "py": 661,
+        "row": 0
+      },
+      {
+        "id": "ElGuicho",
+        "label": "El Güicho",
+        "px": 3001,
+        "py": 661,
+        "row": 0
+      }
+    ],
+    "two_rows": true
+  },
+  "lineup_ninos_adolescentes.png": {
+    "title": "GRUPO 1 — NIÑOS Y ADOLESCENTES",
+    "labels": [
+      {
+        "id": "ElBrian",
+        "label": "El Brian",
+        "px": 279,
+        "py": 737,
+        "row": 0
+      },
+      {
+        "id": "ElKevin",
+        "label": "El Kevin",
+        "px": 506,
+        "py": 737,
+        "row": 0
+      },
+      {
+        "id": "ElMike",
+        "label": "El Mike",
+        "px": 733,
+        "py": 737,
+        "row": 0
+      },
+      {
+        "id": "ElGuero",
+        "label": "El Güero",
+        "px": 960,
+        "py": 737,
+        "row": 0
+      },
+      {
+        "id": "LaChayo",
+        "label": "La Chayo",
+        "px": 1186,
+        "py": 737,
+        "row": 0
+      },
+      {
+        "id": "Ximena",
+        "label": "Ximena",
+        "px": 1413,
+        "py": 737,
+        "row": 0
+      },
+      {
+        "id": "ElSanti",
+        "label": "El Santi",
+        "px": 1640,
+        "py": 737,
+        "row": 0
+      }
+    ],
+    "two_rows": false
+  },
+  "lineup_familia_brian.png": {
+    "title": "FAMILIA RAMÍREZ LÓPEZ (AV. PRINCIPAL #205)",
+    "labels": [
+      {
+        "id": "DonRicardo",
+        "label": "Don Ricardo",
+        "px": 398,
+        "py": 865,
+        "row": 0
+      },
+      {
+        "id": "Mama",
+        "label": "Doña Rosaura",
+        "px": 772,
+        "py": 865,
+        "row": 0
+      },
+      {
+        "id": "ElBrian",
+        "label": "El Brian",
+        "px": 1147,
+        "py": 865,
+        "row": 0
+      },
+      {
+        "id": "Ximena",
+        "label": "Ximena",
+        "px": 1521,
+        "py": 865,
+        "row": 0
+      }
+    ],
+    "two_rows": false
+  },
+  "lineup_amigos_brian.png": {
+    "title": "AMIGOS Y BANDA DE BRIAN",
+    "labels": [
+      {
+        "id": "ElBrian",
+        "label": "El Brian",
+        "px": 306,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "ElKevin",
+        "label": "El Kevin",
+        "px": 568,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "ElMike",
+        "label": "El Mike",
+        "px": 829,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "ElGuero",
+        "label": "El Güero",
+        "px": 1090,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "LaChayo",
+        "label": "La Chayo",
+        "px": 1351,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "ElSanti",
+        "label": "El Santi",
+        "px": 1613,
+        "py": 767,
+        "row": 0
+      }
+    ],
+    "two_rows": false
+  },
+  "lineup_comerciantes.png": {
+    "title": "COMERCIANTES Y ESCUELA",
+    "labels": [
+      {
+        "id": "DonaLety",
+        "label": "Doña Lety",
+        "px": 306,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "DonTono",
+        "label": "Don Toño",
+        "px": 568,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "TioRafa",
+        "label": "Tío Rafa",
+        "px": 829,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "SenoraPatricia",
+        "label": "Señora Patricia",
+        "px": 1090,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "MaestraVero",
+        "label": "Maestra Vero",
+        "px": 1351,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "TioBeto",
+        "label": "Tío Beto (El Pollero)",
+        "px": 1613,
+        "py": 767,
+        "row": 0
+      }
+    ],
+    "two_rows": false
+  },
+  "lineup_vecinos.png": {
+    "title": "VECINOS DE SAN JUDAS DEL SUR",
+    "labels": [
+      {
+        "id": "LaValeria",
+        "label": "La Valeria",
+        "px": 306,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "LaYuli",
+        "label": "La Yuli",
+        "px": 568,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "DonaMeche",
+        "label": "Doña Meche",
+        "px": 829,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "AbueLupita",
+        "label": "Abue Lupita",
+        "px": 1090,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "DonChepe",
+        "label": "Don Chepe",
+        "px": 1351,
+        "py": 767,
+        "row": 0
+      },
+      {
+        "id": "TioBeto",
+        "label": "Tío Beto (El Pollero)",
+        "px": 1613,
+        "py": 767,
+        "row": 0
+      }
+    ],
+    "two_rows": false
+  },
+  "lineup_callejon.png": {
+    "title": "PERSONAJES DEL CALLEJÓN DEL AGUACATE",
+    "labels": [
+      {
+        "id": "DonBeto",
+        "label": "Don Beto",
+        "px": 398,
+        "py": 865,
+        "row": 0
+      },
+      {
+        "id": "ElFlaco",
+        "label": "El Flaco",
+        "px": 772,
+        "py": 865,
+        "row": 0
+      },
+      {
+        "id": "ElChuy",
+        "label": "El Chuy",
+        "px": 1147,
+        "py": 865,
+        "row": 0
+      },
+      {
+        "id": "ElGuicho",
+        "label": "El Güicho",
+        "px": 1521,
+        "py": 865,
+        "row": 0
+      }
+    ],
+    "two_rows": false
+  },
+  "lineup_animales.png": {
+    "title": "MASCOTAS Y PERROS COMUNITARIOS (ESCALAS ORIGINALES)",
+    "labels": [
+      {
+        "id": "Tyson_Pitbull",
+        "label": "El Tyson",
+        "px": 267,
+        "py": 625,
+        "row": 0
+      },
+      {
+        "id": "Princesa_Chihuahua",
+        "label": "La Princesa",
+        "px": 544,
+        "py": 625,
+        "row": 0
+      },
+      {
+        "id": "ElMicho",
+        "label": "El Micho",
+        "px": 821,
+        "py": 625,
+        "row": 0
+      },
+      {
+        "id": "LaManchitas",
+        "label": "La Manchitas",
+        "px": 1098,
+        "py": 625,
+        "row": 0
+      },
+      {
+        "id": "ElSolovino",
+        "label": "El Solovino",
+        "px": 1375,
+        "py": 625,
+        "row": 0
+      },
+      {
+        "id": "ElPrieto",
+        "label": "El Prieto",
+        "px": 1652,
+        "py": 625,
+        "row": 0
+      }
+    ],
+    "two_rows": false
+  }
+}

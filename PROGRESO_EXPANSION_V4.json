@@ -1,0 +1,127 @@
+{
+  "version": "4.0",
+  "fecha_inicio": "2026-12-29",
+  "respaldo_pre_v4": "_backups/v3.0_pre_expansion_v4",
+  "archivos_respaldados": 88,
+  "auditoria_inicial": {
+    "IMPLEMENTADO_Y_VALIDADO_VISUALMENTE": [
+      "colonia_cdmx_v3.py (260x210 m, 94 viviendas, 2 diagonales, placita, callejon del aguacate)",
+      "24 personajes humanos con cabello 360, gorras completas y mangas articuladas (build_lineup, build_nuevos_5, build_homeless_barrio, build_nuevos_7_canon, cabeza_accesorios, ropa_y_mangas)",
+      "6 animales cuadrupedos con rig_animal.py",
+      "rig_vivo.py v2.1 (codos, rodillas, pupilas paralelas 3D, reposo organico, contacto suelo, Rhubarb A-H/X)",
+      "variantes_ropa.py v2 (8 variantes: uniforme_escolar, uniforme_conalep, jersey Liga MX, pijama limpia, invierno, deportivo, fiesta, trabajo)",
+      "interiores_modulares.py (10 interiores cutaway)",
+      "estilos_narrativos.py (21 modos visuales + LOD real hasta -55% + logica de suenos)",
+      "universos_temporales.py (pila RealidadTemporal anidable y reversible)",
+      "fx_comedia.py (17 FX 3D de reaccion) + fx_narrativos.py + hud_comedia.py + mundo_interior.py",
+      "camaras_preset.py + camaras_especiales.py (40 camaras) + validar_camaras.py",
+      "transiciones_narrativas.py (29 transiciones) + produccion_larga.py",
+      "biblioteca_actuacion.py (83 actuaciones)",
+      "ambiente_modular.py + compositor_mx.py + lookdev_mx.py"
+    ],
+    "IMPLEMENTADO_PENDIENTE_VALIDACION": [
+      "guion_declarativo.py (validado unitariamente en Prueba J, falta extension v4 y ejecucion de episodio completo)"
+    ],
+    "PARCIALMENTE_IMPLEMENTADO": [
+      "Perfiles de personalidad corporal (solo 7 perfiles basicos en biblioteca_actuacion.py, sin JSON maestro de 48 campos)",
+      "Biblioteca de props y agarres (solo 10 props en rig_vivo.PROP_GRIPS; faltan ~45 props de barrio/satira)",
+      "Vehiculos y transporte (20 trafico exterior sin interiores simplificados, apertura de puertas, luces ni pasajeros)",
+      "Infraestructura de voces (voces_cast.json y Chatterbox listos, pero faltan etiquetas de susurro/grito/off-camera/simultaneo/subtitulos con censura configurable)"
+    ],
+    "PLANEADO": [
+      "Grabacion e integracion de voces definitivas CDMX (no modificar en v4.0)",
+      "Musica de fondo original (no incorporar en v4.0)"
+    ],
+    "INEXISTENTE": [
+      "PERSONALIDADES_PERSONAJES.json (48 campos por personaje)",
+      "RELACIONES_PERSONAJES.json y CONTINUIDAD_EPISODIOS.json (3 modos de continuidad)",
+      "24 outfits de referencia v4.0 + CATALOGO_VESTUARIO.json + sistema modular de capas/estampados",
+      "10 personajes secundarios satiricos (Licenciado Trujillo, El Master, Dona Conchita, Oficial Ramirez, Brandon Fitness, Don Eustaquio, Dona Cubetas, El Licenciado, El Regio, El Nomada Digital)",
+      "Generador de personajes incidentales y multitudes sin clones",
+      "Escenarios modulares ampliados (barrio extra, escolares, gubernamentales/politicos, mediaticos, extraordinarios temporales)",
+      "cutaways_comedia.py (chistes de corte con retorno exacto)",
+      "gags_fondo.py (13+ chistes de fondo con evolucion entre episodios)",
+      "satira_grafica.py (partidos ficticios, lonas, periodicos, redes sociales, boletas, graficas manipuladas)",
+      "cuarta_pared.py (interaccion con subtitulos/UI, wireframe temporal, borde de encuadre, fondo de estudio)",
+      "ritmo_comico.py (pausas, interrupciones, remate fuera de cuadro, post-creditos)",
+      "Pruebas visuales K, L, M, N, O, P y documentacion v4.0 completa"
+    ],
+    "conflictos_canon_resueltos": [
+      "La referencia dice 'BRAYAN'; se mantiene el ID canonico 'ElBrian' (alias 'Brayan') y edad oficial 12.",
+      "LaYuli conserva edad oficial 18 y domicilio COMERCIO_AV01_210; su personalidad Y2K se registra como propuesta sin inventar familia.",
+      "ElMike (jersey Chivas base) y ElGuero (jersey Santos base) conservan su diseño base oficial; sus 2 outfits v4 se agregan como vestuario alternativo modular.",
+      "Los 10 nuevos personajes secundarios no alteran las 94 viviendas: usan inmuebles vacantes/disponibles del inventario o ubicaciones temporales."
+    ]
+  },
+  "fases": {
+    "FASE_1_auditoria_y_respaldo": "COMPLETADA",
+    "FASE_2_personalidades_y_relaciones": "COMPLETADA",
+    "FASE_3_vestuario_y_accesorios": "COMPLETADA",
+    "FASE_4_nuevos_personajes": "COMPLETADA",
+    "FASE_5_escenarios_y_transporte": "COMPLETADA",
+    "FASE_6_actuaciones_y_props": "COMPLETADA",
+    "FASE_7_cutaways_satira_cuarta_pared": "COMPLETADA",
+    "FASE_8_barrio_incidentales_gags": "COMPLETADA",
+    "FASE_9_continuidad_voces_guiones": "COMPLETADA",
+    "FASE_10_validaciones_K_a_P": "COMPLETADA",
+    "FASE_11_documentacion_y_entrega": "COMPLETADA"
+  },
+  "fecha_cierre": "2026-12-29",
+  "auditoria_final": {
+    "fecha": "2026-12-29",
+    "criterio": "Clasificacion estricta: INSPECCIONADO_VISUALMENTE | VALIDADO_FUNCIONALMENTE | CODIGO_EJECUTADO_PARCIAL_VISUAL | SOLO_PREPARACION_PENDIENTE_EXTERNO",
+    "resumen_metricas": {
+      "personajes_humanos_canon": 24,
+      "personajes_humanos_satiricos_v4": 10,
+      "animales_cuadrupedos": 6,
+      "roles_incidentales_sin_clones": 17,
+      "viviendas_canon_intactas": 94,
+      "outfits_referencia_v4": 24,
+      "variantes_universales_y_extra": 12,
+      "escenarios_totales": 91,
+      "escenarios_v4_especificos": 33,
+      "escenarios_v4_plantilla_generica": 39,
+      "vehiculos_interactivos_v4": 20,
+      "vehiculos_trafico_cdmx": 20,
+      "props_calibrados": 57,
+      "actuaciones_totales": 133,
+      "estilos_narrativos": 21,
+      "camaras_especiales": 40,
+      "camaras_estandar_y_framing": 17,
+      "transiciones_narrativas": 29,
+      "gags_fondo": 13,
+      "beats_ritmo_comico": 10,
+      "modos_entrega_voz": 12
+    },
+    "INSPECCIONADO_VISUALMENTE": [
+      "21/21 estilos narrativos + LOD geometrico real hasta -55% (estilos_narrativos.py -> validacion_G_estilos_narrativos.mp4, validacion_H_sueno_brian.mp4)",
+      "24/24 outfits de referencia v4.0 + restauracion exacta sin residuales (vestuario_v4.py -> validacion_K_vestuario_360.mp4, 8 hojas catalogo_vestuario/hoja_*.png, validacion_N_cutaways.mp4)",
+      "10/10 personajes secundarios satiricos coherentes en estilo y escala (build_satiricos_10.py -> validacion_P_nuevos_personajes.mp4, comparativa_satiricos_10.png, comparativa_satiricos_vs_elenco.png)",
+      "Sistema de personalidades en accion (personalidades.py + PERSONALIDADES_PERSONAJES.json -> validacion_L_personalidades.mp4)",
+      "5/5 chistes de corte reversibles + 4ta pared wireframe/estudio/lowpoly (cutaways_comedia.py, cuarta_pared.py -> validacion_N_cutaways.mp4)",
+      "Satira grafica dinamica: lonas 3D, periodico El Chismoso del Sur, grafica 99.4%, red social (satira_grafica.py -> validacion_L, validacion_M)",
+      "HUD de comedia, barras negativas/>100%, misiones, logros, Sala de Control Mental (hud_comedia.py, fx_comedia.py, fx_narrativos.py, mundo_interior.py -> validacion_I_recursos_comedia.mp4)"
+    ],
+    "CODIGO_EJECUTADO_PARCIAL_VISUAL": [
+      "escenarios_v4.py: 6/72 escenarios renderizados en video (inauguracion_obra, mansion_lujo, estadio, laboratorio_ficticio, puesto_tamales, azotea); 33 con geometria especifica y 39 con plantilla modular generica",
+      "transporte_v4.py: 6/20 vehiculos interactivos renderizados en M/O; 14 restantes implementados pendientes de preview individual",
+      "generador_incidentales.py: 8/17 roles renderizados en M/O; 9 restantes listos en codigo",
+      "props_v4.py: 12+/57 props renderizados en F/L/M/N/O/P; 45 restantes implementados con agarres registrados",
+      "gags_fondo.py: 3/13 gags renderizados en O (GAG_01, GAG_06, GAG_09) + GAG_05 con geometria 3D; 9 restantes son registros de estado/catalogo",
+      "camaras_especiales.py: 9/40 renderizadas en video; 31 implementadas pendientes de prueba visual",
+      "transiciones_narrativas.py: 18/29 renderizadas en video; 11 implementadas pendientes de prueba visual",
+      "ritmo_comico.py: 1/10 beats ejercitado en M (sostener_ultimo_frame); 9 restantes listos en codigo",
+      "vestuario_v4.py: 4 variantes cotidianas extra (ropa_casa, lluvia, elegante, disfraz_superheroe) implementadas pero no incluidas en la pasarela K"
+    ],
+    "VALIDADO_FUNCIONALMENTE": [
+      "guion_declarativo.py v4 (validar_guion_json probado en Blender sobre ejemplo completo 4 tomas: ok=true, 0 errores, 0 advertencias; no es compilador cero-codigo directo a video)",
+      "RELACIONES_PERSONAJES.json (18 relaciones, deudas, secretos) y CONTINUIDAD_EPISODIOS.json (3 modos)",
+      "Correcciones geometricas post-v4 verificadas por auditoria matematica 3D en Blender: cubeta hueca sin flickering, 0 traslapes BQ/GR/ROAD, 0 tope-sobre-bache + ocultamiento automatico en escenarios_v4, 0 vigas coplanares en las 6 casas pudientes (incl. Valeria AVN_19.5), 0 traslapes entre las 70 casas, y validador validar_colision_personajes_mobiliario() en escena_produccion.py"
+    ],
+    "SOLO_PREPARACION_PENDIENTE_EXTERNO": [
+      "preparacion_voces_v4.py (12 modos de entrega, multi-hablante y censura de subtitulos listos en codigo, pero assets/voces_ref/ esta vacio; faltan grabaciones definitivas CDMX)",
+      "Musica de fondo original (no incorporada por instruccion)",
+      "Modelos 3D de familiares solo mencionados e interiores de negocios secundarios"
+    ]
+  }
+}

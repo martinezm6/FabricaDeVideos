@@ -1,0 +1,24 @@
+{
+  "shots": {
+    "T06_DESPERTAR_SALON:preview": {
+      "shot_id": "T06_DESPERTAR_SALON",
+      "mode": "preview",
+      "hash": "cc4119b84bcf5623b9c38bf9",
+      "status": "completed",
+      "meta": {
+        "frames": 240,
+        "tiempo_render_s": 53.452
+      }
+    },
+    "T09_CANCHA_RETA:preview": {
+      "shot_id": "T09_CANCHA_RETA",
+      "mode": "preview",
+      "hash": "3b4c5f9a7ad68cd572eaa1e3",
+      "status": "completed",
+      "meta": {
+        "frames": 277,
+        "tiempo_render_s": 138.487
+      }
+    }
+  }
+}

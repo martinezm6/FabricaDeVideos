@@ -1,0 +1,639 @@
+{
+  "version": "4.0",
+  "total_outfits_referencia": 24,
+  "variantes_universales_base": [
+    "uniforme_escolar",
+    "uniforme_conalep",
+    "jersey",
+    "pijama",
+    "invierno",
+    "deportivo",
+    "fiesta",
+    "trabajo"
+  ],
+  "variantes_cotidianas_extra": [
+    "ropa_casa",
+    "lluvia",
+    "elegante",
+    "disfraz_superheroe"
+  ],
+  "outfits_24": {
+    "bryan_01": {
+      "id": "bryan_01",
+      "personaje": "ElBrian",
+      "nombre": "Sudadera Doodle + Jeans Desgarrados",
+      "categoria": "urbano_callejero",
+      "colores": [
+        "blanco",
+        "multicolor",
+        "rojo",
+        "azul_claro"
+      ],
+      "prendas": [
+        "sudadera_capucha_blanca_doodle",
+        "jeans_claros_desgarrados",
+        "boxer_banda_roja"
+      ],
+      "accesorios": [
+        "gorra_roja_frente",
+        "cinturon_brillante",
+        "correa_cruzada_negra"
+      ],
+      "calzado": "tenis_rojo_blanco",
+      "peinado_compatible": "cabello_base_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElBrian.png"
+    },
+    "bryan_02": {
+      "id": "bryan_02",
+      "personaje": "ElBrian",
+      "nombre": "Jersey Basquetbol Rojo + Gorra Atras",
+      "categoria": "urbano_deportivo",
+      "colores": [
+        "rojo",
+        "negro",
+        "blanco"
+      ],
+      "prendas": [
+        "jersey_basquet_rojo",
+        "playera_negra_interior",
+        "pantalon_negro"
+      ],
+      "accesorios": [
+        "gorra_negra_atras_visera_roja",
+        "lentes_oscuros",
+        "reloj_negro"
+      ],
+      "calzado": "tenis_rojo_negro_blanco",
+      "peinado_compatible": "cabello_base_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElBrian.png"
+    },
+    "bryan_03": {
+      "id": "bryan_03",
+      "personaje": "ElBrian",
+      "nombre": "Conjunto Geometrico Multicolor + Capucha",
+      "categoria": "deportivo_urbano",
+      "colores": [
+        "amarillo",
+        "azul",
+        "rojo",
+        "blanco",
+        "naranja"
+      ],
+      "prendas": [
+        "sudadera_rayos_multicolor",
+        "pants_rayos_multicolor",
+        "capucha_puesta"
+      ],
+      "accesorios": [
+        "gorra_bajo_capucha",
+        "lentes_oscuros_grandes",
+        "bolsa_cruzada_negra"
+      ],
+      "calzado": "tenis_naranja_blanco",
+      "peinado_compatible": "cabello_oculto_capucha",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElBrian.png"
+    },
+    "bryan_04": {
+      "id": "bryan_04",
+      "personaje": "ElBrian",
+      "nombre": "Chamarra Blanca + Jeans Rotos + Gorra Blanca",
+      "categoria": "urbano_callejero",
+      "colores": [
+        "blanco",
+        "azul_marino",
+        "mezclilla_clara",
+        "rojo"
+      ],
+      "prendas": [
+        "chamarra_blanca_abierta",
+        "playera_deportiva_marino",
+        "jeans_desgarrados_oscuros"
+      ],
+      "accesorios": [
+        "gorra_blanca",
+        "cadena_plateada",
+        "bolsa_cruzada_cuadros"
+      ],
+      "calzado": "tenis_blanco_rojo",
+      "peinado_compatible": "cabello_base_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElBrian.png"
+    },
+    "kevin_01": {
+      "id": "kevin_01",
+      "personaje": "ElKevin",
+      "nombre": "Sudadera Camuflaje Azul/Rosa Tiburon",
+      "categoria": "urbano_streetwear",
+      "colores": [
+        "azul",
+        "rosa",
+        "negro",
+        "naranja"
+      ],
+      "prendas": [
+        "sudadera_camo_azul_rosa_tiburon",
+        "pantalon_negro_roturas"
+      ],
+      "accesorios": [
+        "gorra_negra",
+        "lentes_oscuros"
+      ],
+      "calzado": "tenis_negro_azul_naranja",
+      "peinado_compatible": "cabello_base_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElKevin.png"
+    },
+    "kevin_02": {
+      "id": "kevin_02",
+      "personaje": "ElKevin",
+      "nombre": "Conjunto Monograma Blanco y Negro",
+      "categoria": "urbano_streetwear",
+      "colores": [
+        "negro",
+        "blanco",
+        "rojo"
+      ],
+      "prendas": [
+        "sudadera_monograma_bn",
+        "pants_monograma_bn"
+      ],
+      "accesorios": [
+        "gorra_blanca"
+      ],
+      "calzado": "tenis_negro_blanco_rojo",
+      "peinado_compatible": "cabello_base_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElKevin.png"
+    },
+    "kevin_03": {
+      "id": "kevin_03",
+      "personaje": "ElKevin",
+      "nombre": "Conjunto Cafe Detalles Verde/Rojo",
+      "categoria": "urbano_lujo_barrio",
+      "colores": [
+        "cafe",
+        "verde",
+        "rojo",
+        "beige",
+        "dorado"
+      ],
+      "prendas": [
+        "chamarra_cafe_franjas_vr",
+        "pants_cafe_franjas_vr"
+      ],
+      "accesorios": [
+        "gorra_beige",
+        "lentes_tintados",
+        "collar_perlas",
+        "reloj_dorado",
+        "bolsa_cruzada_negra"
+      ],
+      "calzado": "tenis_blanco_verde_rojo",
+      "peinado_compatible": "cabello_base_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElKevin.png"
+    },
+    "kevin_04": {
+      "id": "kevin_04",
+      "personaje": "ElKevin",
+      "nombre": "Conjunto Beige y Negro Monograma",
+      "categoria": "urbano_streetwear",
+      "colores": [
+        "beige",
+        "negro",
+        "gris"
+      ],
+      "prendas": [
+        "sudadera_beige_panel_negro",
+        "pants_beige_monograma"
+      ],
+      "accesorios": [
+        "gorra_negra"
+      ],
+      "calzado": "tenis_negro_gris",
+      "peinado_compatible": "cabello_base_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElKevin.png"
+    },
+    "valeria_01": {
+      "id": "valeria_01",
+      "personaje": "LaValeria",
+      "nombre": "Conjunto Deportivo Rosa + Mono Grande",
+      "categoria": "fresa_deportivo",
+      "colores": [
+        "rosa",
+        "blanco"
+      ],
+      "prendas": [
+        "chamarra_deportiva_rosa",
+        "pants_holgados_rosa"
+      ],
+      "accesorios": [
+        "mono_grande_rosa_blanco",
+        "bolsa_blanca"
+      ],
+      "calzado": "tenis_blanco_rosa",
+      "peinado_compatible": "pelirrojo_suelto_con_mono",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_LaValeria.png"
+    },
+    "valeria_02": {
+      "id": "valeria_02",
+      "personaje": "LaValeria",
+      "nombre": "Jersey Deportivo + Gorra Rosa + Pants Holgados",
+      "categoria": "fresa_urbano",
+      "colores": [
+        "rosa",
+        "blanco",
+        "azul_marino",
+        "gris"
+      ],
+      "prendas": [
+        "jersey_deportivo_rosa_blanco",
+        "pantalon_holgado_claro"
+      ],
+      "accesorios": [
+        "gorra_rosa"
+      ],
+      "calzado": "tenis_blanco_rosa",
+      "peinado_compatible": "pelirrojo_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_LaValeria.png"
+    },
+    "valeria_03": {
+      "id": "valeria_03",
+      "personaje": "LaValeria",
+      "nombre": "Sueter Lila + Falda Cuadros + Calcetas Largas",
+      "categoria": "preppy_fresa",
+      "colores": [
+        "lila",
+        "cuadros_rosa_morado",
+        "blanco",
+        "negro"
+      ],
+      "prendas": [
+        "sueter_lila_manga_larga",
+        "falda_cuadros_lila",
+        "calcetas_largas_blancas"
+      ],
+      "accesorios": [
+        "collar_perlas",
+        "bolsa_blanca"
+      ],
+      "calzado": "zapatos_negros_plataforma",
+      "peinado_compatible": "pelirrojo_suelto",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_LaValeria.png"
+    },
+    "valeria_04": {
+      "id": "valeria_04",
+      "personaje": "LaValeria",
+      "nombre": "Chamarra Deportiva Roja + Cargo + Cangurera",
+      "categoria": "urbano_fresa",
+      "colores": [
+        "rojo",
+        "oliva",
+        "negro",
+        "blanco"
+      ],
+      "prendas": [
+        "chamarra_deportiva_roja",
+        "pantalon_cargo_oliva"
+      ],
+      "accesorios": [
+        "cangurera_negra",
+        "lentes_oscuros_pequenos"
+      ],
+      "calzado": "tenis_blanco_rojo",
+      "peinado_compatible": "pelirrojo_suelto",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_LaValeria.png"
+    },
+    "yuli_01": {
+      "id": "yuli_01",
+      "personaje": "LaYuli",
+      "nombre": "Y2K Gorro Afelpado + Sudadera Rosa + Cargo Turquesa",
+      "categoria": "y2k_urbano",
+      "colores": [
+        "crema",
+        "rosa",
+        "amarillo_neon",
+        "turquesa",
+        "blanco"
+      ],
+      "prendas": [
+        "sudadera_rosa_mariposa_neon",
+        "pantalon_cargo_turquesa",
+        "calentadores_rosas"
+      ],
+      "accesorios": [
+        "gorro_afelpado_crema",
+        "audifonos_blancos_cuello"
+      ],
+      "calzado": "tenis_plataforma_blancos",
+      "peinado_compatible": "negro_mechon_rosa_bajo_gorro",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_LaYuli.png"
+    },
+    "yuli_02": {
+      "id": "yuli_02",
+      "personaje": "LaYuli",
+      "nombre": "Y2K Playera Grafica + Falda Cuadros + Trenzas",
+      "categoria": "y2k_alternativo",
+      "colores": [
+        "negro",
+        "rojo",
+        "verde",
+        "rosa",
+        "blanco"
+      ],
+      "prendas": [
+        "playera_negra_corazon_alas",
+        "falda_cuadros_escoces",
+        "calcetas_largas_blancas"
+      ],
+      "accesorios": [
+        "trenzas_gemelas_mechon_rosa",
+        "lentes_oscuros_delgados",
+        "pulsera_estoperoles"
+      ],
+      "calzado": "plataforma_negra_chunky",
+      "peinado_compatible": "trenzas_y2k",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_LaYuli.png"
+    },
+    "yuli_03": {
+      "id": "yuli_03",
+      "personaje": "LaYuli",
+      "nombre": "Y2K Conjunto Velour Rosa + Gorra + Bolsa Crema",
+      "categoria": "y2k_deportivo",
+      "colores": [
+        "rosa",
+        "blanco",
+        "gris",
+        "crema"
+      ],
+      "prendas": [
+        "chamarra_velour_rosa_cuello_leopardo",
+        "pants_velour_rosa_estrella"
+      ],
+      "accesorios": [
+        "gorra_rosa_gris",
+        "lentes_armazon_negro",
+        "bolsa_hombro_crema"
+      ],
+      "calzado": "tenis_rosa_blanco",
+      "peinado_compatible": "negro_mechon_rosa_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_LaYuli.png"
+    },
+    "yuli_04": {
+      "id": "yuli_04",
+      "personaje": "LaYuli",
+      "nombre": "Y2K Playera Negra + Baggy Jeans + Cadenas + Gorra Cuadros",
+      "categoria": "y2k_alternativo",
+      "colores": [
+        "negro",
+        "gris_acido",
+        "rojo",
+        "plateado"
+      ],
+      "prendas": [
+        "playera_negra_alas_cruz",
+        "jeans_amplios_acido"
+      ],
+      "accesorios": [
+        "gorra_cuadros_roja",
+        "cinturon_cadenas_plateadas",
+        "munequera_cuadros"
+      ],
+      "calzado": "tenis_rojo_negro_blanco",
+      "peinado_compatible": "negro_mechon_rosa_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_LaYuli.png"
+    },
+    "mike_01": {
+      "id": "mike_01",
+      "personaje": "ElMike",
+      "nombre": "Uniforme Futbol Verde #10 + Brazalete Capitan",
+      "categoria": "deportivo_futbol",
+      "colores": [
+        "verde",
+        "negro",
+        "blanco",
+        "amarillo"
+      ],
+      "prendas": [
+        "jersey_futbol_verde_10",
+        "shorts_negros_10",
+        "calcetas_futbol_verdes"
+      ],
+      "accesorios": [
+        "brazalete_capitan_amarillo"
+      ],
+      "calzado": "tachones_negros",
+      "peinado_compatible": "cabello_base",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElMike.png"
+    },
+    "mike_02": {
+      "id": "mike_02",
+      "personaje": "ElMike",
+      "nombre": "Conjunto Deportivo Verde Lineas Doradas + Silbato",
+      "categoria": "deportivo_entrenador",
+      "colores": [
+        "verde_oscuro",
+        "dorado",
+        "blanco",
+        "amarillo"
+      ],
+      "prendas": [
+        "chamarra_deportiva_verde_dorado",
+        "pants_verde_dorado"
+      ],
+      "accesorios": [
+        "silbato_amarillo_cordon"
+      ],
+      "calzado": "tenis_blancos",
+      "peinado_compatible": "cabello_base",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElMike.png"
+    },
+    "guero_01": {
+      "id": "guero_01",
+      "personaje": "ElGuero",
+      "nombre": "Playera Naranja Robot + Gorra Atras + Mezclilla Parches",
+      "categoria": "inventor_casual",
+      "colores": [
+        "naranja",
+        "mezclilla",
+        "rojo",
+        "azul",
+        "blanco"
+      ],
+      "prendas": [
+        "playera_naranja_robot",
+        "jeans_parches_herramientas"
+      ],
+      "accesorios": [
+        "gorra_naranja_atras",
+        "mini_llaves_bolsillo"
+      ],
+      "calzado": "tenis_naranja_blanco",
+      "peinado_compatible": "cabello_rubio_bajo_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElGuero.png"
+    },
+    "guero_02": {
+      "id": "guero_02",
+      "personaje": "ElGuero",
+      "nombre": "Camisa Cuadros Abierta + Cargo Beige + Lapiz",
+      "categoria": "inventor_taller",
+      "colores": [
+        "azul",
+        "naranja",
+        "crema",
+        "beige_caqui"
+      ],
+      "prendas": [
+        "camisa_cuadros_abierta",
+        "playera_crema_herramientas",
+        "pantalon_cargo_beige"
+      ],
+      "accesorios": [
+        "lapiz_en_oreja"
+      ],
+      "calzado": "tenis_azul_blanco",
+      "peinado_compatible": "cabello_rubio_sin_gorra",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_ElGuero.png"
+    },
+    "ximena_01": {
+      "id": "ximena_01",
+      "personaje": "Ximena",
+      "nombre": "Overol Mezclilla Espacial + Playera Rayas",
+      "categoria": "escolar_creativo",
+      "colores": [
+        "mezclilla_oscura",
+        "turquesa",
+        "blanco",
+        "amarillo",
+        "naranja"
+      ],
+      "prendas": [
+        "overol_mezclilla_parches_espacio",
+        "playera_rayas_turquesa_blanco"
+      ],
+      "accesorios": [
+        "lentes_redondos_turquesa",
+        "pasadores_rayo_amarillos"
+      ],
+      "calzado": "tenis_amarillo_blanco",
+      "peinado_compatible": "cabello_base_pasadores",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_Ximena.png"
+    },
+    "ximena_02": {
+      "id": "ximena_02",
+      "personaje": "Ximena",
+      "nombre": "Impermeable Amarillo + Mochila + Botas de Lluvia",
+      "categoria": "lluvia",
+      "colores": [
+        "amarillo",
+        "turquesa",
+        "mezclilla_oscura",
+        "menta",
+        "naranja"
+      ],
+      "prendas": [
+        "impermeable_amarillo_capucha",
+        "jeans_cargo_doblados"
+      ],
+      "accesorios": [
+        "lentes_redondos_turquesa",
+        "mochila_turquesa",
+        "libreta_naranja_bolsillo"
+      ],
+      "calzado": "botas_lluvia_menta_gotas",
+      "peinado_compatible": "cabello_bajo_capucha_lluvia",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_Ximena.png"
+    },
+    "chayo_01": {
+      "id": "chayo_01",
+      "personaje": "LaChayo",
+      "nombre": "Jersey Beisbol Rojo + Cargo Azul + Bolsa Organizadora",
+      "categoria": "emprendedora_urbana",
+      "colores": [
+        "rojo",
+        "crema",
+        "azul",
+        "amarillo",
+        "negro"
+      ],
+      "prendas": [
+        "jersey_beisbol_rojo_estrellas",
+        "pantalon_cargo_azul_holgado"
+      ],
+      "accesorios": [
+        "chongos_dobles_monos_rojos",
+        "bolsa_cruzada_organizadora",
+        "pulseras_colores"
+      ],
+      "calzado": "tenis_rojo_blanco",
+      "peinado_compatible": "chongos_gemelos_chayo",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_LaChayo.png"
+    },
+    "chayo_02": {
+      "id": "chayo_02",
+      "personaje": "LaChayo",
+      "nombre": "Chamarra Deportiva Azul Estrellas + Pants Rojo",
+      "categoria": "deportivo_lider",
+      "colores": [
+        "azul",
+        "rojo",
+        "blanco"
+      ],
+      "prendas": [
+        "chamarra_varsity_azul_estrellas",
+        "playera_blanca",
+        "pants_rojo_rayas_blancas"
+      ],
+      "accesorios": [
+        "chongos_dobles_monos_rojos"
+      ],
+      "calzado": "tenis_azul_blanco",
+      "peinado_compatible": "chongos_gemelos_chayo",
+      "visibilidad_gorra_base": false,
+      "estado": "IMPLEMENTADO_V4",
+      "imagen_referencia": "catalogo_vestuario/hoja_LaChayo.png"
+    }
+  }
+}

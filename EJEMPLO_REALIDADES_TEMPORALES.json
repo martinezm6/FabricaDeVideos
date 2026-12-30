@@ -1,0 +1,134 @@
+{
+  "episodio_id": "EJEMPLO_REALIDADES_TEMPORALES_V5",
+  "titulo": "Sueno Dentro de Pesadilla",
+  "tipo_continuidad": "AUTOCONCLUSIVO",
+  "sinopsis": "Ejemplo canonico de pila anidada de realidades temporales (REALIDAD -> SUENO_RETRO -> PESADILLA -> SUENO_RETRO -> REALIDAD) comprobando restauracion exacta de vestuario y props.",
+  "censura_subtitulos": "sin_censura",
+  "semilla": 520,
+  "tomas": [
+    {
+      "id": "RT_01_REALIDAD",
+      "duracion_segundos": 4.0,
+      "escenario": "interior_habitacion_brian",
+      "estilo": "REALIDAD",
+      "hora": "noche",
+      "clima": "despejado",
+      "camara": "plano_medio",
+      "personajes": [
+        {"id": "ElBrian", "pos": "centro", "mirada": "camara"}
+      ],
+      "vestuario": {"ElBrian": "pijama"},
+      "acciones": [
+        {"personaje": "ElBrian", "accion": "quedarse_dormido", "inicio_s": 0.0, "fin_s": 4.0}
+      ],
+      "dialogos": [
+        {"personaje": "ElBrian", "inicio_s": 0.4, "modo": "susurro", "texto": "Nomás cierro los ojos cinco minutitos antes de hacer la tarea..."}
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "entrada_sueno"
+    },
+    {
+      "id": "RT_02_ENTRAR_SUENO",
+      "duracion_segundos": 4.5,
+      "escenario": "COLONIA_CALLE_BRIAN",
+      "estilo": "SUENO_RETRO",
+      "realidad_temporal": {
+        "accion": "entrar",
+        "tipo": "sueno",
+        "nombre": "sueno_nivel_1",
+        "revertir_al_salir": true
+      },
+      "hora": "mediodia",
+      "clima": "despejado",
+      "camara": "plano_abierto",
+      "personajes": [
+        {"id": "ElBrian", "pos": "banqueta_norte_centro", "mirada": "camara"}
+      ],
+      "vestuario": {"ElBrian": "bryan_03"},
+      "props": [{"id": "trofeo", "portador": "ElBrian"}],
+      "acciones": [
+        {"personaje": "ElBrian", "accion": "FLOTAR_GRAVEDAD_BAJA", "inicio_s": 0.0, "fin_s": 4.5}
+      ],
+      "dialogos": [
+        {"personaje": "ElBrian", "inicio_s": 0.6, "modo": "presumido", "texto": "En mis sueños hasta la gravedad me respeta."}
+      ],
+      "transicion_entrada": "entrada_sueno",
+      "transicion_salida": "entrada_pesadilla"
+    },
+    {
+      "id": "RT_03_PESADILLA_ANIDADA",
+      "duracion_segundos": 4.5,
+      "escenario": "interior_salon_clases",
+      "estilo": "PESADILLA",
+      "realidad_temporal": {
+        "accion": "entrar",
+        "tipo": "pesadilla",
+        "nombre": "pesadilla_nivel_2",
+        "revertir_al_salir": true
+      },
+      "hora": "noche",
+      "clima": "despejado",
+      "camara": "inclinacion_dramatica",
+      "personajes": [
+        {"id": "ElBrian", "pos": "centro", "mirada": "Mama"},
+        {"id": "Mama", "pos": "izquierda", "mirada": "ElBrian", "escala": 1.35}
+      ],
+      "props": [{"id": "boleta", "portador": "Mama"}],
+      "acciones": [
+        {"personaje": "ElBrian", "accion": "CORRER_SIN_AVANZAR", "inicio_s": 0.0, "fin_s": 4.5},
+        {"personaje": "Mama", "accion": "reclamar_exagerado", "inicio_s": 0.0, "fin_s": 4.5}
+      ],
+      "dialogos": [
+        {"personaje": "Mama", "inicio_s": 0.5, "modo": "grito", "texto": "¡Brian, reprobaste hasta educación física!"}
+      ],
+      "transicion_entrada": "entrada_pesadilla",
+      "transicion_salida": "despertar_pesadilla"
+    },
+    {
+      "id": "RT_04_SALIR_PESADILLA_A_SUENO",
+      "duracion_segundos": 3.5,
+      "escenario": "COLONIA_CALLE_BRIAN",
+      "estilo": "SUENO_RETRO",
+      "realidad_temporal": {
+        "accion": "salir",
+        "nombre": "pesadilla_nivel_2"
+      },
+      "hora": "mediodia",
+      "clima": "despejado",
+      "camara": "plano_medio",
+      "personajes": [
+        {"id": "ElBrian", "pos": "banqueta_norte_centro", "mirada": "camara"}
+      ],
+      "instrucciones_direccion": "Al salir de pesadilla_nivel_2, Brian vuelve a sueno_nivel_1 conservando bryan_03 y trofeo.",
+      "acciones": [
+        {"personaje": "ElBrian", "accion": "confusion", "inicio_s": 0.0, "fin_s": 3.5}
+      ],
+      "transicion_entrada": "despertar_pesadilla",
+      "transicion_salida": "despertar_repentino"
+    },
+    {
+      "id": "RT_05_SALIR_SUENO_A_REALIDAD",
+      "duracion_segundos": 4.0,
+      "escenario": "interior_habitacion_brian",
+      "estilo": "REALIDAD",
+      "realidad_temporal": {
+        "accion": "salir",
+        "nombre": "sueno_nivel_1"
+      },
+      "hora": "noche",
+      "clima": "despejado",
+      "camara": "cuarta_pared",
+      "personajes": [
+        {"id": "ElBrian", "pos": "centro", "mirada": "camara"}
+      ],
+      "instrucciones_direccion": "Al salir de sueno_nivel_1, Brian regresa automaticamente en pijama y sin trofeo.",
+      "acciones": [
+        {"personaje": "ElBrian", "accion": "despertar_sobresaltado", "inicio_s": 0.0, "fin_s": 1.8},
+        {"personaje": "ElBrian", "accion": "camara_post_estupidez", "inicio_s": 1.8, "fin_s": 4.0}
+      ],
+      "fx_comedia": [{"tipo": "gota_sudor", "personaje": "ElBrian", "inicio_s": 1.8, "fin_s": 4.0}],
+      "transicion_entrada": "despertar_repentino",
+      "transicion_salida": "corte_directo"
+    }
+  ]
+}

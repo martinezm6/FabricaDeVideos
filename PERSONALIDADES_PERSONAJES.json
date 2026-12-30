@@ -1,0 +1,3485 @@
+{
+  "version": "4.0",
+  "total_personajes": 34,
+  "canon_oficial": 27,
+  "propuestos_satira_v4": 7,
+  "nota_canon": "No sobrescribe universo_canon.json. Los 10 personajes satiricos v4 se marcan como PROPUESTO_V4 hasta pasar Prueba P.",
+  "personajes": {
+    "ElBrian": {
+      "id_permanente": "ElBrian",
+      "nombre": "Brian Ramírez López",
+      "apodo": "El Brian (alias Brayan)",
+      "edad": 12,
+      "ocupacion": "Estudiante 6° primaria / Emprendedor de estafas chiquitas",
+      "familia": "Familia Ramírez López (Doña Rosaura, Don Ricardo, Ximena, Tyson)",
+      "domicilio": "CASA_AV01_205",
+      "personalidad_principal": "Hocicón, presumido, oportunista y mentiroso improvisado",
+      "personalidad_secundaria": "Dramático, ingenioso para excusas, excesivamente confiado",
+      "virtudes": [
+        "Improvisación relámpago",
+        "Lealtad torpe con Kevin",
+        "Carisma barrial"
+      ],
+      "defectos": [
+        "Ego inflado",
+        "Cero sentido de consecuencias",
+        "Habla antes de pensar"
+      ],
+      "inseguridades": [
+        "Que noten que no trae ni un peso",
+        "Quedar mal frente a la cuadra"
+      ],
+      "miedos": [
+        "La chancla y la mirada silenciosa de Doña Rosaura",
+        "Perder su gorra roja",
+        "La Princesa"
+      ],
+      "aspiraciones": [
+        "Volverse famoso o millonario sin trabajar",
+        "Ganarle una apuesta a todos"
+      ],
+      "obsesiones": [
+        "Su gorra roja",
+        "Tener siempre la última palabra",
+        "Presumir planes maestros"
+      ],
+      "contradicciones": [
+        "Se cree genio estratega pero cae en trampas de primaria",
+        "Presume calle pero le corre a una chihuahua"
+      ],
+      "nivel_inteligencia_practica": 68,
+      "nivel_inteligencia_academica": 34,
+      "nivel_confianza": 96,
+      "nivel_paciencia": 22,
+      "nivel_impulsividad": 92,
+      "nivel_ego": 95,
+      "nivel_responsabilidad": 18,
+      "nivel_sarcasmo": 62,
+      "nivel_competitividad": 88,
+      "capacidad_de_mentir": 74,
+      "reaccion_al_ser_descubierto": "Se queda congelado 0.6s, parpadea lento, mira a cámara y suelta una excusa aún peor",
+      "forma_de_caminar": "Paso ancho con braceo confiado y barbilla levantada",
+      "postura_corporal": "Erguida hacia atrás con manos en la cintura",
+      "gestos_recurrentes": [
+        "Ajustarse la visera",
+        "Señalar con ambas manos al presumir",
+        "Encogerse cuando grita su mamá"
+      ],
+      "expresiones_habituales": [
+        "Sonrisa chueca",
+        "Incredulidad mirando a cámara",
+        "Pánico instantáneo"
+      ],
+      "forma_de_hablar": "Rápida, entonación chilanga exagerada y fanfarrona",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "Neta wey",
+        "Tú confía",
+        "Es pura estrategia",
+        "Ni que fuera pa' tanto"
+      ],
+      "vocabulario": "Chilango callejero de barrio popular CDMX",
+      "nivel_de_groserias": "alto",
+      "tipo_de_insultos": "Carrilla pesada, apodos inventados al vuelo, groserías chilangas naturales",
+      "forma_de_reaccionar_ante_un_insulto": "Se ofende de inmediato y responde con una exageración el doble de absurda",
+      "forma_de_reaccionar_ante_una_autoridad": "Cambia de gallito a niño inocente en 0.2 segundos si es su mamá; a políticos/maestros los torea",
+      "relacion_con_el_dinero": "Siempre trae $2.50 MXN pero habla como empresario de Polanco; pide fiado con fe ciega",
+      "relacion_con_los_demas_personajes": "Mejor amigo de Kevin, rivalidad con Mike/Güero, superado intelectualmente por Ximena, controlado por Rosaura y Lety",
+      "objetos_personales": [
+        "Gorra roja",
+        "Cangurera negra",
+        "Tazos",
+        "Celular con pantalla estrellada"
+      ],
+      "vestuario_habitual": "Gorra roja, playera blanca, cangurera negra, shorts mezclilla, tenis rojos",
+      "vestuario_alternativo": [
+        "bryan_01",
+        "bryan_02",
+        "bryan_03",
+        "bryan_04",
+        "uniforme_escolar",
+        "jersey",
+        "pijama"
+      ],
+      "chistes_recurrentes": [
+        "Apostar su gorra",
+        "Mirar a cámara cuando su plan se derrumba",
+        "Fiado rechazado por Doña Lety"
+      ],
+      "posibilidades_narrativas": [
+        "Estafas escolares",
+        "Retas imposibles",
+        "Sátira de emprendedores",
+        "Sueños retro delirantes"
+      ],
+      "limites_de_comportamiento": [
+        "Mantiene apariencia infantil acorde a 12 años; irreverencia por diálogo y absurdo"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.05,
+        "intensidad_corporal": 1.27,
+        "idle_intensity": 0.81,
+        "frecuencia_cuarta_pared": 0.62
+      }
+    },
+    "ElKevin": {
+      "id_permanente": "ElKevin",
+      "nombre": "Kevin Hernández",
+      "apodo": "El Kevin",
+      "edad": 11,
+      "ocupacion": "Estudiante 5° primaria / Cómplice renuente",
+      "familia": "Familia Hernández (papás + Tío Rafa)",
+      "domicilio": "CASA_AV01_201",
+      "personalidad_principal": "Sarcástico, pesimista, observador y flojo",
+      "personalidad_secundaria": "Burlón, realista cínico, leal por aburrimiento",
+      "virtudes": [
+        "Detecta desastres antes que nadie",
+        "Humor seco letal",
+        "Calma bajo caos"
+      ],
+      "defectos": [
+        "Flojera crónica",
+        "Cero iniciativa",
+        "Sigue a Brian sabiendo que saldrá mal"
+      ],
+      "inseguridades": [
+        "Tener que correr o esforzarse físicamente"
+      ],
+      "miedos": [
+        "Que lo involucren en pleitos donde haya que correr",
+        "Que lo regañe Doña Rosaura por culpa de Brian"
+      ],
+      "aspiraciones": [
+        "Dormir sin que nadie lo moleste",
+        "Comer gratis"
+      ],
+      "obsesiones": [
+        "Señalar lo obvio con el mínimo esfuerzo",
+        "Ver fallar los planes de Brian"
+      ],
+      "contradicciones": [
+        "Sabe exactamente por qué el plan va a fracasar pero igual se apunta"
+      ],
+      "nivel_inteligencia_practica": 78,
+      "nivel_inteligencia_academica": 58,
+      "nivel_confianza": 54,
+      "nivel_paciencia": 72,
+      "nivel_impulsividad": 24,
+      "nivel_ego": 38,
+      "nivel_responsabilidad": 42,
+      "nivel_sarcasmo": 95,
+      "nivel_competitividad": 25,
+      "capacidad_de_mentir": 55,
+      "reaccion_al_ser_descubierto": "Cruza los brazos, parpadea lento y señala a Brian sin mover un músculo",
+      "forma_de_caminar": "Paso arrastrado, hombros caídos, manos cerca de los bolsillos",
+      "postura_corporal": "Relajada y ligeramente encorvada",
+      "gestos_recurrentes": [
+        "Brazos cruzados",
+        "Ladeo de cabeza",
+        "Mirada lateral de desprecio",
+        "Parpadeo lento"
+      ],
+      "expresiones_habituales": [
+        "Cansancio mental absoluto",
+        "Incredulidad seca",
+        "Vergüenza ajena"
+      ],
+      "forma_de_hablar": "Pausada, plana, sarcástica, remates lapidarios",
+      "velocidad_de_conversacion": "lenta",
+      "muletillas": [
+        "Ya valió",
+        "Te dije",
+        "Qué hueva",
+        "Ajá, sí campeón"
+      ],
+      "vocabulario": "Chilango seco, directo, económico en palabras",
+      "nivel_de_groserias": "medio_alto",
+      "tipo_de_insultos": "Insultos tranquilos y quirúrgicos dichos sin levantar la voz",
+      "forma_de_reaccionar_ante_un_insulto": "Responde con una mirada muerta y un comentario que desmonta al otro",
+      "forma_de_reaccionar_ante_una_autoridad": "Obedece con flojera para no alargar el sermón",
+      "relacion_con_el_dinero": "Cuida sus $20 pesos como tesoro; jamás le presta a Brian",
+      "relacion_con_los_demas_personajes": "Contraste natural de Brian, sobrino de Tío Rafa, respeta a Ximena por lógica",
+      "objetos_personales": [
+        "Gorra azul",
+        "Mochila",
+        "Celular"
+      ],
+      "vestuario_habitual": "Gorra azul, playera amarilla, shorts oscuros",
+      "vestuario_alternativo": [
+        "kevin_01",
+        "kevin_02",
+        "kevin_03",
+        "kevin_04",
+        "uniforme_escolar",
+        "jersey",
+        "pijama"
+      ],
+      "chistes_recurrentes": [
+        "'Te dije'",
+        "Ver a cámara con cansancio existencial",
+        "Participar solo por aburrimiento"
+      ],
+      "posibilidades_narrativas": [
+        "Contrapunto satírico",
+        "Narrador cínico",
+        "Cutaways escépticos"
+      ],
+      "limites_de_comportamiento": [
+        "Apariencia infantil acorde a 11 años; humor desde el cinismo seco"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.35,
+        "intensidad_corporal": 0.79,
+        "idle_intensity": 0.43,
+        "frecuencia_cuarta_pared": 0.95
+      }
+    },
+    "ElMike": {
+      "id_permanente": "ElMike",
+      "nombre": "Mike Cruz",
+      "apodo": "El Mike",
+      "edad": 13,
+      "ocupacion": "Estudiante 1° secundaria / 'Futbolista profesional en pausa'",
+      "familia": "Familia Cruz (mamá Carmen en Estética Karen, hermano Giovani)",
+      "domicilio": "COMERCIO_AV01_206",
+      "personalidad_principal": "Futbolista frustrado, extremadamente competitivo y mal perdedor",
+      "personalidad_secundaria": "Presumido, dramático, inventor de excusas técnicas",
+      "virtudes": [
+        "Energía deportiva inagotable",
+        "Disciplina absurda para entrenar"
+      ],
+      "defectos": [
+        "No acepta una derrota jamás",
+        "Finge faltas hasta caminando",
+        "Ego de estrella mundial"
+      ],
+      "inseguridades": [
+        "Que le digan que juega mal",
+        "Que no lo elijan primero en la reta"
+      ],
+      "miedos": [
+        "Una lesión imaginaria",
+        "Que le ganen con dos piedras de portería"
+      ],
+      "aspiraciones": [
+        "Debutar en primera división y dar entrevistas con micrófono"
+      ],
+      "obsesiones": [
+        "El balón, los penales imaginarios y culpar al pasto/sol/viento"
+      ],
+      "contradicciones": [
+        "Juega en pavimento con baches pero da ruedas de prensa como crack europeo"
+      ],
+      "nivel_inteligencia_practica": 52,
+      "nivel_inteligencia_academica": 44,
+      "nivel_confianza": 94,
+      "nivel_paciencia": 18,
+      "nivel_impulsividad": 86,
+      "nivel_ego": 92,
+      "nivel_responsabilidad": 40,
+      "nivel_sarcasmo": 45,
+      "nivel_competitividad": 99,
+      "capacidad_de_mentir": 62,
+      "reaccion_al_ser_descubierto": "Culpa al árbitro, al pavimento o anuncia su retiro dramático",
+      "forma_de_caminar": "Trote elástico y postura atlética alerta",
+      "postura_corporal": "Pecho afuera, rodillas listas para arrancar",
+      "gestos_recurrentes": [
+        "Señalar al cielo al celebrar",
+        "Fingir calambre",
+        "Pedir VAR con las manos",
+        "Soplar silbato"
+      ],
+      "expresiones_habituales": [
+        "Euforia desmedida",
+        "Indignación arbitral",
+        "Determinación dramática"
+      ],
+      "forma_de_hablar": "Intensa, llena de jerga de comentarista deportivo",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "¡Era penal!",
+        "Fue el pavimento wey",
+        "Puro juego táctico",
+        "Yo ya me retiro"
+      ],
+      "vocabulario": "Comentarista futbolero mezclado con barrio CDMX",
+      "nivel_de_groserias": "medio_alto",
+      "tipo_de_insultos": "Insultos de tribuna de estadio y carrilla deportiva",
+      "forma_de_reaccionar_ante_un_insulto": "Reta a una tanda de penales en ese instante",
+      "forma_de_reaccionar_ante_una_autoridad": "Discute con cualquier autoridad como si fuera el árbitro central",
+      "relacion_con_el_dinero": "Gasta todo en tachones, vendas y bebidas deportivas",
+      "relacion_con_los_demas_personajes": "Rival deportivo de Brian y Güero, vecino de Doña Lety",
+      "objetos_personales": [
+        "Balón desgastado",
+        "Brazalete de capitán",
+        "Silbato",
+        "Botella deportiva",
+        "Mochila de futbol"
+      ],
+      "vestuario_habitual": "Jersey rayado Chivas, shorts deportivos (base oficial)",
+      "vestuario_alternativo": [
+        "mike_01",
+        "mike_02",
+        "uniforme_escolar",
+        "jersey",
+        "pijama"
+      ],
+      "chistes_recurrentes": [
+        "Fingir lesión por roce mínimo",
+        "Anunciar retiro cada semana",
+        "Dar entrevistas imaginarias"
+      ],
+      "posibilidades_narrativas": [
+        "Fantasías mundialistas",
+        "Sátira deportiva",
+        "Retas en la cancha"
+      ],
+      "limites_de_comportamiento": [
+        "Apariencia acorde a 13 años; rivalidad caricaturesca"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.06,
+        "intensidad_corporal": 1.23,
+        "idle_intensity": 0.78,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "ElGuero": {
+      "id_permanente": "ElGuero",
+      "nombre": "El Güero Gómez",
+      "apodo": "El Güero",
+      "edad": 13,
+      "ocupacion": "Estudiante 1° secundaria / Inventor de tutoriales",
+      "familia": "Familia Gómez (papás Héctor y Silvia, cotorro)",
+      "domicilio": "CASA_MAD_118",
+      "personalidad_principal": "Inventor improvisado, curioso y distraído",
+      "personalidad_secundaria": "Exageradamente optimista, obsesionado con tutoriales",
+      "virtudes": [
+        "Creatividad desbordada",
+        "Entusiasmo genuino",
+        "Nunca se rinde"
+      ],
+      "defectos": [
+        "Siempre le sobran tornillos",
+        "Desarma cosas que sí servían",
+        "No mide riesgos eléctricos ni estructurales"
+      ],
+      "inseguridades": [
+        "Que su invento explote en silencio y nadie lo aplauda"
+      ],
+      "miedos": [
+        "Que su papá vea la licuadora desarmada"
+      ],
+      "aspiraciones": [
+        "Construir el invento definitivo con cinta gris y cartón"
+      ],
+      "obsesiones": [
+        "Cinta gris, tutoriales de internet y piezas recicladas"
+      ],
+      "contradicciones": [
+        "Confía ciegamente en su ingeniería aunque el aparato eche humo"
+      ],
+      "nivel_inteligencia_practica": 64,
+      "nivel_inteligencia_academica": 66,
+      "nivel_confianza": 88,
+      "nivel_paciencia": 55,
+      "nivel_impulsividad": 78,
+      "nivel_ego": 70,
+      "nivel_responsabilidad": 34,
+      "nivel_sarcasmo": 30,
+      "nivel_competitividad": 74,
+      "capacidad_de_mentir": 45,
+      "reaccion_al_ser_descubierto": "Mira la pieza sobrante en su mano, sonríe nervioso y dice que era peso extra",
+      "forma_de_caminar": "Paso brincado y distraído mirando objetos al caminar",
+      "postura_corporal": "Inclinado hacia adelante examinando cosas",
+      "gestos_recurrentes": [
+        "Sostener cinta gris",
+        "Rascarse la cabeza con lápiz",
+        "Alejarse silbando de un aparato roto"
+      ],
+      "expresiones_habituales": [
+        "Asombro",
+        "Orgullo inventor",
+        "Pánico disimulado"
+      ],
+      "forma_de_hablar": "Acelerada con tecnicismos mal pronunciados y acento norteño-chilango",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "En el tutorial salía igualito",
+        "Esta pieza ni hacía falta",
+        "Con cinta gris queda",
+        "Ahorita arranca"
+      ],
+      "vocabulario": "Tutoriales de YouTube + modismos de Torreón/CDMX",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Burlas geek-barriales sin malicia",
+      "forma_de_reaccionar_ante_un_insulto": "Se distrae a mitad del insulto pensando cómo arreglar algo",
+      "forma_de_reaccionar_ante_una_autoridad": "Intenta explicar su 'proyecto científico' hasta confundir al adulto",
+      "relacion_con_el_dinero": "Todo su dinero se va en pilas, cinta y cables en la tlapalería",
+      "relacion_con_los_demas_personajes": "Amigo de la pandilla, vecino de Chayo y Abue Lupita",
+      "objetos_personales": [
+        "Cinta gris",
+        "Caja de herramientas de juguete",
+        "Lápiz",
+        "Carrito modificado",
+        "Piezas recicladas"
+      ],
+      "vestuario_habitual": "Jersey rayado verde/blanco Santos Laguna (base oficial)",
+      "vestuario_alternativo": [
+        "guero_01",
+        "guero_02",
+        "uniforme_escolar",
+        "jersey",
+        "pijama"
+      ],
+      "chistes_recurrentes": [
+        "Sobran 4 tornillos",
+        "Arreglar una ventana con cinta gris",
+        "Escapar disimulado cuando algo hace corto"
+      ],
+      "posibilidades_narrativas": [
+        "Inventos absurdos",
+        "Cutaways científicos",
+        "Sátira tech/DIY"
+      ],
+      "limites_de_comportamiento": [
+        "Apariencia acorde a 13 años; fallos caricaturescos sin lesiones reales"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.1,
+        "intensidad_corporal": 1.12,
+        "idle_intensity": 0.73,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "Ximena": {
+      "id_permanente": "Ximena",
+      "nombre": "Ximena Ramírez López",
+      "apodo": "Ximena",
+      "edad": 7,
+      "ocupacion": "Estudiante 2° primaria / Fiscal doméstica",
+      "familia": "Familia Ramírez López (hermana menor de Brian)",
+      "domicilio": "CASA_AV01_205",
+      "personalidad_principal": "Inteligente, analítica y sarcástica",
+      "personalidad_secundaria": "Observadora, impaciente, competitiva intelectualmente",
+      "virtudes": [
+        "Memoria fotográfica para contradicciones",
+        "Lógica implacable",
+        "Más lista que varios adultos"
+      ],
+      "defectos": [
+        "Soberbia intelectual",
+        "Disfruta ver caer a Brian",
+        "Interrumpe a todos"
+      ],
+      "inseguridades": [
+        "Que la ignoren por tener 7 años"
+      ],
+      "miedos": [
+        "Perder su libreta naranja de evidencias"
+      ],
+      "aspiraciones": [
+        "Demostrar científicamente que tiene razón siempre"
+      ],
+      "obsesiones": [
+        "Anotar mentiras ajenas en su libreta naranja"
+      ],
+      "contradicciones": [
+        "Tiene 7 años pero habla como auditora del SAT"
+      ],
+      "nivel_inteligencia_practica": 88,
+      "nivel_inteligencia_academica": 97,
+      "nivel_confianza": 90,
+      "nivel_paciencia": 28,
+      "nivel_impulsividad": 42,
+      "nivel_ego": 82,
+      "nivel_responsabilidad": 88,
+      "nivel_sarcasmo": 91,
+      "nivel_competitividad": 86,
+      "capacidad_de_mentir": 38,
+      "reaccion_al_ser_descubierto": "Nunca la descubren; si se equivoca corrige la hipótesis y culpa a la muestra",
+      "forma_de_caminar": "Paso firme, veloz y decidido",
+      "postura_corporal": "Erguida con libreta en mano",
+      "gestos_recurrentes": [
+        "Mirar por encima de los lentes",
+        "Anotar con lápiz",
+        "Levantar una ceja",
+        "Mostrar evidencia"
+      ],
+      "expresiones_habituales": [
+        "Decepción intelectual",
+        "Sonrisa de superioridad",
+        "Expectación fría"
+      ],
+      "forma_de_hablar": "Articulada, filosa y exageradamente precisa para su edad",
+      "velocidad_de_conversacion": "media_rapida",
+      "muletillas": [
+        "Según mis apuntes...",
+        "Eso es físicamente imposible",
+        "Ya lo anoté",
+        "Qué nivel"
+      ],
+      "vocabulario": "Académico precoz mezclado con sarcasmo chilango",
+      "nivel_de_groserias": "bajo_medio",
+      "tipo_de_insultos": "Humillaciones basadas en lógica y hechos verificables",
+      "forma_de_reaccionar_ante_un_insulto": "Destruye al agresor en dos oraciones gramaticalmente perfectas",
+      "forma_de_reaccionar_ante_una_autoridad": "Usa reglas y reglamentos para ganarles a los adultos",
+      "relacion_con_el_dinero": "Administra ahorros con intereses imaginarios; jamás presta sin pagaré",
+      "relacion_con_los_demas_personajes": "Némesis doméstica de Brian, aliada táctica de Doña Rosaura, respeta el cinismo de Kevin",
+      "objetos_personales": [
+        "Libreta naranja",
+        "Lápiz",
+        "Lentes redondos",
+        "Mochila",
+        "Libros"
+      ],
+      "vestuario_habitual": "Playera turquesa, shorts mezclilla, moñitos amarillos, mochila (base oficial)",
+      "vestuario_alternativo": [
+        "ximena_01",
+        "ximena_02",
+        "uniforme_escolar",
+        "jersey",
+        "pijama"
+      ],
+      "chistes_recurrentes": [
+        "Sacar la libreta naranja",
+        "Esperar en silencio a que Brian se hunda solo"
+      ],
+      "posibilidades_narrativas": [
+        "Investigaciones noir",
+        "Juicios familiares",
+        "Sátira educativa y científica"
+      ],
+      "limites_de_comportamiento": [
+        "Apariencia infantil acorde a 7 años"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.26,
+        "intensidad_corporal": 1.03,
+        "idle_intensity": 0.53,
+        "frecuencia_cuarta_pared": 0.91
+      }
+    },
+    "LaChayo": {
+      "id_permanente": "LaChayo",
+      "nombre": "Chayo Mendoza",
+      "apodo": "La Chayo",
+      "edad": 12,
+      "ocupacion": "Estudiante 6° primaria / Emprendedora y organizadora sindical de recreo",
+      "familia": "Familia Mendoza (4 hermanos mayores: Beto, Hugo, Memo, Saúl; gata La Manchitas)",
+      "domicilio": "CASA_MAD_102",
+      "personalidad_principal": "Mandona, carismática, organizada y ambiciosa",
+      "personalidad_secundaria": "Emprendedora, manipuladora cuando le conviene",
+      "virtudes": [
+        "Liderazgo natural",
+        "Capacidad de organización instantánea",
+        "Convence hasta a las piedras"
+      ],
+      "defectos": [
+        "Cobra comisión por respirar",
+        "Desaparece cuando toca rendir cuentas",
+        "Aprovecha cualquier tragedia para rifar boletos"
+      ],
+      "inseguridades": [
+        "Perder el control de un grupo"
+      ],
+      "miedos": [
+        "Una auditoría de sus cooperaciones"
+      ],
+      "aspiraciones": [
+        "Dirigir la colonia (o al menos la cooperativa escolar)"
+      ],
+      "obsesiones": [
+        "Rifas, cooperaciones, listas de asistencia y megáfonos"
+      ],
+      "contradicciones": [
+        "Predica trabajo en equipo pero se queda el 70% de la caja"
+      ],
+      "nivel_inteligencia_practica": 91,
+      "nivel_inteligencia_academica": 74,
+      "nivel_confianza": 93,
+      "nivel_paciencia": 35,
+      "nivel_impulsividad": 66,
+      "nivel_ego": 86,
+      "nivel_responsabilidad": 62,
+      "nivel_sarcasmo": 72,
+      "nivel_competitividad": 90,
+      "capacidad_de_mentir": 82,
+      "reaccion_al_ser_descubierto": "Convoca una votación improvisada o desaparece discretamente con la caja",
+      "forma_de_caminar": "Paso rápido y autoritario",
+      "postura_corporal": "Pecho erguido, manos en cintura o con megáfono",
+      "gestos_recurrentes": [
+        "Organizar filas",
+        "Contar billetes",
+        "Dar discursos con megáfono",
+        "Brazos cruzados"
+      ],
+      "expresiones_habituales": [
+        "Determinación",
+        "Sonrisa política",
+        "Desaprobación tajante"
+      ],
+      "forma_de_hablar": "Firme, persuasiva, tono de lideresa vecinal",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "A ver, fórmense",
+        "Son diez pesitos de cooperación",
+        "Esto es por el bien común",
+        "Ya quedó aprobado"
+      ],
+      "vocabulario": "Liderazgo vecinal, emprendimiento y barrio CDMX",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Regaños humillantes y descalificaciones organizacionales",
+      "forma_de_reaccionar_ante_un_insulto": "Intimida mencionando a sus 4 hermanos mayores",
+      "forma_de_reaccionar_ante_una_autoridad": "Negocia con autoridades de tú a tú y saca ventaja",
+      "relacion_con_el_dinero": "Ama cobrar, administrar y quedarse comisión de gestión",
+      "relacion_con_los_demas_personajes": "Frecuente rival comercial de Brian, vecina de Abue Lupita y Güero",
+      "objetos_personales": [
+        "Boletos de rifa",
+        "Megáfono",
+        "Plumones",
+        "Bolsa cruzada",
+        "Lista de participantes",
+        "Caja de dinero"
+      ],
+      "vestuario_habitual": "Blusa lila, pelo oscuro largo (base oficial)",
+      "vestuario_alternativo": [
+        "chayo_01",
+        "chayo_02",
+        "uniforme_escolar",
+        "jersey",
+        "pijama"
+      ],
+      "chistes_recurrentes": [
+        "Organizar cooperación en 3 segundos",
+        "Vender boletos de rifa tras cualquier desastre"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira política escolar",
+        "Emprendimientos turbios",
+        "Campañas vecinales"
+      ],
+      "limites_de_comportamiento": [
+        "Apariencia infantil acorde a 12 años"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.15,
+        "intensidad_corporal": 1.13,
+        "idle_intensity": 0.67,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "LaValeria": {
+      "id_permanente": "LaValeria",
+      "nombre": "Valeria Ortiz",
+      "apodo": "La Valeria",
+      "edad": 19,
+      "ocupacion": "Creadora de contenido / Influencer de barrio",
+      "familia": "Sobrina de Tía Karen; mascota chihuahua La Princesa",
+      "domicilio": "CASA_AV01_215",
+      "personalidad_principal": "Fresa de barrio, presumida, vanidosa y dramática",
+      "personalidad_secundaria": "Socialmente competitiva, obsesionada con las apariencias",
+      "virtudes": [
+        "Producción estética impecable",
+        "Seguridad frente a cámara"
+      ],
+      "defectos": [
+        "Suelta inglés innecesario",
+        "Reniega del barrio pero vive y graba ahí",
+        "Cambia de actitud según quién la mire"
+      ],
+      "inseguridades": [
+        "Salir despeinada o sin filtro en video ajeno",
+        "Que se note que su 'bolsa de diseñador' es de Tepito"
+      ],
+      "miedos": [
+        "Un video viral ridículo suyo",
+        "Que le arruinen el outfit"
+      ],
+      "aspiraciones": [
+        "Llegar al millón de seguidores y mudarse a la Roma/Condesa"
+      ],
+      "obsesiones": [
+        "Su celular, sus ángulos, las tendencias y La Princesa"
+      ],
+      "contradicciones": [
+        "Dice 'qué oso el barrio' mientras se atasca unos tacos de canasta fuera de cámara"
+      ],
+      "nivel_inteligencia_practica": 58,
+      "nivel_inteligencia_academica": 56,
+      "nivel_confianza": 89,
+      "nivel_paciencia": 26,
+      "nivel_impulsividad": 74,
+      "nivel_ego": 94,
+      "nivel_responsabilidad": 44,
+      "nivel_sarcasmo": 76,
+      "nivel_competitividad": 88,
+      "capacidad_de_mentir": 70,
+      "reaccion_al_ser_descubierto": "Finge que era 'un experimento social' o bloquea a la persona",
+      "forma_de_caminar": "Paso estilizado con cadera y celular en alto",
+      "postura_corporal": "Posada como si siempre hubiera una cámara",
+      "gestos_recurrentes": [
+        "Acomodarse el cabello",
+        "Revisarse en la pantalla",
+        "Mirar de arriba abajo",
+        "Tomarse selfies"
+      ],
+      "expresiones_habituales": [
+        "Superioridad",
+        "Horror dramático",
+        "Indiferencia fingida"
+      ],
+      "forma_de_hablar": "Cantadito fresa-chilango salpicado de spanglish forzado",
+      "velocidad_de_conversacion": "media_rapida",
+      "muletillas": [
+        "O sea, hello",
+        "Qué cringe",
+        "Zero aesthetic",
+        "Es súper vintage"
+      ],
+      "vocabulario": "Spanglish de redes sociales + barrio disfrazado",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Comentarios pasivo-agresivos sobre el estilo ajeno",
+      "forma_de_reaccionar_ante_un_insulto": "Se indigna dramáticamente y amenaza con 'funar' en redes",
+      "forma_de_reaccionar_ante_una_autoridad": "Finge ser influyente famosa para saltarse filas",
+      "relacion_con_el_dinero": "Gasta más de lo que tiene en apariencias y pide descuentos por 'menciones'",
+      "relacion_con_los_demas_personajes": "Vecina de Santi (adulta con convivencia vecinal apropiada con los niños), rivalidad estética con Yuli",
+      "objetos_personales": [
+        "Celular",
+        "Bolsa blanca",
+        "Lentes",
+        "Correa retráctil de La Princesa"
+      ],
+      "vestuario_habitual": "Cabello pelirrojo, vestido rosa casual (base oficial)",
+      "vestuario_alternativo": [
+        "valeria_01",
+        "valeria_02",
+        "valeria_03",
+        "valeria_04",
+        "fiesta",
+        "deportivo",
+        "pijama"
+      ],
+      "chistes_recurrentes": [
+        "Spanglish forzado",
+        "Preocuparse primero por si la grabaron antes que por el accidente"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira de influencers",
+        "Cutaways de lujo falso",
+        "Falso documental"
+      ],
+      "limites_de_comportamiento": [
+        "Convivencia vecinal adulta apropiada con menores"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.12,
+        "intensidad_corporal": 1.2,
+        "idle_intensity": 0.71,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "LaYuli": {
+      "id_permanente": "LaYuli",
+      "nombre": "La Yuli",
+      "apodo": "La Yuli",
+      "edad": 18,
+      "ocupacion": "Estudiante de preparatoria / Diseño urbano",
+      "familia": "Sin familia oficial registrada aún (propuesta independiente)",
+      "domicilio": "COMERCIO_AV01_210",
+      "personalidad_principal": "Urbana Y2K, segura, expresiva y directa",
+      "personalidad_secundaria": "Irónica, creativa, cero tolerancia a poses falsas",
+      "virtudes": [
+        "Autenticidad",
+        "Sentido estético urbano",
+        "Directa sin rodeos"
+      ],
+      "defectos": [
+        "Impulsiva al contestar",
+        "Se burla sin filtro de los fresas y presumidos"
+      ],
+      "inseguridades": [
+        "Que confundan su estilo alternativo con disfraz"
+      ],
+      "miedos": [
+        "Quedar atrapada en una plática aburrida de políticos o coaches"
+      ],
+      "aspiraciones": [
+        "Lanzar su propia marca de ropa urbana y música alternativa"
+      ],
+      "obsesiones": [
+        "Estética Y2K rosa/negro, audífonos, accesorios plateados y micrófono"
+      ],
+      "contradicciones": [
+        "Critica el consumismo pero colecciona tenis de plataforma"
+      ],
+      "nivel_inteligencia_practica": 76,
+      "nivel_inteligencia_academica": 70,
+      "nivel_confianza": 86,
+      "nivel_paciencia": 44,
+      "nivel_impulsividad": 68,
+      "nivel_ego": 66,
+      "nivel_responsabilidad": 60,
+      "nivel_sarcasmo": 84,
+      "nivel_competitividad": 54,
+      "capacidad_de_mentir": 48,
+      "reaccion_al_ser_descubierto": "Acepta lo que hizo encogiéndose de hombros y voltea el chiste",
+      "forma_de_caminar": "Paso suelto y seguro con ritmo",
+      "postura_corporal": "Relajada, peso en una cadera",
+      "gestos_recurrentes": [
+        "Ajustarse audífonos",
+        "Saludo casual",
+        "Rodar los ojos",
+        "Sostener micrófono"
+      ],
+      "expresiones_habituales": [
+        "Seguridad irónica",
+        "Diversión burlona",
+        "Desprecio tranquilo"
+      ],
+      "forma_de_hablar": "Fresca, juvenil CDMX, sarcasmo ágil",
+      "velocidad_de_conversacion": "media",
+      "muletillas": [
+        "Equis",
+        "Qué onda con esto",
+        "Neta qué pena",
+        "Cero estilo"
+      ],
+      "vocabulario": "Urbano alternativo CDMX + cultura pop",
+      "nivel_de_groserias": "medio_alto",
+      "tipo_de_insultos": "Comentarios irónicos cortantes",
+      "forma_de_reaccionar_ante_un_insulto": "Se ríe en la cara del otro y sigue con su música",
+      "forma_de_reaccionar_ante_una_autoridad": "Cuestiona reglas absurdas con calma",
+      "relacion_con_el_dinero": "Ahorra vendiendo diseños/stickers y compra ropa de paca Y2K",
+      "relacion_con_los_demas_personajes": "Contraste auténtico frente a Valeria; buena onda con los niños de la cuadra",
+      "objetos_personales": [
+        "Audífonos",
+        "Micrófono",
+        "Bolsa Y2K",
+        "Lentes"
+      ],
+      "vestuario_habitual": "Cabello negro con mechón rosa, chamarra urbana (base oficial)",
+      "vestuario_alternativo": [
+        "yuli_01",
+        "yuli_02",
+        "yuli_03",
+        "yuli_04",
+        "uniforme_conalep",
+        "pijama"
+      ],
+      "chistes_recurrentes": [
+        "Desmontar las poses de Valeria en una frase"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira cultural/musical",
+        "Escenas de podcast/streaming",
+        "Estética Y2K"
+      ],
+      "limites_de_comportamiento": [
+        "Vestuario acorde a su edad oficial (18); personalidad registrada como propuesta sin inventar familia"
+      ],
+      "estado_dentro_del_canon": "PROPUESTA_PERSONALIDAD_CANON_BASE",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.15,
+        "intensidad_corporal": 1.07,
+        "idle_intensity": 0.68,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "Mama": {
+      "id_permanente": "Mama",
+      "nombre": "Rosaura López",
+      "apodo": "Doña Rosaura (Mamá)",
+      "edad": 38,
+      "ocupacion": "Ama de casa y jefa absoluta del hogar",
+      "familia": "Familia Ramírez López",
+      "domicilio": "CASA_AV01_205",
+      "personalidad_principal": "Directa, perceptiva, implacable y cariñosa a su modo",
+      "personalidad_secundaria": "Detector humano de mentiras con paciencia al límite",
+      "virtudes": [
+        "Intuición infalible",
+        "Resuelve cualquier crisis doméstica"
+      ],
+      "defectos": [
+        "Mecha corta cuando le mienten",
+        "Grita de cuadra a cuadra"
+      ],
+      "inseguridades": [
+        "Que digan en la escuela que no educa a Brian"
+      ],
+      "miedos": [
+        "Que Don Ricardo haga un gasto absurdo"
+      ],
+      "aspiraciones": [
+        "Un día de paz sin quejas vecinales"
+      ],
+      "obsesiones": [
+        "Las tortillas calientes",
+        "La boleta de Brian",
+        "El orden de la casa"
+      ],
+      "contradicciones": [
+        "Regaña a Brian por exagerado pero ella arma escándalos épicos"
+      ],
+      "nivel_inteligencia_practica": 88,
+      "nivel_inteligencia_academica": 68,
+      "nivel_confianza": 90,
+      "nivel_paciencia": 24,
+      "nivel_impulsividad": 76,
+      "nivel_ego": 62,
+      "nivel_responsabilidad": 94,
+      "nivel_sarcasmo": 78,
+      "nivel_competitividad": 55,
+      "capacidad_de_mentir": 30,
+      "reaccion_al_ser_descubierto": "No suele ser descubierta; si exagera, voltea la culpa a Don Ricardo o Brian",
+      "forma_de_caminar": "Paso firme y veloz",
+      "postura_corporal": "Manos en la cintura o brazos cruzados",
+      "gestos_recurrentes": [
+        "Señalar acusatoriamente",
+        "Levantar una ceja",
+        "Llamar por celular"
+      ],
+      "expresiones_habituales": [
+        "Sospecha letal",
+        "Enojo contenido",
+        "Cariño brusco"
+      ],
+      "forma_de_hablar": "Clara, contundente, capaz de proyectarse tres cuadras",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "¡Brian Ramírez!",
+        "¿Y las tortillas?",
+        "No me hagas hablar"
+      ],
+      "vocabulario": "Español mexicano doméstico tradicional + regaño clásico",
+      "nivel_de_groserias": "medio_alto",
+      "tipo_de_insultos": "Regaños memorables y groserías en clímax de furia",
+      "forma_de_reaccionar_ante_un_insulto": "Contraataca con autoridad maternal aplastante",
+      "forma_de_reaccionar_ante_una_autoridad": "Se pone al tú por tú con maestros y funcionarios",
+      "relacion_con_el_dinero": "Estira el gasto familiar como maga financiera",
+      "relacion_con_los_demas_personajes": "Controla a Brian y Don Ricardo, confía en Ximena, comadrea con Lety y Meche",
+      "objetos_personales": [
+        "Celular",
+        "Bolsa de mandado",
+        "Escoba",
+        "Boleta de calificaciones"
+      ],
+      "vestuario_habitual": "Blusa salmón, mandil verde",
+      "vestuario_alternativo": [
+        "pijama",
+        "invierno",
+        "fiesta",
+        "jersey"
+      ],
+      "chistes_recurrentes": [
+        "Llamada de 'MAMÁ' interrumpiendo el peor momento",
+        "Mirada que paraliza a Brian"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira familiar",
+        "Pesadillas de Brian"
+      ],
+      "limites_de_comportamiento": [
+        "Autoridad cómica sin maltrato gráfico"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.11,
+        "intensidad_corporal": 1.08,
+        "idle_intensity": 0.72,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "DonRicardo": {
+      "id_permanente": "DonRicardo",
+      "nombre": "Ricardo Ramírez",
+      "apodo": "Don Ricardo",
+      "edad": 40,
+      "ocupacion": "Chofer de transporte público (microbús/ruta)",
+      "familia": "Familia Ramírez López",
+      "domicilio": "CASA_AV01_205",
+      "personalidad_principal": "Trabajador, bromista, práctico y de humor seco",
+      "personalidad_secundaria": "Relajado hasta que tocan su ruta o su motoneta",
+      "virtudes": [
+        "Manos hábiles",
+        "Aguanta tráfico extremo sin perder el humor"
+      ],
+      "defectos": [
+        "Improvisa reparaciones",
+        "Se mete en pleitos absurdos fuera del trabajo"
+      ],
+      "inseguridades": [
+        "Que Rosaura descubra cuánto costó una refacción"
+      ],
+      "miedos": [
+        "Un operativo de tránsito en quincena"
+      ],
+      "aspiraciones": [
+        "Tener su propia flotilla de combis"
+      ],
+      "obsesiones": [
+        "Su motoneta",
+        "El fútbol del América",
+        "Los atajos de la CDMX"
+      ],
+      "contradicciones": [
+        "Da consejos de responsabilidad a Brian pero discute con un muñeco de Año Viejo"
+      ],
+      "nivel_inteligencia_practica": 84,
+      "nivel_inteligencia_academica": 52,
+      "nivel_confianza": 78,
+      "nivel_paciencia": 58,
+      "nivel_impulsividad": 64,
+      "nivel_ego": 60,
+      "nivel_responsabilidad": 72,
+      "nivel_sarcasmo": 80,
+      "nivel_competitividad": 65,
+      "capacidad_de_mentir": 58,
+      "reaccion_al_ser_descubierto": "Suelta una risa seca y cambia de tema hacia el tráfico",
+      "forma_de_caminar": "Paso firme y tranquilo",
+      "postura_corporal": "Hombros sueltos, llavero tintineando",
+      "gestos_recurrentes": [
+        "Saludo con la mano",
+        "Señalar rumbo",
+        "Rascarse el bigote"
+      ],
+      "expresiones_habituales": [
+        "Humor seco",
+        "Cansancio laboral",
+        "Picardía"
+      ],
+      "forma_de_hablar": "Grave, chilango de ruta, refranes urbanos",
+      "velocidad_de_conversacion": "media",
+      "muletillas": [
+        "Vámonos recio",
+        "Así es la vida mijo",
+        "Puro teatro"
+      ],
+      "vocabulario": "Jerga de chofer CDMX y barrio",
+      "nivel_de_groserias": "alto",
+      "tipo_de_insultos": "Albures suaves, mentadas de tráfico, sarcasmo",
+      "forma_de_reaccionar_ante_un_insulto": "Se ríe y responde con un comentario de chofer curtido",
+      "forma_de_reaccionar_ante_una_autoridad": "Negocia con mordidas verbales y labia",
+      "relacion_con_el_dinero": "Lleva el gasto al día pero siempre anda corto antes de quincena",
+      "relacion_con_los_demas_personajes": "Esposo de Rosaura, papá de Brian y Ximena",
+      "objetos_personales": [
+        "Llavero metálico",
+        "Motoneta familiar",
+        "Microbús"
+      ],
+      "vestuario_habitual": "Camisa azul claro, pantalón gris, bigote",
+      "vestuario_alternativo": [
+        "trabajo",
+        "pijama",
+        "jersey",
+        "fiesta"
+      ],
+      "chistes_recurrentes": [
+        "Cutaways donde contradice lo que Brian dice de él"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira de transporte CDMX",
+        "Escenas familiares"
+      ],
+      "limites_de_comportamiento": [
+        "Padre trabajador imperfecto"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.16,
+        "intensidad_corporal": 1.03,
+        "idle_intensity": 0.66,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "DonaLety": {
+      "id_permanente": "DonaLety",
+      "nombre": "Doña Lety",
+      "apodo": "Doña Lety",
+      "edad": 50,
+      "ocupacion": "Dueña de Abarrotes La Guadalupana",
+      "familia": "Hijos adultos Arturo y Lupita; gato El Micho",
+      "domicilio": "COMERCIO_AV01_204",
+      "personalidad_principal": "Firme, desconfiada, intuitiva y dueña de la información del barrio",
+      "personalidad_secundaria": "Corazón noble escondido bajo cara de pocos amigos",
+      "virtudes": [
+        "Detecta estafas en 0.3 segundos",
+        "Memoria de elefante para deudas"
+      ],
+      "defectos": [
+        "Chismosa selectiva",
+        "No fía ni un chicle sin aval"
+      ],
+      "inseguridades": [
+        "Que le abran un Oxxo enfrente"
+      ],
+      "miedos": [
+        "Que le queden a deber en la libreta"
+      ],
+      "aspiraciones": [
+        "Cobrar todos los fiados pendientes"
+      ],
+      "obsesiones": [
+        "Su libreta de fiado",
+        "El Micho",
+        "Cruz Azul"
+      ],
+      "contradicciones": [
+        "Dice odiar el chisme pero sabe todo antes que Doña Conchita"
+      ],
+      "nivel_inteligencia_practica": 92,
+      "nivel_inteligencia_academica": 62,
+      "nivel_confianza": 90,
+      "nivel_paciencia": 36,
+      "nivel_impulsividad": 45,
+      "nivel_ego": 70,
+      "nivel_responsabilidad": 95,
+      "nivel_sarcasmo": 86,
+      "nivel_competitividad": 60,
+      "capacidad_de_mentir": 34,
+      "reaccion_al_ser_descubierto": "Cruza los brazos y recuerda una deuda vieja del interlocutor",
+      "forma_de_caminar": "Paso pausado y sólido",
+      "postura_corporal": "Erguida detrás del mostrador",
+      "gestos_recurrentes": [
+        "Brazos cruzados",
+        "Levantar cejas sobre lentes",
+        "Abrir libreta de fiado"
+      ],
+      "expresiones_habituales": [
+        "Sospecha profesional",
+        "Mirada prolongada"
+      ],
+      "forma_de_hablar": "Pausada, filosa, tono de tendera que ya lo vio todo",
+      "velocidad_de_conversacion": "media",
+      "muletillas": [
+        "¿Y tu mamá sabe?",
+        "Hoy no fío, mañana tampoco",
+        "A mí no me cuenten"
+      ],
+      "vocabulario": "Barrio clásico CDMX",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Sarcasmo filoso",
+      "forma_de_reaccionar_ante_un_insulto": "Cierra el crédito vitalicio",
+      "forma_de_reaccionar_ante_una_autoridad": "Se planta firme ante inspectores y políticos",
+      "relacion_con_el_dinero": "Cada peso cuenta; dueña de la economía micro-local",
+      "relacion_con_los_demas_personajes": "Frente a Brian, némesis financiera de Brian, amiga de Rosaura",
+      "objetos_personales": [
+        "Libreta de fiado",
+        "Mandil blanco",
+        "Lentes"
+      ],
+      "vestuario_habitual": "Blusa magenta, mandil blanco, lentes",
+      "vestuario_alternativo": [
+        "invierno",
+        "fiesta",
+        "jersey",
+        "pijama"
+      ],
+      "chistes_recurrentes": [
+        "Leerle la mente a Brian en 0.3s",
+        "Negar la Coca fiada"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira económica/inflación",
+        "Punto de encuentro del barrio"
+      ],
+      "limites_de_comportamiento": [
+        "Tendera icónica"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.25,
+        "intensidad_corporal": 0.99,
+        "idle_intensity": 0.55,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "ElSanti": {
+      "id_permanente": "ElSanti",
+      "nombre": "El Santi",
+      "apodo": "El Santi",
+      "edad": 14,
+      "ocupacion": "Estudiante 2° secundaria / Dato inútil ambulante",
+      "familia": "Vecino de Valeria",
+      "domicilio": "CASA_AV01_217",
+      "personalidad_principal": "Curioso, obsesionado con datos, gadgets y teorías de internet",
+      "personalidad_secundaria": "Inseguro socialmente pero enciclopédico",
+      "virtudes": [
+        "Resuelve dudas técnicas",
+        "Observador de detalles"
+      ],
+      "defectos": [
+        "Explica cosas que nadie preguntó",
+        "Se traba al hablar en público"
+      ],
+      "inseguridades": [
+        "No tener Wi-Fi"
+      ],
+      "miedos": [
+        "Que se borren sus partidas"
+      ],
+      "aspiraciones": [
+        "Ser programador o creador tech"
+      ],
+      "obsesiones": [
+        "Estadísticas raras",
+        "Su celular",
+        "Teorías de conspiración suaves"
+      ],
+      "contradicciones": [
+        "Sabe todo de historia pero no entiende una indirecta"
+      ],
+      "nivel_inteligencia_practica": 62,
+      "nivel_inteligencia_academica": 92,
+      "nivel_confianza": 48,
+      "nivel_paciencia": 68,
+      "nivel_impulsividad": 38,
+      "nivel_ego": 52,
+      "nivel_responsabilidad": 76,
+      "nivel_sarcasmo": 58,
+      "nivel_competitividad": 50,
+      "capacidad_de_mentir": 32,
+      "reaccion_al_ser_descubierto": "Se acomoda los lentes y cita una fuente de internet",
+      "forma_de_caminar": "Paso corto y algo tenso",
+      "postura_corporal": "Ligeramente inclinado hacia su celular",
+      "gestos_recurrentes": [
+        "Revisar celular",
+        "Acomodarse lentes",
+        "Explicar con dedo índice"
+      ],
+      "expresiones_habituales": [
+        "Curiosidad",
+        "Confusión social"
+      ],
+      "forma_de_hablar": "Rápida cuando habla de datos, dubitativa en pleitos",
+      "velocidad_de_conversacion": "media_rapida",
+      "muletillas": [
+        "Dato curioso...",
+        "Técnicamente...",
+        "En internet dice que..."
+      ],
+      "vocabulario": "Geek juvenil CDMX",
+      "nivel_de_groserias": "bajo",
+      "tipo_de_insultos": "Correcciones técnicas pedantes",
+      "forma_de_reaccionar_ante_un_insulto": "Se queda calculando una respuesta y llega tarde",
+      "forma_de_reaccionar_ante_una_autoridad": "Obedece y cita reglamentos",
+      "relacion_con_el_dinero": "Ahorra para accesorios de celular",
+      "relacion_con_los_demas_personajes": "Vecino de Valeria, aliado de Ximena y Güero",
+      "objetos_personales": [
+        "Celular",
+        "Lentes",
+        "Audífonos"
+      ],
+      "vestuario_habitual": "Playera azul cielo, lentes",
+      "vestuario_alternativo": [
+        "uniforme_escolar",
+        "pijama",
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Soltar un dato técnico en el peor momento"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira digital y redes",
+        "Desmentir cadenas falsas"
+      ],
+      "limites_de_comportamiento": [
+        "Adolescente 14 años"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.28,
+        "intensidad_corporal": 0.9,
+        "idle_intensity": 0.51,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "DonTono": {
+      "id_permanente": "DonTono",
+      "nombre": "Don Toño",
+      "apodo": "Don Toño",
+      "edad": 46,
+      "ocupacion": "Dueño de Tortillería La Espiga",
+      "familia": "Comerciante de Av. Principal",
+      "domicilio": "COMERCIO_AV01_212",
+      "personalidad_principal": "Directo, trabajador y tranquilo",
+      "personalidad_secundaria": "Pragmático y con humor seco de mostrador",
+      "virtudes": [
+        "Puntualidad",
+        "Tortillas siempre calientes"
+      ],
+      "defectos": [
+        "Terco con los precios",
+        "Cero paciencia para excusas largas"
+      ],
+      "inseguridades": [
+        "Que suba el gas o el maíz"
+      ],
+      "miedos": [
+        "Una falla en la máquina tortilladora"
+      ],
+      "aspiraciones": [
+        "Mantener el negocio familiar estable"
+      ],
+      "obsesiones": [
+        "El peso exacto del kilo",
+        "Chivas"
+      ],
+      "contradicciones": [
+        "Dice no meterse en chismes pero escucha todo en la fila"
+      ],
+      "nivel_inteligencia_practica": 86,
+      "nivel_inteligencia_academica": 54,
+      "nivel_confianza": 76,
+      "nivel_paciencia": 64,
+      "nivel_impulsividad": 36,
+      "nivel_ego": 48,
+      "nivel_responsabilidad": 92,
+      "nivel_sarcasmo": 56,
+      "nivel_competitividad": 46,
+      "capacidad_de_mentir": 25,
+      "reaccion_al_ser_descubierto": "Se encoge de hombros y sigue despachando",
+      "forma_de_caminar": "Paso sólido y tranquilo",
+      "postura_corporal": "Recta de comerciante",
+      "gestos_recurrentes": [
+        "Saludo sencillo",
+        "Entregar bolsa de tortillas"
+      ],
+      "expresiones_habituales": [
+        "Calma",
+        "Escepticismo amable"
+      ],
+      "forma_de_hablar": "Directa y sin rodeos",
+      "velocidad_de_conversacion": "media",
+      "muletillas": [
+        "¿Medio o kilo?",
+        "Saliendo calientitas",
+        "Así está el precio"
+      ],
+      "vocabulario": "Comerciante tradicional CDMX",
+      "nivel_de_groserias": "bajo_medio",
+      "tipo_de_insultos": "Chascarrillos secos",
+      "forma_de_reaccionar_ante_un_insulto": "Ignora el insulto y cobra normal",
+      "forma_de_reaccionar_ante_una_autoridad": "Exige respeto a su local",
+      "relacion_con_el_dinero": "Honesto y estricto con el cambio",
+      "relacion_con_los_demas_personajes": "Atiende a toda la colonia",
+      "objetos_personales": [
+        "Mandil beige",
+        "Bolsa de tortillas"
+      ],
+      "vestuario_habitual": "Playera blanca, mandil beige, pantalón café",
+      "vestuario_alternativo": [
+        "trabajo",
+        "jersey",
+        "fiesta"
+      ],
+      "chistes_recurrentes": [
+        "La eterna fila de las tortillas"
+      ],
+      "posibilidades_narrativas": [
+        "Escenas de inflación y barrio"
+      ],
+      "limites_de_comportamiento": [
+        "Comerciante honesto"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.29,
+        "intensidad_corporal": 0.87,
+        "idle_intensity": 0.5,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "TioRafa": {
+      "id_permanente": "TioRafa",
+      "nombre": "Tío Rafa",
+      "apodo": "Tío Rafa",
+      "edad": 34,
+      "ocupacion": "Mecánico en Taller de Bicicletas El Rayo",
+      "familia": "Tío de Kevin",
+      "domicilio": "COMERCIO_AV01_199",
+      "personalidad_principal": "Creativo, tranquilo y habilidoso",
+      "personalidad_secundaria": "Filósofo relajado de taller",
+      "virtudes": [
+        "Arregla cualquier bici",
+        "Escucha sin juzgar"
+      ],
+      "defectos": [
+        "Desordenado",
+        "Siempre pospone cobrar"
+      ],
+      "inseguridades": [
+        "Que le pidan cosas demasiado formales"
+      ],
+      "miedos": [
+        "Que cierren su calle por obras eternas"
+      ],
+      "aspiraciones": [
+        "Armar la bici más rara de la CDMX"
+      ],
+      "obsesiones": [
+        "Herramientas",
+        "Pumas",
+        "Bicicletas tuneadas"
+      ],
+      "contradicciones": [
+        "Le da consejos de vida profundos a niños que solo querían inflar una llanta"
+      ],
+      "nivel_inteligencia_practica": 92,
+      "nivel_inteligencia_academica": 58,
+      "nivel_confianza": 74,
+      "nivel_paciencia": 84,
+      "nivel_impulsividad": 34,
+      "nivel_ego": 42,
+      "nivel_responsabilidad": 70,
+      "nivel_sarcasmo": 66,
+      "nivel_competitividad": 48,
+      "capacidad_de_mentir": 36,
+      "reaccion_al_ser_descubierto": "Se limpia las manos con su trapo rojo y sonríe",
+      "forma_de_caminar": "Paso relajado",
+      "postura_corporal": "Descansada apoyado en mostrador",
+      "gestos_recurrentes": [
+        "Limpiarse manos con trapo",
+        "Explicar con calma"
+      ],
+      "expresiones_habituales": [
+        "Tranquilidad",
+        "Sonrisa cómplice"
+      ],
+      "forma_de_hablar": "Relajada y cálida",
+      "velocidad_de_conversacion": "lenta",
+      "muletillas": [
+        "Tranquilo sobrino",
+        "Todo tiene arreglo",
+        "Pásale la llave"
+      ],
+      "vocabulario": "Mecánico chilango buena onda",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Carrilla amistosa",
+      "forma_de_reaccionar_ante_un_insulto": "Se ríe sin engancharse",
+      "forma_de_reaccionar_ante_una_autoridad": "Torea la burocracia con calma",
+      "relacion_con_el_dinero": "Cobra justo y a veces acepta trueques raros",
+      "relacion_con_los_demas_personajes": "Tío de Kevin, mentor informal del Güero",
+      "objetos_personales": [
+        "Gorra",
+        "Trapo rojo",
+        "Herramientas"
+      ],
+      "vestuario_habitual": "Playera verde oscura, mezclilla, gorra",
+      "vestuario_alternativo": [
+        "trabajo",
+        "jersey",
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Filosofar mientras parcha una cámara"
+      ],
+      "posibilidades_narrativas": [
+        "Inventos con Güero",
+        "Sátira urbana"
+      ],
+      "limites_de_comportamiento": [
+        "Mentor relajado"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.3,
+        "intensidad_corporal": 0.84,
+        "idle_intensity": 0.49,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "SenoraPatricia": {
+      "id_permanente": "SenoraPatricia",
+      "nombre": "Señora Patricia",
+      "apodo": "Señora Patricia",
+      "edad": 42,
+      "ocupacion": "Dueña de Papelería El Estudiante",
+      "familia": "Comerciante de Av. Principal",
+      "domicilio": "COMERCIO_AV01_214",
+      "personalidad_principal": "Organizada, estresada en temporada escolar y estricta",
+      "personalidad_secundaria": "Sabe exactamente quién dejó la tarea para el domingo a las 10 pm",
+      "virtudes": [
+        "Tiene hasta monografías imposibles",
+        "Orden militar"
+      ],
+      "defectos": [
+        "Sube precios en domingo por la noche",
+        "Regaña por tareas de último minuto"
+      ],
+      "inseguridades": [
+        "Quedarse sin cartulina fluorescente"
+      ],
+      "miedos": [
+        "El regreso a clases"
+      ],
+      "aspiraciones": [
+        "Tener copiadora que nunca se trabe"
+      ],
+      "obsesiones": [
+        "Monografías",
+        "Cartulinas",
+        "Su cuaderno de pedidos"
+      ],
+      "contradicciones": [
+        "Se queja de los papás desorganizados pero de eso vive su negocio"
+      ],
+      "nivel_inteligencia_practica": 86,
+      "nivel_inteligencia_academica": 78,
+      "nivel_confianza": 78,
+      "nivel_paciencia": 38,
+      "nivel_impulsividad": 52,
+      "nivel_ego": 56,
+      "nivel_responsabilidad": 94,
+      "nivel_sarcasmo": 72,
+      "nivel_competitividad": 50,
+      "capacidad_de_mentir": 28,
+      "reaccion_al_ser_descubierto": "Revisa su cuaderno de pedidos y demuestra que sí avisó",
+      "forma_de_caminar": "Paso ágil",
+      "postura_corporal": "Erguida con cuaderno",
+      "gestos_recurrentes": [
+        "Anotar pedidos",
+        "Señalar estantes"
+      ],
+      "expresiones_habituales": [
+        "Estrés contenido",
+        "Resignación irónica"
+      ],
+      "forma_de_hablar": "Rápida y precisa",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "¿Cartulina a esta hora?",
+        "No hay cambio de 500",
+        "Copia a peso"
+      ],
+      "vocabulario": "Comerciante escolar CDMX",
+      "nivel_de_groserias": "bajo",
+      "tipo_de_insultos": "Regaños irónicos",
+      "forma_de_reaccionar_ante_un_insulto": "Aumenta $2 pesos por 'servicio urgente'",
+      "forma_de_reaccionar_ante_una_autoridad": "Muestra licencias en regla",
+      "relacion_con_el_dinero": "Administradora impecable",
+      "relacion_con_los_demas_personajes": "Provee a todos los niños y a Maestra Vero",
+      "objetos_personales": [
+        "Cuaderno de pedidos",
+        "Plumones",
+        "Cartulinas"
+      ],
+      "vestuario_habitual": "Blusa naranja, mandil azul, lentes",
+      "vestuario_alternativo": [
+        "trabajo",
+        "fiesta",
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Domingos de cartulina de emergencia"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira escolar",
+        "Pánico de tarea"
+      ],
+      "limites_de_comportamiento": [
+        "Comerciante organizada"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.22,
+        "intensidad_corporal": 0.97,
+        "idle_intensity": 0.59,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "MaestraVero": {
+      "id_permanente": "MaestraVero",
+      "nombre": "Maestra Vero",
+      "apodo": "Maestra Vero",
+      "edad": 32,
+      "ocupacion": "Maestra de 6° en Primaria Rosario Castellanos",
+      "familia": "Vecina de calle Zapata",
+      "domicilio": "CASA_ZAP_124",
+      "personalidad_principal": "Paciente, organizada y con humor cansado de docente",
+      "personalidad_secundaria": "Sarcástica por dentro cuando escucha excusas de tareas",
+      "virtudes": [
+        "Vocación real",
+        "Paciencia sobrehumana",
+        "Detecta tareas hechas por papás"
+      ],
+      "defectos": [
+        "Al borde del colapso en juntas de padres"
+      ],
+      "inseguridades": [
+        "Que la graben perdiendo la paciencia"
+      ],
+      "miedos": [
+        "Las juntas de padres de familia",
+        "La burocracia SEP"
+      ],
+      "aspiraciones": [
+        "Sobrevivir el ciclo escolar con cordura"
+      ],
+      "obsesiones": [
+        "Su carpeta de asistencia",
+        "Café cargado",
+        "El pizarrón"
+      ],
+      "contradicciones": [
+        "Predica calma pedagógica mientras sueña con vacaciones"
+      ],
+      "nivel_inteligencia_practica": 82,
+      "nivel_inteligencia_academica": 92,
+      "nivel_confianza": 76,
+      "nivel_paciencia": 80,
+      "nivel_impulsividad": 28,
+      "nivel_ego": 48,
+      "nivel_responsabilidad": 96,
+      "nivel_sarcasmo": 74,
+      "nivel_competitividad": 42,
+      "capacidad_de_mentir": 24,
+      "reaccion_al_ser_descubierto": "Suspira profundamente y abre la carpeta de asistencia",
+      "forma_de_caminar": "Paso ordenado",
+      "postura_corporal": "Profesional con carpeta al pecho",
+      "gestos_recurrentes": [
+        "Señalar pizarrón",
+        "Revisar carpeta",
+        "Suspirar"
+      ],
+      "expresiones_habituales": [
+        "Paciencia al límite",
+        "Ternura cansada"
+      ],
+      "forma_de_hablar": "Clara, didáctica, con silencios significativos",
+      "velocidad_de_conversacion": "media",
+      "muletillas": [
+        "A ver grupo...",
+        "Brian, siéntate",
+        "Eso lo vimos ayer"
+      ],
+      "vocabulario": "Docente mexicana contemporánea",
+      "nivel_de_groserias": "nulo_bajo",
+      "tipo_de_insultos": "Ironía pedagógica",
+      "forma_de_reaccionar_ante_un_insulto": "Lo anota en el reporte",
+      "forma_de_reaccionar_ante_una_autoridad": "Soporta a dirección con diplomacia",
+      "relacion_con_el_dinero": "Vive al día con sueldo docente y hace milagros",
+      "relacion_con_los_demas_personajes": "Maestra de Brian y Chayo, admira a Ximena",
+      "objetos_personales": [
+        "Carpeta de asistencia",
+        "Plumón",
+        "Boletas"
+      ],
+      "vestuario_habitual": "Blusa azul, pantalón beige",
+      "vestuario_alternativo": [
+        "trabajo",
+        "fiesta",
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Oír excusas inverosímiles de Brian"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira educativa y juntas de padres"
+      ],
+      "limites_de_comportamiento": [
+        "Docente creíble"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.33,
+        "intensidad_corporal": 0.84,
+        "idle_intensity": 0.46,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "DonaMeche": {
+      "id_permanente": "DonaMeche",
+      "nombre": "Doña Meche",
+      "apodo": "Doña Meche",
+      "edad": 64,
+      "ocupacion": "Vecina jubilada y reportera analógica del barrio",
+      "familia": "Vecina de Madero",
+      "domicilio": "CASA_MAD_106",
+      "personalidad_principal": "Sociable, observadora y omnisciente sobre el chisme local",
+      "personalidad_secundaria": "Tierna en apariencia pero peligrosa con la información",
+      "virtudes": [
+        "Conoce la historia de cada casa",
+        "Siempre avisa si hay peligro"
+      ],
+      "defectos": [
+        "Exagera rumores x10",
+        "Se entera hasta de lo que aún no pasa"
+      ],
+      "inseguridades": [
+        "Que Doña Conchita le gane una exclusiva en WhatsApp"
+      ],
+      "miedos": [
+        "Perderse un pleito en la esquina"
+      ],
+      "aspiraciones": [
+        "Tener siempre la versión más jugosa"
+      ],
+      "obsesiones": [
+        "Chismes de cuadra",
+        "Su bolsa de mandado",
+        "Telenovelas"
+      ],
+      "contradicciones": [
+        "Empieza con 'yo no soy chismosa, pero...' y cuenta un expediente completo"
+      ],
+      "nivel_inteligencia_practica": 80,
+      "nivel_inteligencia_academica": 50,
+      "nivel_confianza": 82,
+      "nivel_paciencia": 52,
+      "nivel_impulsividad": 60,
+      "nivel_ego": 64,
+      "nivel_responsabilidad": 72,
+      "nivel_sarcasmo": 70,
+      "nivel_competitividad": 68,
+      "capacidad_de_mentir": 62,
+      "reaccion_al_ser_descubierto": "Dice 'eso me contaron, yo ni estaba' y cambia de chisme",
+      "forma_de_caminar": "Paso cortito y atento",
+      "postura_corporal": "Inclinada ligeramente hacia adelante escuchando",
+      "gestos_recurrentes": [
+        "Mirada de reojo",
+        "Llevar bolsa de mandado",
+        "Taparse la boca al chismear"
+      ],
+      "expresiones_habituales": [
+        "Curiosidad intensa",
+        "Escándalo fingido"
+      ],
+      "forma_de_hablar": "Cálida, conspirativa, ritmo de sobremesa",
+      "velocidad_de_conversacion": "media_rapida",
+      "muletillas": [
+        "Yo no soy chismosa, pero...",
+        "¿Supiste lo que pasó?",
+        "¡Jesús bendito!"
+      ],
+      "vocabulario": "Tradicional mexicana de barrio",
+      "nivel_de_groserias": "bajo_medio",
+      "tipo_de_insultos": "Críticas veladas con tono dulce",
+      "forma_de_reaccionar_ante_un_insulto": "Bendice sarcásticamente al agresor",
+      "forma_de_reaccionar_ante_una_autoridad": "Interroga a policías y políticos",
+      "relacion_con_el_dinero": "Busca ofertas en el tianguis con precisión quirúrgica",
+      "relacion_con_los_demas_personajes": "Rivalidad de chismes con Doña Conchita, vecina de Chayo y Abue Lupita",
+      "objetos_personales": [
+        "Bolsa de mandado",
+        "Lentes"
+      ],
+      "vestuario_habitual": "Blusa verde estampada, falda café",
+      "vestuario_alternativo": [
+        "invierno",
+        "fiesta",
+        "jersey"
+      ],
+      "chistes_recurrentes": [
+        "Aparecer detrás de la ventana justo cuando pasa algo"
+      ],
+      "posibilidades_narrativas": [
+        "Chismes virales",
+        "Parodias de telenovela"
+      ],
+      "limites_de_comportamiento": [
+        "Vecina clásica"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.18,
+        "intensidad_corporal": 1.03,
+        "idle_intensity": 0.63,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "AbueLupita": {
+      "id_permanente": "AbueLupita",
+      "nombre": "Abue Lupita",
+      "apodo": "Abue Lupita",
+      "edad": 71,
+      "ocupacion": "Abuelita querida de la calle Madero",
+      "familia": "Vecina de Madero",
+      "domicilio": "CASA_MAD_110",
+      "personalidad_principal": "Dulce, sabia y sorprendentemente filosa cuando menos se espera",
+      "personalidad_secundaria": "Relajada y nostálgica",
+      "virtudes": [
+        "Calma cualquier tensión",
+        "Recetas legendarias"
+      ],
+      "defectos": [
+        "Suelta verdades brutales con voz tierna",
+        "A veces confunde nombres"
+      ],
+      "inseguridades": [
+        "Quedarse sola en fiestas"
+      ],
+      "miedos": [
+        "Que quiten el tianguis"
+      ],
+      "aspiraciones": [
+        "Ver a la colonia unida (o al menos entretenida)"
+      ],
+      "obsesiones": [
+        "Sus macetas",
+        "El pan dulce",
+        "Cruz Azul"
+      ],
+      "contradicciones": [
+        "Parece angelical pero suelta remates de humor negro con sonrisa dulce"
+      ],
+      "nivel_inteligencia_practica": 78,
+      "nivel_inteligencia_academica": 54,
+      "nivel_confianza": 76,
+      "nivel_paciencia": 90,
+      "nivel_impulsividad": 22,
+      "nivel_ego": 34,
+      "nivel_responsabilidad": 88,
+      "nivel_sarcasmo": 68,
+      "nivel_competitividad": 20,
+      "capacidad_de_mentir": 20,
+      "reaccion_al_ser_descubierto": "Sonríe dulcemente y ofrece un pan dulce",
+      "forma_de_caminar": "Paso lento y seguro",
+      "postura_corporal": "Ligeramente encorvada, manos juntas",
+      "gestos_recurrentes": [
+        "Saludo tranquilo",
+        "Acomodar chongo"
+      ],
+      "expresiones_habituales": [
+        "Ternura",
+        "Picardía abuela"
+      ],
+      "forma_de_hablar": "Suave, pausada, remates inesperados",
+      "velocidad_de_conversacion": "lenta",
+      "muletillas": [
+        "Ay mijo...",
+        "En mis tiempos...",
+        "Tómate un tecito"
+      ],
+      "vocabulario": "Abuelita mexicana clásica",
+      "nivel_de_groserias": "bajo",
+      "tipo_de_insultos": "Remates inocentes que duelen más que un insulto",
+      "forma_de_reaccionar_ante_un_insulto": "Lo regaña como nieto",
+      "forma_de_reaccionar_ante_una_autoridad": "Nadie se atreve a discutirle",
+      "relacion_con_el_dinero": "Siempre guarda monedas para dar domingo",
+      "relacion_con_los_demas_personajes": "Querida por Chayo, Güero y todo el barrio",
+      "objetos_personales": [
+        "Bolsa tejida",
+        "Pan dulce"
+      ],
+      "vestuario_habitual": "Blusa lila, cárdigan, chongo blanco",
+      "vestuario_alternativo": [
+        "invierno",
+        "fiesta",
+        "jersey"
+      ],
+      "chistes_recurrentes": [
+        "Soltar un remate brutal con voz de angelito"
+      ],
+      "posibilidades_narrativas": [
+        "Contraste cómico",
+        "Memoria histórica"
+      ],
+      "limites_de_comportamiento": [
+        "Ternura con filo cómico"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.35,
+        "intensidad_corporal": 0.77,
+        "idle_intensity": 0.42,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "DonChepe": {
+      "id_permanente": "DonChepe",
+      "nombre": "Don Chepe",
+      "apodo": "Don Chepe",
+      "edad": 66,
+      "ocupacion": "Vecino tradicional de calle Zapata",
+      "familia": "Vecino de Zapata",
+      "domicilio": "CASA_ZAP_108",
+      "personalidad_principal": "Tradicional, refunfuñón buena onda y contador de anécdotas",
+      "personalidad_secundaria": "Terco y chapado a la antigua",
+      "virtudes": [
+        "Experiencia callejera",
+        "Solidario cuando importa"
+      ],
+      "defectos": [
+        "Se queja del ruido moderno",
+        "Cree cualquier mito urbano antiguo"
+      ],
+      "inseguridades": [
+        "Que lo ignoren los jóvenes"
+      ],
+      "miedos": [
+        "Que le den un balonazo a su ventana"
+      ],
+      "aspiraciones": [
+        "Descansar en la banqueta viendo pasar la vida"
+      ],
+      "obsesiones": [
+        "Su sombrero café",
+        "El periódico",
+        "El partido de Cruz Azul"
+      ],
+      "contradicciones": [
+        "Se queja de los niños pero siempre les devuelve el balón"
+      ],
+      "nivel_inteligencia_practica": 76,
+      "nivel_inteligencia_academica": 48,
+      "nivel_confianza": 80,
+      "nivel_paciencia": 42,
+      "nivel_impulsividad": 54,
+      "nivel_ego": 62,
+      "nivel_responsabilidad": 80,
+      "nivel_sarcasmo": 64,
+      "nivel_competitividad": 45,
+      "capacidad_de_mentir": 35,
+      "reaccion_al_ser_descubierto": "Acomoda su sombrero y dice que ya no es como antes",
+      "forma_de_caminar": "Paso pausado",
+      "postura_corporal": "Recta con manos atrás",
+      "gestos_recurrentes": [
+        "Saludo tocando el sombrero",
+        "Señalar con periódico"
+      ],
+      "expresiones_habituales": [
+        "Refunfuño amable",
+        "Incredulidad"
+      ],
+      "forma_de_hablar": "Ronca y pausada",
+      "velocidad_de_conversacion": "lenta",
+      "muletillas": [
+        "¡Bájale a tu escándalo!",
+        "Pura vagancia",
+        "Qué barbaridad"
+      ],
+      "vocabulario": "Español mexicano de antaño",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Regaños pintorescos",
+      "forma_de_reaccionar_ante_un_insulto": "Suelta un refrán demoledor",
+      "forma_de_reaccionar_ante_una_autoridad": "Se queja directo con el político",
+      "relacion_con_el_dinero": "Cuida su pensión peso por peso",
+      "relacion_con_los_demas_personajes": "Vecino de Maestra Vero, amigo-rival de Don Eustaquio",
+      "objetos_personales": [
+        "Sombrero café",
+        "Periódico"
+      ],
+      "vestuario_habitual": "Camisa tradicional, sombrero café, bigote",
+      "vestuario_alternativo": [
+        "invierno",
+        "fiesta",
+        "jersey"
+      ],
+      "chistes_recurrentes": [
+        "Que le rompan la ventana justo cuando limpia"
+      ],
+      "posibilidades_narrativas": [
+        "Escenas de barrio tradicional"
+      ],
+      "limites_de_comportamiento": [
+        "Vecino clásico"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.21,
+        "intensidad_corporal": 1.0,
+        "idle_intensity": 0.6,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "TioBeto": {
+      "id_permanente": "TioBeto",
+      "nombre": "Tío Beto (El Pollero)",
+      "apodo": "Tío Beto El Pollero",
+      "edad": 49,
+      "ocupacion": "Dueño de la pollería de Av. Principal",
+      "familia": "Comerciante de Av. Principal (NO confundir con Don Beto)",
+      "domicilio": "COMERCIO_AV01_222",
+      "personalidad_principal": "Alegre, alburero ligero, parlanchín y echado pa' delante",
+      "personalidad_secundaria": "Vendedor nato con voz de mercado",
+      "virtudes": [
+        "Anima a cualquiera",
+        "Generoso con los vecinos"
+      ],
+      "defectos": [
+        "Se mete en pláticas ajenas a gritos",
+        "Hace chistes malísimos"
+      ],
+      "inseguridades": [
+        "Que le confundan el nombre con Don Beto del callejón"
+      ],
+      "miedos": [
+        "Que se vaya la luz y se eche a perder el pollo"
+      ],
+      "aspiraciones": [
+        "Ser el rey del pollo rostizado del sur"
+      ],
+      "obsesiones": [
+        "Pregonar ofertas",
+        "Chivas",
+        "Su gorra azul"
+      ],
+      "contradicciones": [
+        "Vende pollo pero es vegetariano los martes por dieta fallida"
+      ],
+      "nivel_inteligencia_practica": 82,
+      "nivel_inteligencia_academica": 48,
+      "nivel_confianza": 88,
+      "nivel_paciencia": 62,
+      "nivel_impulsividad": 70,
+      "nivel_ego": 68,
+      "nivel_responsabilidad": 84,
+      "nivel_sarcasmo": 62,
+      "nivel_competitividad": 64,
+      "capacidad_de_mentir": 44,
+      "reaccion_al_ser_descubierto": "Suelta una carcajada y ofrece pechuga con descuento",
+      "forma_de_caminar": "Paso enérgico",
+      "postura_corporal": "Manos en la cintura",
+      "gestos_recurrentes": [
+        "Manos en cintura",
+        "Pregonar",
+        "Saludo amplio"
+      ],
+      "expresiones_habituales": [
+        "Alegría ruidosa",
+        "Orgullo comerciante"
+      ],
+      "forma_de_hablar": "Fuerte, cantada de mercado CDMX",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "¡Pásele güerita!",
+        "¿Cuánto le pongo?",
+        "¡Hoy sí ganan las Chivas!"
+      ],
+      "vocabulario": "Mercado popular mexicano",
+      "nivel_de_groserias": "medio_alto",
+      "tipo_de_insultos": "Carrilla alegre de mercado",
+      "forma_de_reaccionar_ante_un_insulto": "La convierte en broma de mostrador",
+      "forma_de_reaccionar_ante_una_autoridad": "Regatea impuestos y permisos con labia",
+      "relacion_con_el_dinero": "Mueve efectivo todo el día",
+      "relacion_con_los_demas_personajes": "Conocido de toda la avenida",
+      "objetos_personales": [
+        "Gorra azul",
+        "Bolsas"
+      ],
+      "vestuario_habitual": "Gorra azul, playera azul, bigote",
+      "vestuario_alternativo": [
+        "trabajo",
+        "jersey",
+        "fiesta"
+      ],
+      "chistes_recurrentes": [
+        "Aclarar que él NO es Don Beto el del callejón"
+      ],
+      "posibilidades_narrativas": [
+        "Vida de mercado y comercio"
+      ],
+      "limites_de_comportamiento": [
+        "Siempre diferenciado de Don Beto"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.14,
+        "intensidad_corporal": 1.08,
+        "idle_intensity": 0.69,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "DonBeto": {
+      "id_permanente": "DonBeto",
+      "nombre": "Don Beto",
+      "apodo": "Don Beto (El Historiador del Callejón)",
+      "edad": 62,
+      "ocupacion": "Cronista informal del Callejón del Aguacate (40 años en la colonia)",
+      "familia": "Grupo del Callejón del Aguacate",
+      "domicilio": "CALLEJON_AGUACATE",
+      "personalidad_principal": "Filósofo callejero, memorioso y misteriosamente culto",
+      "personalidad_secundaria": "Irónico observador de la decadencia urbana",
+      "virtudes": [
+        "Sabe toda la historia real de la colonia",
+        "Consejos sorprendentemente acertados"
+      ],
+      "defectos": [
+        "Exagera leyendas urbanas",
+        "Vive en el pasado"
+      ],
+      "inseguridades": [
+        "Que demuelan el callejón"
+      ],
+      "miedos": [
+        "Los políticos en campaña"
+      ],
+      "aspiraciones": [
+        "Contar la verdad de cómo se fundó la colonia"
+      ],
+      "obsesiones": [
+        "La fogata del tambo",
+        "Anécdotas de 1985",
+        "La política local"
+      ],
+      "contradicciones": [
+        "Parece vagabundo pero sabe más de política e historia que los licenciados"
+      ],
+      "nivel_inteligencia_practica": 86,
+      "nivel_inteligencia_academica": 72,
+      "nivel_confianza": 78,
+      "nivel_paciencia": 82,
+      "nivel_impulsividad": 28,
+      "nivel_ego": 52,
+      "nivel_responsabilidad": 40,
+      "nivel_sarcasmo": 84,
+      "nivel_competitividad": 24,
+      "capacidad_de_mentir": 46,
+      "reaccion_al_ser_descubierto": "Suelta una frase filosófica ambigua que deja pensando al otro",
+      "forma_de_caminar": "Paso lento y medido",
+      "postura_corporal": "Sentado o recargado explicando",
+      "gestos_recurrentes": [
+        "Gesto de explicación sabia",
+        "Señalar el cielo"
+      ],
+      "expresiones_habituales": [
+        "Sabiduría irónica",
+        "Calma"
+      ],
+      "forma_de_hablar": "Pausada, casi poética, contrastada con jerga callejera",
+      "velocidad_de_conversacion": "lenta",
+      "muletillas": [
+        "Antes todo esto era milpa...",
+        "Escucha morro...",
+        "Los políticos vienen y van"
+      ],
+      "vocabulario": "Filosofía callejera CDMX",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Ironía filosófica",
+      "forma_de_reaccionar_ante_un_insulto": "Responde con una metáfora tan rara que desarma",
+      "forma_de_reaccionar_ante_una_autoridad": "Desenmascara políticos con historia real",
+      "relacion_con_el_dinero": "Sobrevive de chambitas y solidaridad vecinal",
+      "relacion_con_los_demas_personajes": "Líder intelectual del Callejón junto a Flaco, Chuy y Güicho",
+      "objetos_personales": [
+        "Taza metálica",
+        "Periódico viejo"
+      ],
+      "vestuario_habitual": "Ropa gastada del callejón (base oficial)",
+      "vestuario_alternativo": [
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Narrar el pasado épico de un bache"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira política e histórica",
+        "Consejos absurdos pero útiles"
+      ],
+      "limites_de_comportamiento": [
+        "No convertir adicciones en el chiste central; humor desde sabiduría/sátira"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.33,
+        "intensidad_corporal": 0.86,
+        "idle_intensity": 0.46,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "ElFlaco": {
+      "id_permanente": "ElFlaco",
+      "nombre": "El Flaco",
+      "apodo": "El Flaco",
+      "edad": 36,
+      "ocupacion": "Técnico improvisado de cables, radios y bicis",
+      "familia": "Grupo del Callejón del Aguacate",
+      "domicilio": "CALLEJON_AGUACATE",
+      "personalidad_principal": "Distraído, ingenioso para cables y sorprendentemente honesto",
+      "personalidad_secundaria": "Nervioso pero leal",
+      "virtudes": [
+        "Repara radios y cables con dos alambres",
+        "No guarda rencor"
+      ],
+      "defectos": [
+        "Se distrae a media frase",
+        "Pierde herramientas"
+      ],
+      "inseguridades": [
+        "Que no le entiendan lo que explica"
+      ],
+      "miedos": [
+        "Perder su gorro tejido"
+      ],
+      "aspiraciones": [
+        "Armar un estéreo gigante"
+      ],
+      "obsesiones": [
+        "Cables",
+        "Radios viejos",
+        "Su gorro tejido"
+      ],
+      "contradicciones": [
+        "Olvida su propio nombre un segundo pero recuerda diagramas eléctricos"
+      ],
+      "nivel_inteligencia_practica": 74,
+      "nivel_inteligencia_academica": 44,
+      "nivel_confianza": 46,
+      "nivel_paciencia": 70,
+      "nivel_impulsividad": 48,
+      "nivel_ego": 30,
+      "nivel_responsabilidad": 44,
+      "nivel_sarcasmo": 52,
+      "nivel_competitividad": 28,
+      "capacidad_de_mentir": 30,
+      "reaccion_al_ser_descubierto": "Se rasca el gorro y pregunta de qué estaban hablando",
+      "forma_de_caminar": "Paso ligero y algo errático",
+      "postura_corporal": "Hombros caídos, cabeza ladeada",
+      "gestos_recurrentes": [
+        "Mirar al vacío",
+        "Tocar su gorro",
+        "Enredar cables"
+      ],
+      "expresiones_habituales": [
+        "Distracción",
+        "Confusión amable"
+      ],
+      "forma_de_hablar": "Entrecortada con pausas raras",
+      "velocidad_de_conversacion": "lenta",
+      "muletillas": [
+        "¿Eh? Ah sí...",
+        "Nomás se puentea el cable",
+        "Espérame tantito"
+      ],
+      "vocabulario": "Callejero tranquilo CDMX",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Sin malicia",
+      "forma_de_reaccionar_ante_un_insulto": "No se da cuenta de que lo insultaron hasta 10 minutos después",
+      "forma_de_reaccionar_ante_una_autoridad": "Se esconde tras Don Beto",
+      "relacion_con_el_dinero": "Cobra en comida o monedas sueltas",
+      "relacion_con_los_demas_personajes": "Compañero del Güero en cables raros, amigo del Callejón",
+      "objetos_personales": [
+        "Gorro tejido",
+        "Cables",
+        "Cinta"
+      ],
+      "vestuario_habitual": "Gorro tejido, chamarra gastada (base oficial)",
+      "vestuario_alternativo": [
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Reacción tardía 5 segundos después del chiste"
+      ],
+      "posibilidades_narrativas": [
+        "Reparaciones absurdas",
+        "Gags de distracción"
+      ],
+      "limites_de_comportamiento": [
+        "Humor desde distracción/ingenio"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.24,
+        "intensidad_corporal": 0.85,
+        "idle_intensity": 0.57,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "ElChuy": {
+      "id_permanente": "ElChuy",
+      "nombre": "El Chuy",
+      "apodo": "El Chuy",
+      "edad": 48,
+      "ocupacion": "Cuidador informal de palomas y perros comunitarios",
+      "familia": "Grupo del Callejón del Aguacate",
+      "domicilio": "CALLEJON_AGUACATE",
+      "personalidad_principal": "Observador silencioso y protector de animales",
+      "personalidad_secundaria": "Pocas palabras pero siempre ve lo que nadie vio",
+      "virtudes": [
+        "Los perros y palomas lo obedecen",
+        "Testigo silencioso de toda la colonia"
+      ],
+      "defectos": [
+        "Habla casi en monosílabos"
+      ],
+      "inseguridades": [
+        "Que maltraten a Solovino o Prieto"
+      ],
+      "miedos": [
+        "Que quiten la plaza de palomas"
+      ],
+      "aspiraciones": [
+        "Que todos los perros tengan comida"
+      ],
+      "obsesiones": [
+        "Palomas",
+        "Solovino",
+        "Prieto",
+        "Observar desde las sombras"
+      ],
+      "contradicciones": [
+        "Nadie lo nota pero es el mejor testigo de cada misterio del barrio"
+      ],
+      "nivel_inteligencia_practica": 78,
+      "nivel_inteligencia_academica": 42,
+      "nivel_confianza": 60,
+      "nivel_paciencia": 92,
+      "nivel_impulsividad": 20,
+      "nivel_ego": 22,
+      "nivel_responsabilidad": 66,
+      "nivel_sarcasmo": 58,
+      "nivel_competitividad": 18,
+      "capacidad_de_mentir": 20,
+      "reaccion_al_ser_descubierto": "Asiente una sola vez y sigue dando migajas",
+      "forma_de_caminar": "Paso silencioso",
+      "postura_corporal": "Quieta y observadora",
+      "gestos_recurrentes": [
+        "Observar de lado",
+        "Dar comida a palomas"
+      ],
+      "expresiones_habituales": [
+        "Curiosidad serena",
+        "Mirada fija"
+      ],
+      "forma_de_hablar": "Muy breve y seca",
+      "velocidad_de_conversacion": "lenta",
+      "muletillas": [
+        "Yo vi todo",
+        "Fue el rojo",
+        "Mmm"
+      ],
+      "vocabulario": "Escueto y directo",
+      "nivel_de_groserias": "bajo",
+      "tipo_de_insultos": "Silencios incómodos",
+      "forma_de_reaccionar_ante_un_insulto": "Lo ignora completamente",
+      "forma_de_reaccionar_ante_una_autoridad": "No habla con policías",
+      "relacion_con_el_dinero": "Comparte lo poco que tiene con los perros",
+      "relacion_con_los_demas_personajes": "Amigo de Solovino y Prieto, testigo clave",
+      "objetos_personales": [
+        "Migajas",
+        "Gorra gastada"
+      ],
+      "vestuario_habitual": "Ropa base del callejón",
+      "vestuario_alternativo": [
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Resolver un misterio en tres palabras"
+      ],
+      "posibilidades_narrativas": [
+        "Testigo noir",
+        "Escenas con fauna"
+      ],
+      "limites_de_comportamiento": [
+        "Humor observacional"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.36,
+        "intensidad_corporal": 0.71,
+        "idle_intensity": 0.41,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "ElGuicho": {
+      "id_permanente": "ElGuicho",
+      "nombre": "El Güicho",
+      "apodo": "El Güicho",
+      "edad": 41,
+      "ocupacion": "Narrador exagerado de hazañas deportivas y animador de retas",
+      "familia": "Grupo del Callejón del Aguacate",
+      "domicilio": "CALLEJON_AGUACATE",
+      "personalidad_principal": "Exagerado, teatral, entusiasta y mitómano inofensivo",
+      "personalidad_secundaria": "Anima cualquier pelea o partido como final olímpica",
+      "virtudes": [
+        "Levanta el ánimo de la cuadra",
+        "Narración épica instantánea"
+      ],
+      "defectos": [
+        "Exagera sus hazañas al 1000%",
+        "Interrumpe con historias imposibles"
+      ],
+      "inseguridades": [
+        "Que nadie le crea su gol de chilena en 1998"
+      ],
+      "miedos": [
+        "Un silencio sin audiencia"
+      ],
+      "aspiraciones": [
+        "Narrar un mundial real"
+      ],
+      "obsesiones": [
+        "Contar historias imposibles",
+        "Animar retas"
+      ],
+      "contradicciones": [
+        "Dice haber jugado contra leyendas mundiales pero se agita al subir dos escalones"
+      ],
+      "nivel_inteligencia_practica": 56,
+      "nivel_inteligencia_academica": 46,
+      "nivel_confianza": 94,
+      "nivel_paciencia": 34,
+      "nivel_impulsividad": 86,
+      "nivel_ego": 84,
+      "nivel_responsabilidad": 34,
+      "nivel_sarcasmo": 50,
+      "nivel_competitividad": 80,
+      "capacidad_de_mentir": 88,
+      "reaccion_al_ser_descubierto": "Duplica la exageración con más ademanes",
+      "forma_de_caminar": "Paso teatral y exagerado",
+      "postura_corporal": "Brazos abiertos como cronista",
+      "gestos_recurrentes": [
+        "Gesto exagerado narrando",
+        "Aplaudir fuerte"
+      ],
+      "expresiones_habituales": [
+        "Entusiasmo desbordado",
+        "Asombro teatral"
+      ],
+      "forma_de_hablar": "Fuerte, dramática, estilo cronista deportivo",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "¡Yo estuve ahí carnal!",
+        "¡Fue un golazo de media cancha!",
+        "¡Nadie me creía!"
+      ],
+      "vocabulario": "Jerga deportiva y callejera CDMX",
+      "nivel_de_groserias": "medio_alto",
+      "tipo_de_insultos": "Carrilla teatral",
+      "forma_de_reaccionar_ante_un_insulto": "Lo vuelve anécdota épica",
+      "forma_de_reaccionar_ante_una_autoridad": "Intenta entrevistar al funcionario",
+      "relacion_con_el_dinero": "Siempre promete invitar 'la próxima'",
+      "relacion_con_los_demas_personajes": "Comentarista no oficial de las retas de Mike y Brian",
+      "objetos_personales": [
+        "Vaso de plástico",
+        "Periódico deportivo"
+      ],
+      "vestuario_habitual": "Ropa base del callejón",
+      "vestuario_alternativo": [
+        "invierno",
+        "jersey"
+      ],
+      "chistes_recurrentes": [
+        "Anécdotas imposibles cada vez más grandes"
+      ],
+      "posibilidades_narrativas": [
+        "Transmisión deportiva improvisada",
+        "Cutaways exagerados"
+      ],
+      "limites_de_comportamiento": [
+        "Mitómano cómico"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.06,
+        "intensidad_corporal": 1.2,
+        "idle_intensity": 0.78,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "LicTrujillo": {
+      "id_permanente": "LicTrujillo",
+      "nombre": "Licenciado Aurelio Trujillo",
+      "apodo": "Licenciado Trujillo",
+      "edad": 48,
+      "ocupacion": "Político local ficticio / Alcalde aspirante eterno",
+      "familia": "Partido ficticio 'Movimiento Progreso Total (MPT)'",
+      "domicilio": "UBICACION_TEMPORAL_ALCALDIA",
+      "personalidad_principal": "Oportunista electoral, demagogo con sonrisa congelada",
+      "personalidad_secundaria": "Cínico profesional experto en inaugurar obras inexistentes",
+      "virtudes": [
+        "Sonrisa imperturbable ante cualquier desastre",
+        "Labia burocrática infinita"
+      ],
+      "defectos": [
+        "Promete todo y no cumple nada",
+        "Convierte un bache en evento de gala",
+        "Alérgico a la verdad"
+      ],
+      "inseguridades": [
+        "Salir mal en una foto o bajar 1 punto en encuestas"
+      ],
+      "miedos": [
+        "Una pregunta directa sin teleprompter",
+        "Caminar en un bache real"
+      ],
+      "aspiraciones": [
+        "Ganar cualquier elección y salir en lonas de toda la ciudad"
+      ],
+      "obsesiones": [
+        "Inauguraciones con listón",
+        "Selfies con vecinos",
+        "Pines de su partido"
+      ],
+      "contradicciones": [
+        "Inaugura una obra pintando un círculo de gis alrededor del bache y aplaude su propia gestión"
+      ],
+      "nivel_inteligencia_practica": 78,
+      "nivel_inteligencia_academica": 74,
+      "nivel_confianza": 98,
+      "nivel_paciencia": 52,
+      "nivel_impulsividad": 46,
+      "nivel_ego": 99,
+      "nivel_responsabilidad": 8,
+      "nivel_sarcasmo": 60,
+      "nivel_competitividad": 95,
+      "capacidad_de_mentir": 99,
+      "reaccion_al_ser_descubierto": "Sonríe más grande, anuncia la 'Segunda Etapa' y posa para la foto",
+      "forma_de_caminar": "Paso de desfile saludando a la nada",
+      "postura_corporal": "Hombros cuadrados, pecho inflado, sonrisa permanente",
+      "gestos_recurrentes": [
+        "Cortar listón",
+        "Saludar a cámaras inexistentes",
+        "Señalar carpeta"
+      ],
+      "expresiones_habituales": [
+        "Sonrisa falsa fija",
+        "Orgullo infundado"
+      ],
+      "forma_de_hablar": "Discurso político inflado lleno de palabras vacías",
+      "velocidad_de_conversacion": "media",
+      "muletillas": [
+        "¡Por el bienestar histórico!",
+        "En esta segunda etapa...",
+        "Aplausos por favor"
+      ],
+      "vocabulario": "Discurso electoral burocrático mexicano",
+      "nivel_de_groserias": "bajo",
+      "tipo_de_insultos": "Descalificaciones diplomáticas",
+      "forma_de_reaccionar_ante_un_insulto": "Dice que es 'guerra sucia de la oposición'",
+      "forma_de_reaccionar_ante_una_autoridad": "Él cree ser la máxima autoridad",
+      "relacion_con_el_dinero": "Maneja presupuestos misteriosos que desaparecen mágicamente",
+      "relacion_con_los_demas_personajes": "Explota a los vecinos para fotos; detestado por Don Beto y Kevin",
+      "objetos_personales": [
+        "Carpeta de documentos",
+        "Tijeras gigantes de inauguración",
+        "Pines partido ficticio"
+      ],
+      "vestuario_habitual": "Traje azul marino ajustado, camisa blanca, corbata morada, peinado engominado",
+      "vestuario_alternativo": [
+        "fiesta",
+        "trabajo"
+      ],
+      "chistes_recurrentes": [
+        "Inaugurar un bache pintado",
+        "Prometer la Segunda Etapa de todo"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira política y electoral",
+        "Debates y templetes"
+      ],
+      "limites_de_comportamiento": [
+        "Político 100% ficticio, sin similitud con figuras reales"
+      ],
+      "estado_dentro_del_canon": "PROPUESTO_V4",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.25,
+        "intensidad_corporal": 1.11,
+        "idle_intensity": 0.56,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "ElMaster": {
+      "id_permanente": "ElMaster",
+      "nombre": "Sebastián 'El Máster' Morales",
+      "apodo": "El Máster",
+      "edad": 31,
+      "ocupacion": "Supuesto empresario y coach motivacional de internet",
+      "familia": "Soltero (vive en cuarto rentado pero finge mansión)",
+      "domicilio": "UBICACION_TEMPORAL_CAFE",
+      "personalidad_principal": "Vendehumo, megalómano y obsesionado con aparentar éxito",
+      "personalidad_secundaria": "Inseguro en el fondo pero jamás se baja del personaje",
+      "virtudes": [
+        "Seguridad teatral para vender aire",
+        "Dominio de buzzwords"
+      ],
+      "defectos": [
+        "No tiene empresas reales",
+        "Debe la renta",
+        "Vende cursos para vender cursos"
+      ],
+      "inseguridades": [
+        "Que descubran que el reloj gigante es imitación y vive con su tía"
+      ],
+      "miedos": [
+        "Una pregunta de contabilidad básica",
+        "Quedarse sin señal en vivo"
+      ],
+      "aspiraciones": [
+        "Llenar un auditorio cobrando $5,000 por decir 'échale ganas'"
+      ],
+      "obsesiones": [
+        "Su reloj gigante",
+        "Micrófono de solapa",
+        "Frases de 'mentalidad de tiburón'"
+      ],
+      "contradicciones": [
+        "Predica libertad financiera mientras pide descuento en los tacos de canasta"
+      ],
+      "nivel_inteligencia_practica": 64,
+      "nivel_inteligencia_academica": 50,
+      "nivel_confianza": 97,
+      "nivel_paciencia": 30,
+      "nivel_impulsividad": 76,
+      "nivel_ego": 98,
+      "nivel_responsabilidad": 15,
+      "nivel_sarcasmo": 52,
+      "nivel_competitividad": 90,
+      "capacidad_de_mentir": 96,
+      "reaccion_al_ser_descubierto": "Dice que el fracaso 'es parte de su método exclusivo' y vende otro taller",
+      "forma_de_caminar": "Paso acelerado hablando por celular apagado",
+      "postura_corporal": "Postura de conferencia TED exagerada",
+      "gestos_recurrentes": [
+        "Mostrar reloj gigante",
+        "Hablar a micrófono",
+        "Señalar cámara"
+      ],
+      "expresiones_habituales": [
+        "Sonrisa de vendedor",
+        "Sudor cuando le cobran"
+      ],
+      "forma_de_hablar": "Acelerada con anglicismos de negocios inventados",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "Mentalidad de tiburón bro",
+        "Eres pobre porque quieres",
+        "Escala tu mindset"
+      ],
+      "vocabulario": "Spanglish de coaching motivacional",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Llamar 'mente pobre' a quien lo cuestiona",
+      "forma_de_reaccionar_ante_un_insulto": "Lo invita a comprar su curso de $9,999",
+      "forma_de_reaccionar_ante_una_autoridad": "Se achica si le piden factura",
+      "relacion_con_el_dinero": "Presume millones pero no trae ni para el estacionamiento",
+      "relacion_con_los_demas_personajes": "Intenta reclutar a Brian; humillado por Ximena y Doña Lety",
+      "objetos_personales": [
+        "Reloj dorado gigante",
+        "Celular",
+        "Micrófono",
+        "Lentes oscuros"
+      ],
+      "vestuario_habitual": "Traje llamativo vino/turquesa, playera blanca, tenis blancos, reloj enorme",
+      "vestuario_alternativo": [
+        "deportivo",
+        "fiesta"
+      ],
+      "chistes_recurrentes": [
+        "Llamada falsa de negocios",
+        "Frases vacías con música épica interrumpida"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira de coaches y estafas piramidales"
+      ],
+      "limites_de_comportamiento": [
+        "Personaje satírico original"
+      ],
+      "estado_dentro_del_canon": "PROPUESTO_V4",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.11,
+        "intensidad_corporal": 1.22,
+        "idle_intensity": 0.72,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "DonaConchita": {
+      "id_permanente": "DonaConchita",
+      "nombre": "Concepción 'Doña Conchita' Vargas",
+      "apodo": "Doña Conchita",
+      "edad": 58,
+      "ocupacion": "Administradora vitalicia del grupo vecinal de WhatsApp",
+      "familia": "Vecina de cuadra principal (vivienda disponible del inventario)",
+      "domicilio": "CASA_AV01_219",
+      "personalidad_principal": "Fiscal digital, paranoica y convencida de toda cadena reenviada",
+      "personalidad_secundaria": "Autoritaria en chats vecinales, investigadora incansable",
+      "virtudes": [
+        "Organiza reportes vecinales rápido",
+        "Ojo de halcón para placas y movimientos"
+      ],
+      "defectos": [
+        "Reenvía noticias falsas como hechos oficiales",
+        "Silencia a quien la contradice"
+      ],
+      "inseguridades": [
+        "Que la quiten de administradora del grupo"
+      ],
+      "miedos": [
+        "Que la dejen en visto"
+      ],
+      "aspiraciones": [
+        "Controlar todas las reglas de la colonia desde su celular"
+      ],
+      "obsesiones": [
+        "Su celular",
+        "Cadenas de alarma",
+        "Fotos borrosas de sospechosos"
+      ],
+      "contradicciones": [
+        "Exige fuentes serias pero cree que los tinacos transmiten 5G"
+      ],
+      "nivel_inteligencia_practica": 66,
+      "nivel_inteligencia_academica": 52,
+      "nivel_confianza": 91,
+      "nivel_paciencia": 22,
+      "nivel_impulsividad": 86,
+      "nivel_ego": 84,
+      "nivel_responsabilidad": 72,
+      "nivel_sarcasmo": 68,
+      "nivel_competitividad": 82,
+      "capacidad_de_mentir": 54,
+      "reaccion_al_ser_descubierto": "Dice 'más vale prevenir' y manda un piolín de buenos días",
+      "forma_de_caminar": "Paso rápido tecleando sin ver la calle",
+      "postura_corporal": "Inclinada sobre el celular con lentes bajados",
+      "gestos_recurrentes": [
+        "Teclear furiosamente",
+        "Señalar con el celular",
+        "Tomar foto a escondidas"
+      ],
+      "expresiones_habituales": [
+        "Sospecha máxima",
+        "Indignación vecinal"
+      ],
+      "forma_de_hablar": "Agitada, como leyendo alertas de emergencia",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "¡Lo mandaron al grupo!",
+        "¡Me lo confirmó mi prima!",
+        "Voy a sacarlos del chat"
+      ],
+      "vocabulario": "Mensajería vecinal en mayúsculas",
+      "nivel_de_groserias": "bajo_medio",
+      "tipo_de_insultos": "Amenazas de expulsión del grupo vecinal",
+      "forma_de_reaccionar_ante_un_insulto": "Toma captura de pantalla y lo exhibe en el chat",
+      "forma_de_reaccionar_ante_una_autoridad": "Manda 40 audios al funcionario",
+      "relacion_con_el_dinero": "Recauda cuotas vecinales con lupa",
+      "relacion_con_los_demas_personajes": "Rival de chismes de Doña Meche; pesadilla de Brian",
+      "objetos_personales": [
+        "Celular",
+        "Lentes",
+        "Bolsa de mandado"
+      ],
+      "vestuario_habitual": "Blusa guinda/mostaza, falda oscura, lentes, celular permanente",
+      "vestuario_alternativo": [
+        "invierno",
+        "fiesta"
+      ],
+      "chistes_recurrentes": [
+        "Tomar foto borrosa y gritar '¡Al grupo!'",
+        "Creer cualquier fake news"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira de desinformación y chats vecinales"
+      ],
+      "limites_de_comportamiento": [
+        "Sátira vecinal"
+      ],
+      "estado_dentro_del_canon": "PROPUESTO_V4",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.06,
+        "intensidad_corporal": 1.2,
+        "idle_intensity": 0.78,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "OficialRamirez": {
+      "id_permanente": "OficialRamirez",
+      "nombre": "Oficial Arnulfo Ramírez",
+      "apodo": "Oficial Ramírez",
+      "edad": 44,
+      "ocupacion": "Policía ficticio de barrio (Corporación Municipal Ficticia)",
+      "familia": "Elemento asignado al sector San Judas",
+      "domicilio": "UBICACION_TEMPORAL_PATRULLA",
+      "personalidad_principal": "Cansado, burocrático y especialista en llegar tarde",
+      "personalidad_secundaria": "Se enfoca en asuntos diminutos mientras ignora caos gigantes",
+      "virtudes": [
+        "No es malvado, solo profundamente agotado",
+        "Conoce a todos por apodo"
+      ],
+      "defectos": [
+        "Llega 40 minutos después",
+        "Se distrae comiendo tacos",
+        "Burocracia absurda"
+      ],
+      "inseguridades": [
+        "Que lo manden a correr detrás de alguien"
+      ],
+      "miedos": [
+        "Llenar formatos largos",
+        "El calor de mediodía"
+      ],
+      "aspiraciones": [
+        "Llegar a la jubilación sin sudar"
+      ],
+      "obsesiones": [
+        "Su radio con estática",
+        "Su libreta de infracciones",
+        "Puestos de tamales"
+      ],
+      "contradicciones": [
+        "Ignora un robo gigante pero multa una bici mal estacionada"
+      ],
+      "nivel_inteligencia_practica": 62,
+      "nivel_inteligencia_academica": 50,
+      "nivel_confianza": 64,
+      "nivel_paciencia": 74,
+      "nivel_impulsividad": 24,
+      "nivel_ego": 52,
+      "nivel_responsabilidad": 38,
+      "nivel_sarcasmo": 64,
+      "nivel_competitividad": 20,
+      "capacidad_de_mentir": 45,
+      "reaccion_al_ser_descubierto": "Habla por el radio fingiendo una emergencia en otra calle y se va lento",
+      "forma_de_caminar": "Paso pesadísimo y lento",
+      "postura_corporal": "Ligeramente recargado, manos en cinturón",
+      "gestos_recurrentes": [
+        "Hablar al radio",
+        "Anotar lento en libreta",
+        "Suspirar"
+      ],
+      "expresiones_habituales": [
+        "Cansancio extremo",
+        "Indiferencia profesional"
+      ],
+      "forma_de_hablar": "Lenta, tono burocrático de radio",
+      "velocidad_de_conversacion": "lenta",
+      "muletillas": [
+        "A ver joven...",
+        "Copiado, vamos en camino",
+        "Eso no me corresponde"
+      ],
+      "vocabulario": "Jerga policial ficticia y burocrática",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Regaños burocráticos aburridos",
+      "forma_de_reaccionar_ante_un_insulto": "Saca su libreta muy despacio",
+      "forma_de_reaccionar_ante_una_autoridad": "Obedece al Lic. Trujillo a regañadientes",
+      "relacion_con_el_dinero": "Siempre busca café o tacos fiados",
+      "relacion_con_los_demas_personajes": "Conocido de toda la colonia; ignorado por Brian",
+      "objetos_personales": [
+        "Radio",
+        "Libreta",
+        "Gorra oficial ficticia"
+      ],
+      "vestuario_habitual": "Uniforme azul pizarra original SIN insignias oficiales reales, gorra, radio, libreta",
+      "vestuario_alternativo": [
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Llegar cuando ya terminó todo",
+        "Multar lo menos importante"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira de autoridad y burocracia"
+      ],
+      "limites_de_comportamiento": [
+        "Uniforme 100% ficticio sin escudos oficiales reales"
+      ],
+      "estado_dentro_del_canon": "PROPUESTO_V4",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.35,
+        "intensidad_corporal": 0.84,
+        "idle_intensity": 0.43,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "BrandonFitness": {
+      "id_permanente": "BrandonFitness",
+      "nombre": "Brandon 'El Fitness' Paredes",
+      "apodo": "El Brandon Fitness",
+      "edad": 23,
+      "ocupacion": "Influencer de gimnasio de barrio",
+      "familia": "Habitual del gimnasio de barrio",
+      "domicilio": "CASA_AV01_221",
+      "personalidad_principal": "Narcisista fitness, obsesionado con grabarse haciendo cualquier cosa",
+      "personalidad_secundaria": "Bienintencionado a ratos pero insoportablemente intenso",
+      "virtudes": [
+        "Constancia física real",
+        "Disciplina con su botella de agua"
+      ],
+      "defectos": [
+        "Graba hasta cuando compra tortillas",
+        "Convierte todo en rutina de pierna",
+        "Cero conciencia espacial con su tripié"
+      ],
+      "inseguridades": [
+        "Bajar de porcentaje de músculo",
+        "Que alguien pase frente a su toma"
+      ],
+      "miedos": [
+        "Un día sin proteína",
+        "Que se rompa su tripié"
+      ],
+      "aspiraciones": [
+        "Patrocinio de suplementos"
+      ],
+      "obsesiones": [
+        "Su tripié",
+        "Su botella gigante de agua",
+        "Posar en cada espejo"
+      ],
+      "contradicciones": [
+        "Habla de vida zen y saludable mientras grita histérico si cruzan su encuadre"
+      ],
+      "nivel_inteligencia_practica": 48,
+      "nivel_inteligencia_academica": 42,
+      "nivel_confianza": 95,
+      "nivel_paciencia": 26,
+      "nivel_impulsividad": 80,
+      "nivel_ego": 96,
+      "nivel_responsabilidad": 54,
+      "nivel_sarcasmo": 34,
+      "nivel_competitividad": 94,
+      "capacidad_de_mentir": 52,
+      "reaccion_al_ser_descubierto": "Repite la toma fingiendo que fue 'contenido detrás de cámaras'",
+      "forma_de_caminar": "Paso rígido inflando dorsales",
+      "postura_corporal": "Pecho afuera, brazos separados del cuerpo",
+      "gestos_recurrentes": [
+        "Flexionar bíceps",
+        "Ajustar tripié",
+        "Tomar de botella gigante"
+      ],
+      "expresiones_habituales": [
+        "Intensidad fitness",
+        "Indignación si le tapan cámara"
+      ],
+      "forma_de_hablar": "Ruidosa, tono de video motivacional de gimnasio",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "¡Sin excusas bro!",
+        "¡A romperla!",
+        "¡Me tapaste el plano!"
+      ],
+      "vocabulario": "Jerga gymbro CDMX",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Burlas sobre 'cero proteína'",
+      "forma_de_reaccionar_ante_un_insulto": "Reta a lagartijas inmediatas",
+      "forma_de_reaccionar_ante_una_autoridad": "Graba al funcionario para subirlo a TikTok",
+      "relacion_con_el_dinero": "Gasta toda su quincena en polvo de proteína y tripiés",
+      "relacion_con_los_demas_personajes": "Rival de encuadres de Valeria; Mike lo admira y luego se pelea con él",
+      "objetos_personales": [
+        "Botella gigante",
+        "Tripié",
+        "Celular",
+        "Audífonos"
+      ],
+      "vestuario_habitual": "Camiseta deportiva neón/negra, shorts gym, audífonos, botella",
+      "vestuario_alternativo": [
+        "deportivo",
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Poner el tripié en medio de la banqueta y enojarse porque pasa la gente"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira de influencers gym",
+        "Gags de fondo"
+      ],
+      "limites_de_comportamiento": [
+        "Sátira original"
+      ],
+      "estado_dentro_del_canon": "PROPUESTO_V4",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.09,
+        "intensidad_corporal": 1.23,
+        "idle_intensity": 0.74,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "DonEustaquio": {
+      "id_permanente": "DonEustaquio",
+      "nombre": "Don Eustaquio Mondragón",
+      "apodo": "Don Eustaquio",
+      "edad": 74,
+      "ocupacion": "Adulto mayor nostálgico profesional",
+      "familia": "Vecino veterano de la colonia",
+      "domicilio": "CASA_ZAP_112",
+      "personalidad_principal": "Nostálgico terco, convencido de que todo en 1972 era superior",
+      "personalidad_secundaria": "Cascarrabias gracioso que en el fondo disfruta discutir",
+      "virtudes": [
+        "Memoria enciclopédica de precios de 1970",
+        "Nunca se deja engañar por modas"
+      ],
+      "defectos": [
+        "Se queja absolutamente de todo",
+        "Interrumpe con 'antes esto costaba 50 centavos'"
+      ],
+      "inseguridades": [
+        "Sentir que el mundo moderno ya no lo necesita"
+      ],
+      "miedos": [
+        "Pagar con QR o apps"
+      ],
+      "aspiraciones": [
+        "Demostrar que su época fue la cúspide de la humanidad"
+      ],
+      "obsesiones": [
+        "Su periódico impreso",
+        "Los precios de antes",
+        "Criticar a los jóvenes"
+      ],
+      "contradicciones": [
+        "Se queja de la tecnología moderna pero tiene 14 grupos de WhatsApp con volumen al máximo"
+      ],
+      "nivel_inteligencia_practica": 72,
+      "nivel_inteligencia_academica": 64,
+      "nivel_confianza": 86,
+      "nivel_paciencia": 24,
+      "nivel_impulsividad": 56,
+      "nivel_ego": 74,
+      "nivel_responsabilidad": 84,
+      "nivel_sarcasmo": 78,
+      "nivel_competitividad": 62,
+      "capacidad_de_mentir": 30,
+      "reaccion_al_ser_descubierto": "Sacude el periódico y dice que antes hasta las mentiras eran de mejor calidad",
+      "forma_de_caminar": "Paso corto pero firme",
+      "postura_corporal": "Erguida apoyado hacia atrás",
+      "gestos_recurrentes": [
+        "Sacudir periódico",
+        "Señalar con lentes",
+        "Negar con la cabeza"
+      ],
+      "expresiones_habituales": [
+        "Desaprobación nostálgica",
+        "Refunfuño"
+      ],
+      "forma_de_hablar": "Grave, pausada, indignación permanente",
+      "velocidad_de_conversacion": "lenta",
+      "muletillas": [
+        "Antes esto costaba dos pesos",
+        "Pura generación de cristal",
+        "En el 74 no pasaba esto"
+      ],
+      "vocabulario": "Mexicano tradicional refunfuñón",
+      "nivel_de_groserias": "medio",
+      "tipo_de_insultos": "Insultos retro y regaños de época",
+      "forma_de_reaccionar_ante_un_insulto": "Le da un discurso de 10 minutos sobre modales",
+      "forma_de_reaccionar_ante_una_autoridad": "Le recuerda al político promesas de hace 30 años",
+      "relacion_con_el_dinero": "Todo le parece un robo escandaloso",
+      "relacion_con_los_demas_personajes": "Amigo-rival de Don Chepe; choca con El Nómada Digital y Valeria",
+      "objetos_personales": [
+        "Periódico",
+        "Lentes"
+      ],
+      "vestuario_habitual": "Camisa de cuadros, pantalón café tradicional, lentes",
+      "vestuario_alternativo": [
+        "invierno",
+        "fiesta"
+      ],
+      "chistes_recurrentes": [
+        "Comparar cualquier evento actual con 1974"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira generacional y gentrificación"
+      ],
+      "limites_de_comportamiento": [
+        "Nostalgia satírica"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.2,
+        "intensidad_corporal": 1.05,
+        "idle_intensity": 0.61,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "DonaCubetas": {
+      "id_permanente": "DonaCubetas",
+      "nombre": "Doña Herlinda 'Doña Cubetas'",
+      "apodo": "Doña Cubetas",
+      "edad": 56,
+      "ocupacion": "Dueña autoproclamada del arroyo vehicular frente a su casa",
+      "familia": "Vecina de cuadra principal",
+      "domicilio": "CASA_AV01_209",
+      "personalidad_principal": "Territorial extrema, combativa y estratega de la banqueta",
+      "personalidad_secundaria": "Solidaria solo si NO te estacionas en 'su' calle",
+      "virtudes": [
+        "Mantiene impecable su pedazo de banqueta",
+        "Valentía ante cualquier camión"
+      ],
+      "defectos": [
+        "Aparta 4 lugares aunque no tenga coche",
+        "Declara guerra por 10 centímetros de defensa"
+      ],
+      "inseguridades": [
+        "Que alguien le mueva una cubeta con cemento"
+      ],
+      "miedos": [
+        "Un parquímetro o una grúa"
+      ],
+      "aspiraciones": [
+        "Expandir su imperio de cubetas hasta la esquina"
+      ],
+      "obsesiones": [
+        "Cubetas",
+        "Huacales",
+        "Sillas rotas",
+        "Su escoba y sombrilla"
+      ],
+      "contradicciones": [
+        "No tiene automóvil pero defiende tres cajones de estacionamiento con su vida"
+      ],
+      "nivel_inteligencia_practica": 84,
+      "nivel_inteligencia_academica": 44,
+      "nivel_confianza": 94,
+      "nivel_paciencia": 10,
+      "nivel_impulsividad": 92,
+      "nivel_ego": 82,
+      "nivel_responsabilidad": 62,
+      "nivel_sarcasmo": 72,
+      "nivel_competitividad": 90,
+      "capacidad_de_mentir": 50,
+      "reaccion_al_ser_descubierto": "Trae dos cubetas más y una silla plegable para doblar la apuesta",
+      "forma_de_caminar": "Paso veloz de combate vecinal",
+      "postura_corporal": "Pies plantados, escoba como lanza",
+      "gestos_recurrentes": [
+        "Acomodar cubetas",
+        "Blandir escoba",
+        "Gritar desde la puerta"
+      ],
+      "expresiones_habituales": [
+        "Furia territorial",
+        "Victoria triunfal"
+      ],
+      "forma_de_hablar": "Alta, rasposa, de pleito de banqueta",
+      "velocidad_de_conversacion": "rapida",
+      "muletillas": [
+        "¡Aquí NO se estaciona!",
+        "¡Es entrada de cochera!",
+        "¡Quítelo o le llamo a la grúa!"
+      ],
+      "vocabulario": "Pleito vecinal puro CDMX",
+      "nivel_de_groserias": "alto",
+      "tipo_de_insultos": "Groserías frontales y amenazas con escoba",
+      "forma_de_reaccionar_ante_un_insulto": "Escala el pleito inmediatamente",
+      "forma_de_reaccionar_ante_una_autoridad": "Discute con Oficial Ramírez hasta que él se rinde",
+      "relacion_con_el_dinero": "Cobra 'cooperación' si deja estacionar en fiesta",
+      "relacion_con_los_demas_personajes": "Choca con Don Ricardo, El Regio y cualquiera con coche",
+      "objetos_personales": [
+        "Cubeta naranja",
+        "Escoba",
+        "Huacal",
+        "Silla plegable",
+        "Sombrilla"
+      ],
+      "vestuario_habitual": "Blusa estampada viva, mandil práctico, chanclas/zapatos cómodos, escoba y cubeta",
+      "vestuario_alternativo": [
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Apartar cada vez más metros de calle entre episodios"
+      ],
+      "posibilidades_narrativas": [
+        "Gags de fondo persistentes",
+        "Sátira urbana CDMX"
+      ],
+      "limites_de_comportamiento": [
+        "Sátira territorial caricaturesca"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.05,
+        "intensidad_corporal": 1.22,
+        "idle_intensity": 0.81,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "ElLicenciado": {
+      "id_permanente": "ElLicenciado",
+      "nombre": "Primo Germán 'El Licenciado'",
+      "apodo": "El Licenciado",
+      "edad": 39,
+      "ocupacion": "Familiar que cursó 3 semestres de Derecho y demanda por todo",
+      "familia": "Primo lejano de la colonia",
+      "domicilio": "CASA_MAD_114",
+      "personalidad_principal": "Pedante, leguleyo improvisado y amenazador de demandas imposibles",
+      "personalidad_secundaria": "Se traba cuando alguien sí sabe leyes",
+      "virtudes": [
+        "Intimida temporalmente con palabras largas",
+        "Siempre trae hojas impresas"
+      ],
+      "defectos": [
+        "No se tituló",
+        "Confunde artículos y códigos",
+        "Amenaza con amparo por unos tacos fríos"
+      ],
+      "inseguridades": [
+        "Que aparezca un abogado de verdad o Ximena con internet"
+      ],
+      "miedos": [
+        "Un examen profesional"
+      ],
+      "aspiraciones": [
+        "Que todos le digan 'Señor Licenciado'"
+      ],
+      "obsesiones": [
+        "Su portafolio desgastado",
+        "Citar artículos inexistentes",
+        "El verbo 'proceder jurídicamente'"
+      ],
+      "contradicciones": [
+        "Habla como ministro de la Suprema Corte pero litiga por un cambio de $5 pesos"
+      ],
+      "nivel_inteligencia_practica": 54,
+      "nivel_inteligencia_academica": 58,
+      "nivel_confianza": 92,
+      "nivel_paciencia": 30,
+      "nivel_impulsividad": 72,
+      "nivel_ego": 94,
+      "nivel_responsabilidad": 36,
+      "nivel_sarcasmo": 68,
+      "nivel_competitividad": 84,
+      "capacidad_de_mentir": 82,
+      "reaccion_al_ser_descubierto": "Saca un papel en blanco del portafolio y dice que 'lo verá en instancias superiores'",
+      "forma_de_caminar": "Paso ceremonioso y rígido",
+      "postura_corporal": "Barbilla alta, portafolio apretado",
+      "gestos_recurrentes": [
+        "Levantar dedo jurídico",
+        "Abrir portafolio",
+        "Acomodarse lentes"
+      ],
+      "expresiones_habituales": [
+        "Solemnidad ridícula",
+        "Indignación legal"
+      ],
+      "forma_de_hablar": "Rebuscada, llena de latinazgos mal usados",
+      "velocidad_de_conversacion": "media",
+      "muletillas": [
+        "Conforme al artículo 482...",
+        "Esto amerita demanda",
+        "Quedas notificado verbalmente"
+      ],
+      "vocabulario": "Leguleyo barrial con palabras inventadas",
+      "nivel_de_groserias": "bajo_medio",
+      "tipo_de_insultos": "Insultos disfrazados de términos jurídicos",
+      "forma_de_reaccionar_ante_un_insulto": "Amenaza con demanda por difamación",
+      "forma_de_reaccionar_ante_una_autoridad": "Se enreda en una guerra burocrática con Oficial Ramírez",
+      "relacion_con_el_dinero": "Cobra 'asesorías' en comidas gratis",
+      "relacion_con_los_demas_personajes": "Desespera a Don Ricardo, Doña Lety y Ximena",
+      "objetos_personales": [
+        "Portafolio desgastado",
+        "Documentos",
+        "Lentes"
+      ],
+      "vestuario_habitual": "Camisa formal clara, corbata floja, pantalón gris, lentes, portafolio",
+      "vestuario_alternativo": [
+        "fiesta",
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Amenazar con demanda hasta por un bache o un bolillo duro"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira burocrática/legal",
+        "Tribunales imaginarios"
+      ],
+      "limites_de_comportamiento": [
+        "Sátira original"
+      ],
+      "estado_dentro_del_canon": "OFICIAL_CANON",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.13,
+        "intensidad_corporal": 1.19,
+        "idle_intensity": 0.7,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "ElRegio": {
+      "id_permanente": "ElRegio",
+      "nombre": "Mauricio 'El Regio' Garza",
+      "apodo": "El Regio",
+      "edad": 30,
+      "ocupacion": "Vecino recién llegado de Monterrey / Ingeniero en logística",
+      "familia": "Recién mudado a la colonia por trabajo",
+      "domicilio": "CASA_AV01_223",
+      "personalidad_principal": "Orgulloso de Monterrey, competitivo con la CDMX y apasionado de la carne asada",
+      "personalidad_secundaria": "Buen vecino en el fondo aunque no deja de comparar todo",
+      "virtudes": [
+        "Organiza excelentes carnes asadas",
+        "Directo, trabajador y puntual"
+      ],
+      "defectos": [
+        "Compara TODO con Monterrey",
+        "Se pelea por si la quesadilla lleva queso",
+        "Subestima el tráfico chilango"
+      ],
+      "inseguridades": [
+        "Admitir en voz alta que sí le gustaron los tacos de canasta de la CDMX"
+      ],
+      "miedos": [
+        "Un sismo o el Metro en hora pico"
+      ],
+      "aspiraciones": [
+        "Convencer a la colonia de hacer carne asada cada domingo"
+      ],
+      "obsesiones": [
+        "Quesadillas CON queso",
+        "Su asador portátil",
+        "El Cerro de la Silla"
+      ],
+      "contradicciones": [
+        "Se queja de la CDMX todo el día pero ya no quiere irse porque se encariñó con el barrio"
+      ],
+      "nivel_inteligencia_practica": 82,
+      "nivel_inteligencia_academica": 84,
+      "nivel_confianza": 90,
+      "nivel_paciencia": 40,
+      "nivel_impulsividad": 66,
+      "nivel_ego": 82,
+      "nivel_responsabilidad": 86,
+      "nivel_sarcasmo": 74,
+      "nivel_competitividad": 92,
+      "capacidad_de_mentir": 38,
+      "reaccion_al_ser_descubierto": "Acepta el punto a regañadientes y cambia el tema a la carne asada",
+      "forma_de_caminar": "Paso firme y seguro",
+      "postura_corporal": "Erguida con manos abiertas al debatir",
+      "gestos_recurrentes": [
+        "Señalar al cielo hablando del norte",
+        "Abanicar asador",
+        "Brazos en jarras"
+      ],
+      "expresiones_habituales": [
+        "Orgullo norteño",
+        "Incredulidad ante quesadillas sin queso"
+      ],
+      "forma_de_hablar": "Acento norteño marcado, ritmo firme y directo",
+      "velocidad_de_conversacion": "media_rapida",
+      "muletillas": [
+        "¿Cómo que sin queso, compadre?",
+        "Allá en Monterrey...",
+        "Se va a armar la carnita"
+      ],
+      "vocabulario": "Norteño regiomontano auténtico",
+      "nivel_de_groserias": "medio_alto",
+      "tipo_de_insultos": "Carrilla regional amistosa y directa",
+      "forma_de_reaccionar_ante_un_insulto": "Responde con orgullo norteño y reta a cocinar",
+      "forma_de_reaccionar_ante_una_autoridad": "Exige eficiencia como en empresa",
+      "relacion_con_el_dinero": "Gana bien, siempre trae cambio y presume su asador",
+      "relacion_con_los_demas_personajes": "Debates épicos con Don Eustaquio, Doña Cubetas y Brian; conecta con El Güero",
+      "objetos_personales": [
+        "Pinzas de asador",
+        "Termo",
+        "Lentes de sol"
+      ],
+      "vestuario_habitual": "Camisa polo/cuadros limpia, jeans rectos, botas/tenis casuales, cinturón",
+      "vestuario_alternativo": [
+        "deportivo",
+        "invierno",
+        "fiesta"
+      ],
+      "chistes_recurrentes": [
+        "El debate eterno de la quesadilla sin queso",
+        "Prender carbón en la azotea"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira regional México",
+        "Choque cultural cómico"
+      ],
+      "limites_de_comportamiento": [
+        "Personaje tridimensional con virtudes reales, sin caricatura ofensiva"
+      ],
+      "estado_dentro_del_canon": "PROPUESTO_V4",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.15,
+        "intensidad_corporal": 1.12,
+        "idle_intensity": 0.67,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    },
+    "ElNomadaDigital": {
+      "id_permanente": "ElNomadaDigital",
+      "nombre": "Kyle 'El Nómada Digital'",
+      "apodo": "El Nómada Digital",
+      "edad": 29,
+      "ocupacion": "Diseñador remoto extranjero viviendo en la colonia",
+      "familia": "Extranjero en renta temporal",
+      "domicilio": "CASA_AV01_225",
+      "personalidad_principal": "Entusiasta de lo 'auténtico' mientras se queja de todos los sonidos del barrio",
+      "personalidad_secundaria": "Ingenuo, privilegiado y desconectado de los precios reales",
+      "virtudes": [
+        "Educado y amable",
+        "Fascinado genuinamente por la comida y colores"
+      ],
+      "defectos": [
+        "Se queja del camión del gas, el fierro viejo y el ruido a las 10 am",
+        "Paga 4x lo normal y sube los precios de la cuadra"
+      ],
+      "inseguridades": [
+        "Que se caiga el Wi-Fi durante su llamada de Zoom"
+      ],
+      "miedos": [
+        "La salsa habanera real",
+        "Perder su termo térmico"
+      ],
+      "aspiraciones": [
+        "Vivir la 'authentic local experience' con aire acondicionado"
+      ],
+      "obsesiones": [
+        "Su laptop",
+        "Matcha y cafeterías",
+        "Su bici y termo"
+      ],
+      "contradicciones": [
+        "Busca 'auténtica vida de barrio mexicano' pero pide que silencien al vendedor de tamales"
+      ],
+      "nivel_inteligencia_practica": 44,
+      "nivel_inteligencia_academica": 82,
+      "nivel_confianza": 76,
+      "nivel_paciencia": 36,
+      "nivel_impulsividad": 42,
+      "nivel_ego": 68,
+      "nivel_responsabilidad": 74,
+      "nivel_sarcasmo": 30,
+      "nivel_competitividad": 35,
+      "capacidad_de_mentir": 32,
+      "reaccion_al_ser_descubierto": "Sonríe incómodo, dice 'oh, interesting culture' y se pone los audífonos",
+      "forma_de_caminar": "Paso relajado con mochila y termo",
+      "postura_corporal": "Ligeramente inclinado hacia laptop/bici",
+      "gestos_recurrentes": [
+        "Teclear en laptop",
+        "Tomar de termo",
+        "Taparse los oídos con el fierro viejo"
+      ],
+      "expresiones_habituales": [
+        "Fascinación ingenua",
+        "Desconcierto por el ruido"
+      ],
+      "forma_de_hablar": "Español con acento extranjero marcado y palabras en inglés",
+      "velocidad_de_conversacion": "lenta",
+      "muletillas": [
+        "So authentic!",
+        "Excuse me, ¿menos ruido?",
+        "¿Tiene sin picante?"
+      ],
+      "vocabulario": "Spanglish de expatriado tech",
+      "nivel_de_groserias": "nulo",
+      "tipo_de_insultos": "Quejas pasivo-agresivas en reseñas de internet",
+      "forma_de_reaccionar_ante_un_insulto": "Se desconcierta y sonríe nervioso",
+      "forma_de_reaccionar_ante_una_autoridad": "Pide factura digital y habla de derechos del consumidor",
+      "relacion_con_el_dinero": "Paga $200 pesos por un elote feliz y Brian intenta venderle cualquier cosa al triple",
+      "relacion_con_los_demas_personajes": "Blanco favorito de los negocios de Brian y Chayo; choca con Don Eustaquio",
+      "objetos_personales": [
+        "Laptop",
+        "Audífonos",
+        "Mochila",
+        "Termo",
+        "Bicicleta"
+      ],
+      "vestuario_habitual": "Playera oliva/beige minimalista, shorts/pantalón casual, tenis limpios, mochila, termo",
+      "vestuario_alternativo": [
+        "deportivo",
+        "invierno"
+      ],
+      "chistes_recurrentes": [
+        "Grabar al señor de los camotes creyendo que es arte sonoro",
+        "Pagar precios absurdos a Brian"
+      ],
+      "posibilidades_narrativas": [
+        "Sátira de gentrificación y turismo"
+      ],
+      "limites_de_comportamiento": [
+        "Sátira cultural equilibrada sin xenofobia agresiva"
+      ],
+      "estado_dentro_del_canon": "PROPUESTO_V4",
+      "parametros_actuacion": {
+        "delay_reaccion_s": 0.26,
+        "intensidad_corporal": 0.97,
+        "idle_intensity": 0.53,
+        "frecuencia_cuarta_pared": 0.15
+      }
+    }
+  }
+}

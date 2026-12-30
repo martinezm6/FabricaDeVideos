@@ -1,0 +1,231 @@
+{
+  "version": "4.0",
+  "descripcion": "Registro dinámico de relaciones, rivalidades, deudas, secretos y conflictos de Colonia San Judas del Sur.",
+  "relaciones": [
+    {
+      "id": "REL_001",
+      "a": "ElBrian",
+      "b": "ElKevin",
+      "tipo": "amistad",
+      "intensidad": 92,
+      "dinamica": "Dupla principal: Brian propone locuras, Kevin las desarma con sarcasmo pero igual lo acompaña.",
+      "deuda_mxn": 0,
+      "estado": "activa"
+    },
+    {
+      "id": "REL_002",
+      "a": "ElBrian",
+      "b": "Ximena",
+      "tipo": "conflicto_familiar",
+      "intensidad": 85,
+      "dinamica": "Hermanos: Ximena registra todas las mentiras de Brian en su libreta naranja y lo delata con evidencia.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_003",
+      "a": "ElBrian",
+      "b": "Mama",
+      "tipo": "conflicto_familiar",
+      "intensidad": 90,
+      "dinamica": "Autoridad absoluta: Brian cambia de gallito a angelito en 0.2s ante Doña Rosaura.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_004",
+      "a": "ElBrian",
+      "b": "DonaLety",
+      "tipo": "deuda",
+      "intensidad": 88,
+      "dinamica": "Doña Lety nunca le fía a Brian; le lee las intenciones en 0.3s.",
+      "deuda_mxn": 47.5,
+      "estado": "activa"
+    },
+    {
+      "id": "REL_005",
+      "a": "ElBrian",
+      "b": "ElMike",
+      "tipo": "rivalidad",
+      "intensidad": 80,
+      "dinamica": "Competencia de ego y fútbol callejero; Mike nunca acepta perder.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_006",
+      "a": "ElBrian",
+      "b": "LaChayo",
+      "tipo": "rivalidad",
+      "intensidad": 76,
+      "dinamica": "Choque de emprendimientos turbios: Chayo siempre se queda la caja.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_007",
+      "a": "ElBrian",
+      "b": "ElNomadaDigital",
+      "tipo": "negocio",
+      "intensidad": 72,
+      "dinamica": "Brian intenta venderle 'experiencias auténticas' al triple de precio.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_008",
+      "a": "LaValeria",
+      "b": "LaYuli",
+      "tipo": "rivalidad",
+      "intensidad": 74,
+      "dinamica": "Fresa de barrio vs autenticidad Y2K; Yuli desmonta las poses de Valeria.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_009",
+      "a": "LaValeria",
+      "b": "BrandonFitness",
+      "tipo": "rivalidad",
+      "intensidad": 70,
+      "dinamica": "Pelea constante por quién graba en la banqueta con mejor luz.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_010",
+      "a": "DonaMeche",
+      "b": "DonaConchita",
+      "tipo": "rivalidad",
+      "intensidad": 84,
+      "dinamica": "Guerra de exclusivas: chisme presencial tradicional vs grupo de WhatsApp.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_011",
+      "a": "DonEustaquio",
+      "b": "ElNomadaDigital",
+      "tipo": "enemistad",
+      "intensidad": 78,
+      "dinamica": "Choque frontal entre nostalgia de 1974 y gentrificación con matcha.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_012",
+      "a": "DonaCubetas",
+      "b": "DonRicardo",
+      "tipo": "enemistad",
+      "intensidad": 86,
+      "dinamica": "Guerra eterna por estacionar la motoneta/transporte frente a las cubetas.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_013",
+      "a": "DonaCubetas",
+      "b": "ElRegio",
+      "tipo": "rivalidad",
+      "intensidad": 72,
+      "dinamica": "Conflicto de banqueta + debate sobre reglas de estacionamiento.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_014",
+      "a": "ElRegio",
+      "b": "DonEustaquio",
+      "tipo": "rivalidad",
+      "intensidad": 75,
+      "dinamica": "Debate interminable CDMX vs Monterrey (quesadillas con o sin queso).",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_015",
+      "a": "ElGuero",
+      "b": "TioRafa",
+      "tipo": "amistad",
+      "intensidad": 82,
+      "dinamica": "Tío Rafa repara lo que el Güero desarma siguiendo tutoriales.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_016",
+      "a": "LicTrujillo",
+      "b": "DonBeto",
+      "tipo": "enemistad",
+      "intensidad": 80,
+      "dinamica": "Don Beto recuerda todas las promesas incumplidas del Lic. Trujillo desde hace 20 años.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_017",
+      "a": "ElMaster",
+      "b": "Ximena",
+      "tipo": "rivalidad",
+      "intensidad": 78,
+      "dinamica": "Ximena destruye las gráficas falsas del Máster con aritmética de 2° de primaria.",
+      "estado": "activa"
+    },
+    {
+      "id": "REL_018",
+      "a": "ElLicenciado",
+      "b": "OficialRamirez",
+      "tipo": "rivalidad",
+      "intensidad": 68,
+      "dinamica": "Duelo de burocracia lenta y artículos inventados que nunca llega a nada.",
+      "estado": "activa"
+    }
+  ],
+  "deudas_activas": [
+    {
+      "deudor": "ElBrian",
+      "acreedor": "DonaLety",
+      "monto_mxn": 47.5,
+      "motivo": "Refrescos y papitas acumuladas",
+      "episodio": "canon_inicial"
+    },
+    {
+      "deudor": "ElBrian",
+      "acreedor": "ElKevin",
+      "monto_mxn": 20.0,
+      "motivo": "Apuesta perdida de la gorra",
+      "episodio": "canon_inicial"
+    }
+  ],
+  "secretos_y_mentiras": [
+    {
+      "personaje": "ElMaster",
+      "secreto": "Su reloj gigante es de $150 en Tepito y vive en un cuarto rentado.",
+      "conocido_por": [
+        "Ximena"
+      ]
+    },
+    {
+      "personaje": "LaValeria",
+      "secreto": "Come tacos de canasta en secreto cuando apaga el en vivo.",
+      "conocido_por": [
+        "ElBrian",
+        "LaYuli"
+      ]
+    },
+    {
+      "personaje": "DonaCubetas",
+      "secreto": "No tiene automóvil propio desde 2018.",
+      "conocido_por": [
+        "DonRicardo",
+        "DonaMeche"
+      ]
+    }
+  ],
+  "objetos_prestados_o_perdidos": [],
+  "castigos_y_reganos": [],
+  "chistes_recurrentes": [
+    {
+      "id": "GAG_BACHE",
+      "descripcion": "El bache de Av. Principal crece un poco en cada episodio a pesar de haber sido 'inaugurado'."
+    },
+    {
+      "id": "GAG_CUBETAS",
+      "descripcion": "Doña Cubetas agrega una cubeta más cada episodio."
+    },
+    {
+      "id": "GAG_RETIRO_MIKE",
+      "descripcion": "El Mike anuncia su retiro definitivo del fútbol cada vez que pierde."
+    },
+    {
+      "id": "GAG_LIBRETA_XIMENA",
+      "descripcion": "Ximena apunta contradicciones en su libreta naranja."
+    }
+  ]
+}

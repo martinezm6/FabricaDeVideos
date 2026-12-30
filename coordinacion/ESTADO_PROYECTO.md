@@ -1,0 +1,42 @@
+# El Brian · Relevo operativo
+## Corte vigente · 2026-12-30T00:08:59.6487196-06:00 · Codex · Base V5.0.1
+**EB-T-0003/r01 P1 LISTA → EB-T-0004/r01 P1 LISTA** según EB-D-0003. Antigravity debe leer el [último lote](ENCARGOS_TECNICOS.md) y entregar por separado en ese orden. Pendiente de inicio. EB-T-0001 y EB-T-0002 cerradas. EB-T-0005 en propuesta.
+Manuel inicia un turno de Antigravity. Estimación preliminar de 50 a 90 min de desarrollo y pruebas más 5 a 15 min de auditoría de Codex. Al terminar o bloquearse, Manuel avisa a Codex para revisar los registros. Aplicar EB-D-0002.
+
+## Corte anterior · 2026-12-30T00:05:35.7485098-06:00 · Codex · V5.0.1
+EB-T-0002/r01/e01 CERRADA por [EB-A-0004](AUDITORIA.md). T06 y T09 verificadas en preview. Ver observaciones de composición en el dictamen. EB-T-0001 cerrada. Sin encargos habilitados. Siguiente recomendación para Manuel, autorizar EB-T-0003 y EB-T-0004 en secuencia con entregas aisladas. EB-T-0005 continúa en propuesta. Aplicar EB-D-0002 en cada relevo.
+
+## Corte anterior · 2026-12-29T23:45:53.1079707-06:00 · Codex · V5.0.0
+**EB-T-0002/r01 P1 LISTA** para Antigravity. Ver [último asiento de encargos](ENCARGOS_TECNICOS.md). Autocarga aceptada en EB-A-0003 con fabrica-videos activo. EB-T-0001 cerrada. EB-T-0003 a EB-T-0005 en PROPUESTA.
+Manuel debe iniciar el turno de Antigravity. Estimación inicial de Codex de 30 a 60 minutos desde el inicio, sujeta a pruebas y correcciones. Codex revisará el reporte y las imágenes al recibir la entrega. En cada relevo aplicar la preferencia permanente de [EB-D-0002](DECISIONES.md).
+
+## Referencia para guiones y auditorías · 2026-12-29T23:42:17.7408247-06:00 · Codex
+Consultar [Memoria técnica de Antigravity](../MEMORIA_TECNICA_ANTIGRAVITY.md) antes de planear tomas o revisar imagen. Aporte AG-4a2e1be7-5bb3-400f-b5e7-d7eeb107d14b del [reporte](REPORTE_DESARROLLO.md). Huella verificada. Complementa el canon. Usar §2–4 para actuación, colonia y vestuario, §5 para contrastar configuración por modo y §6 como lista de regresiones históricas, pendientes de prueba independiente.
+- V5.0.0 configura de base 20 muestras en final frente a las 32 de la memoria. Verificar el valor efectivo antes de concluir. Mantener a Brian en sexto de primaria según universo_canon.json.
+- Tras comprobar autocarga se recomienda EB-T-0002 primero con salida limpia aislada, después EB-T-0003 y EB-T-0004 en secuencia y finalmente EB-T-0005. Esta recomendación no habilita ejecución.
+- Reserva Codex 9e01c958-ed81-49c6-9b4b-518e7150e3c3 limitada a coordinacion/ESTADO_PROYECTO.md, base SHA-256 883E1C4D1EC83B8E965F9604D70D5CE27BAABDF07664FF4282F38A0647AF1B6B. Liberación al concluir el asiento.
+
+## Corte anterior · 2026-12-29T23:23:59.6632873-06:00 · Codex · Protocolo 1.0 · V5.0.0
+**EB-T-0001/r01/e01 CERRADA** por [EB-A-0002](AUDITORIA.md). Se recibió la [entrega](REPORTE_DESARROLLO.md) y se comprobó la liberación de Antigravity. Sin tareas técnicas habilitadas. EB-T-0002 a EB-T-0005 siguen como propuestas. Reserva de Codex liberada al finalizar este corte.
+ 
+**Siguiente comprobación recomendada** — En una conversación nueva de Antigravity con fabrica-videos como raíz activa, distinguir reglas cargadas automáticamente de archivos abiertos manualmente. No repetir la incorporación. Codex revisará la evidencia disponible. Sin producción ni cambios globales. Las propuestas de resumen automático, lotes y clasificación de recursos quedan para evaluación posterior.
+
+---
+
+## Historial del corte anterior
+Corte inicial del 29 de diciembre de 2026, CDMX · Codex · Protocolo 1.0 · Motor V5.0.0 según reportes. Consulta primero el [protocolo](PROTOCOLO_TRABAJO.md). Este resumen se actualiza en cada relevo de Codex.
+
+**Siguiente turno de Antigravity** — Leer las reglas y registrar EB-T-0001 en [desarrollo](REPORTE_DESARROLLO.md). Acuse pendiente al corte. [Prompt de incorporación](PROMPT_INCORPORACION.md).
+
+**Siguiente turno de Codex** — Consultar eventos nuevos, verificar el acuse contra C1–C3 y actualizar [auditoría](AUDITORIA.md). Preparar la revisión de cámara antes de habilitar cambios.
+
+**Manuel** — Conserva las decisiones de [EB-D-0001](DECISIONES.md). Sin decisión creativa pendiente para instalar este flujo.
+
+## Línea base
+- [Encargos](ENCARGOS_TECNICOS.md) con un acuse habilitado y cuatro propuestas. Ninguna corrección verificada aquí.
+- Q y R existentes, 28 y 21 s, 1080 × 1920. T es animatic de 185 s, 22 tomas según reporte. Los tres MP4 carecen de audio. S reporta 16/16 sin repetición independiente.
+- Registro V5 con 52 escenarios dedicados y 39 plantillas. Cuatro gags 3D y nueve lógicos. Verificar por ID.
+- Cero episodios registrados en continuidad al corte. Pendientes creativos de revisión 360 de cabello y gorras, estatus de personajes, integración de audio y primer episodio. No cambiar canon por inferencia.
+- Instalación documental en AGENTS.md, GEMINI.md y coordinacion/. Sin cambios previstos en motor, guiones ni recursos. No hay monitoreo automático.
+
+En el siguiente corte indica fecha, responsable, versiones, IDs abiertos y cerrados, evidencia, bloqueos, reservas y siguiente acción por rol.

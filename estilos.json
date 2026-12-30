@@ -1,0 +1,42 @@
+{
+  "lowpoly": {
+    "nombre": "Low-Poly 3D Nostálgico",
+    "fps": 24,
+    "motor": "threejs+hyperframes",
+    "prompt_estilo": "low poly 3D render, faceted polygonal geometry, flat shading, cozy nostalgic interior lighting, matte materials, warm soft shadows, storybook aesthetic, vertical 9:16",
+    "prompt_negativo": "photorealistic, glossy, blurry, watermark, text, logo, distorted",
+    "subtitulos": {
+      "color_texto": "#FFFFFF",
+      "color_destacado": "#FFD633",
+      "borde": "6px #000000",
+      "posicion_bottom_px": 420
+    }
+  },
+  "claymation": {
+    "nombre": "Stop Motion de Plastilina (Claymation)",
+    "fps": 12,
+    "motor": "comfyui+hyperframes",
+    "modelo": "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
+    "prompt_estilo": "stop motion claymation style, handcrafted plasticine clay characters, subtle fingerprint textures, miniature diorama set, warm softbox studio lighting, shallow depth of field, tilt-shift lens, tactile matte clay, vertical 9:16",
+    "prompt_negativo": "smooth 3D CGI, glossy plastic, anime, 2D drawing, blurry, watermark, text, logo",
+    "subtitulos": {
+      "color_texto": "#FFFFFF",
+      "color_destacado": "#FFD633",
+      "borde": "6px #000000",
+      "posicion_bottom_px": 420
+    }
+  },
+  "anime": {
+    "nombre": "Anime Cinematográfico",
+    "fps": 30,
+    "motor": "comfyui+hyperframes",
+    "prompt_estilo": "cinematic anime illustration, dramatic neon rim lighting, detailed background art, vibrant atmospheric glow, Makoto Shinkai inspired lighting, crisp linework, vertical 9:16",
+    "prompt_negativo": "3D render, claymation, photorealistic, blurry, low quality, watermark, text, logo",
+    "subtitulos": {
+      "color_texto": "#FFFFFF",
+      "color_destacado": "#FF5C9E",
+      "borde": "5px #0B0D1F",
+      "posicion_bottom_px": 380
+    }
+  }
+}

@@ -1,0 +1,1666 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://elbrian.local/schemas/guion_v5.schema.json",
+  "title": "Guion Declarativo Universal — El Brian V5.0",
+  "description": "Esquema oficial retrocompatible con v4 (ejemplo_guion_v4.json) para produccion automatica JSON a Video 3D sin audio.",
+  "type": "object",
+  "required": [
+    "episodio_id",
+    "titulo",
+    "tomas"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "episodio_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Identificador unico del episodio (sin espacios recomendados)."
+    },
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tipo_continuidad": {
+      "type": "string",
+      "enum": [
+        "AUTOCONCLUSIVO",
+        "CONTINUIDAD_PARCIAL",
+        "CONTINUIDAD_TOTAL"
+      ],
+      "default": "AUTOCONCLUSIVO"
+    },
+    "sinopsis": {
+      "type": "string",
+      "default": ""
+    },
+    "consecuencias_permanentes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "censura_subtitulos": {
+      "type": "string",
+      "enum": [
+        "sin_censura",
+        "parcial",
+        "asteriscos",
+        "pitido_visual"
+      ],
+      "default": "sin_censura"
+    },
+    "fps": {
+      "type": "integer",
+      "const": 30,
+      "default": 30
+    },
+    "semilla": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Semilla determinista para animaciones automaticas."
+    },
+    "referencias_temporales_externas": {
+      "type": "object",
+      "description": "Mapa opcional dialogo_id -> duracion_s externa."
+    },
+    "tomas": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "duracion_segundos",
+          "escenario"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "duracion_segundos": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "escenario": {
+            "type": "string",
+            "enum": [
+              "COLONIA_CALLEJON",
+              "COLONIA_CALLE_BRIAN",
+              "COLONIA_CANCHA",
+              "COLONIA_GUADALUPANA",
+              "COLONIA_KIOSCO",
+              "COLONIA_PLACITA",
+              "ESTUDIO_NEUTRO",
+              "aeropuerto",
+              "area_educacion_fisica",
+              "avion",
+              "azotea",
+              "banqueta_ambulantes",
+              "barberia",
+              "base_transporte",
+              "biblioteca_escolar",
+              "cabina_comentaristas",
+              "casa_construccion",
+              "casilla_electoral",
+              "castillo",
+              "centro_comercial",
+              "ciudad_futurista",
+              "comercial_tv",
+              "conferencia_motivacional",
+              "conferencia_prensa",
+              "congreso_ficticio",
+              "cooperativa_escolar",
+              "debate_electoral",
+              "desierto",
+              "direccion_escolar",
+              "entrada_primaria",
+              "escaleras_vivienda",
+              "escenario_concurso",
+              "espacio_exterior",
+              "estadio",
+              "estudio_entrevista_politica",
+              "estudio_grabacion",
+              "estudio_noticias",
+              "evento_campana",
+              "farmacia",
+              "futuro_distopico",
+              "gimnasio_barrio",
+              "honores_bandera",
+              "hospital",
+              "hotel_lujo",
+              "inauguracion_obra",
+              "interior_casa_brian_sala_cocina",
+              "interior_casa_kevin",
+              "interior_estetica_karen",
+              "interior_habitacion_brian",
+              "interior_habitacion_ximena",
+              "interior_la_guadalupana",
+              "interior_papeleria",
+              "interior_salon_clases",
+              "interior_taller_bicicletas",
+              "interior_tortilleria",
+              "juntas_padres",
+              "laboratorio_ficticio",
+              "lavanderia",
+              "local_celulares",
+              "mansion_lujo",
+              "mente_sala_control",
+              "mente_vacia",
+              "mercado",
+              "mundo_medieval",
+              "oficina_alcaldia",
+              "oficina_funcionario",
+              "panaderia",
+              "parque",
+              "patio_escolar",
+              "patio_interior",
+              "playa",
+              "programa_concursos",
+              "programa_entrevistas",
+              "puesto_esquites",
+              "puesto_garnachas",
+              "puesto_periodicos",
+              "puesto_tamales",
+              "restaurante_elegante",
+              "sala_espera_burocratica",
+              "sala_juntas",
+              "sala_maestros",
+              "salon_fiestas",
+              "set_influencer",
+              "set_podcast",
+              "taller_mecanico",
+              "taqueria",
+              "templete_politico",
+              "tianguis",
+              "tribunal_ficticio",
+              "tribunal_imaginario",
+              "ventanilla_tramites"
+            ]
+          },
+          "estilo": {
+            "type": "string",
+            "enum": [
+              "CAMARA_SEGURIDAD",
+              "CELULAR",
+              "COMIC",
+              "DETECTIVE_NOIR",
+              "DOCUMENTAL",
+              "FANTASIA_EPICA",
+              "IMAGINACION_CUADERNO",
+              "NOTICIERO",
+              "PESADILLA",
+              "REALIDAD",
+              "RECUERDO_ANTIGUO",
+              "RECUERDO_INCIERTO",
+              "RECUERDO_INFANCIA",
+              "RECUERDO_RECIENTE",
+              "SUENO_LEVE",
+              "SUENO_RETRO",
+              "SUENO_RETRO_EXTREMO",
+              "TELENOVELA",
+              "TRANSMISION_DEPORTIVA",
+              "VIDEOJUEGO_RETRO",
+              "VIDEO_CASERO"
+            ],
+            "default": "REALIDAD"
+          },
+          "hora": {
+            "type": "string",
+            "enum": [
+              "manana",
+              "mediodia",
+              "tarde",
+              "atardecer",
+              "noche"
+            ],
+            "default": "atardecer"
+          },
+          "clima": {
+            "type": "string",
+            "enum": [
+              "despejado",
+              "lluvia",
+              "nublado",
+              "dia_de_muertos",
+              "navidad",
+              "primavera_jacarandas",
+              "papel_picado"
+            ],
+            "default": "despejado"
+          },
+          "camara": {
+            "oneOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "AUTO",
+                  "acercamiento_dramatico",
+                  "aerea_barrio",
+                  "alejamiento_revelacion",
+                  "altura_adulto",
+                  "altura_brian",
+                  "altura_nino",
+                  "camara_celular",
+                  "camara_deportiva",
+                  "camara_documental",
+                  "camara_entrevista",
+                  "camara_seguridad",
+                  "cenital",
+                  "contrapicado_heroico",
+                  "conversacion_dos",
+                  "cuarta_pared",
+                  "desde_ventana",
+                  "detras_de_puerta",
+                  "dos_personajes",
+                  "escondida_pared",
+                  "establecimiento",
+                  "grupo_tres_mas",
+                  "inclinacion_dramatica",
+                  "interior_automovil",
+                  "interior_mochila",
+                  "interior_refrigerador",
+                  "isometrica",
+                  "mirada_camara",
+                  "mostrador_dos",
+                  "nino_adulto",
+                  "orbital",
+                  "persecucion",
+                  "picado_vulnerabilidad",
+                  "plano_abierto",
+                  "plano_contraplano",
+                  "plano_detalle_manos",
+                  "plano_detalle_objeto",
+                  "plano_detalle_ojos",
+                  "plano_medio",
+                  "plano_secuencia_barrio",
+                  "pov_adulto",
+                  "pov_brian",
+                  "pov_kevin",
+                  "pov_solovino",
+                  "primer_plano",
+                  "ras_de_suelo",
+                  "reaccion",
+                  "reaccion_cercana",
+                  "revelacion_oculto",
+                  "seguimiento_atras",
+                  "seguimiento_caminata",
+                  "seguimiento_lateral",
+                  "silencio_incomodo",
+                  "sobre_hombro",
+                  "temblorosa_controlada",
+                  "transferencia_enfoque",
+                  "videojuego_lateral",
+                  "zoom_comico_repentino"
+                ]
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "tipo": {
+                    "type": "string",
+                    "enum": [
+                      "AUTO",
+                      "acercamiento_dramatico",
+                      "aerea_barrio",
+                      "alejamiento_revelacion",
+                      "altura_adulto",
+                      "altura_brian",
+                      "altura_nino",
+                      "camara_celular",
+                      "camara_deportiva",
+                      "camara_documental",
+                      "camara_entrevista",
+                      "camara_seguridad",
+                      "cenital",
+                      "contrapicado_heroico",
+                      "conversacion_dos",
+                      "cuarta_pared",
+                      "desde_ventana",
+                      "detras_de_puerta",
+                      "dos_personajes",
+                      "escondida_pared",
+                      "establecimiento",
+                      "grupo_tres_mas",
+                      "inclinacion_dramatica",
+                      "interior_automovil",
+                      "interior_mochila",
+                      "interior_refrigerador",
+                      "isometrica",
+                      "mirada_camara",
+                      "mostrador_dos",
+                      "nino_adulto",
+                      "orbital",
+                      "persecucion",
+                      "picado_vulnerabilidad",
+                      "plano_abierto",
+                      "plano_contraplano",
+                      "plano_detalle_manos",
+                      "plano_detalle_objeto",
+                      "plano_detalle_ojos",
+                      "plano_medio",
+                      "plano_secuencia_barrio",
+                      "pov_adulto",
+                      "pov_brian",
+                      "pov_kevin",
+                      "pov_solovino",
+                      "primer_plano",
+                      "ras_de_suelo",
+                      "reaccion",
+                      "reaccion_cercana",
+                      "revelacion_oculto",
+                      "seguimiento_atras",
+                      "seguimiento_caminata",
+                      "seguimiento_lateral",
+                      "silencio_incomodo",
+                      "sobre_hombro",
+                      "temblorosa_controlada",
+                      "transferencia_enfoque",
+                      "videojuego_lateral",
+                      "zoom_comico_repentino"
+                    ],
+                    "default": "AUTO"
+                  },
+                  "objetivo": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "movimiento": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "lente": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 16,
+                    "maximum": 120
+                  },
+                  "fstop": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "distancia": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "angulo_yaw": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "default": null,
+                    "description": "Angulo azimutal opcional de camara en radianes (0.0=-Y mirando a +Y; pi/3.1416=+Y mirando a -Y; +pi/2=+X mirando a -X; -pi/2=-X mirando a +X). Si es null, el motor lo resuelve automaticamente segun el sujeto enfocado y el escenario."
+                  },
+                  "altura_offset": {
+                    "type": "number",
+                    "default": 0.0
+                  },
+                  "look_room": {
+                    "type": "number",
+                    "default": 0.0
+                  },
+                  "excepciones": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "ubicacion_forzada": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3
+                  },
+                  "objetivo_forzado": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3
+                  }
+                }
+              }
+            ],
+            "default": "AUTO"
+          },
+          "personajes": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "id"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "pos": {
+                      "oneOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 2,
+                          "maxItems": 3
+                        }
+                      ],
+                      "default": "centro"
+                    },
+                    "pos_ref": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "mirada": {
+                      "type": [
+                        "string",
+                        "array",
+                        "null"
+                      ]
+                    },
+                    "yaw": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "sentado": {
+                      "type": "boolean",
+                      "default": false
+                    },
+                    "escala": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "entrada": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "salida": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "vehiculo": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "asiento_idx": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "default": 0
+                    }
+                  }
+                }
+              ]
+            },
+            "default": []
+          },
+          "vestuario": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "enum": [
+                "base",
+                "bryan_01",
+                "bryan_02",
+                "bryan_03",
+                "bryan_04",
+                "chayo_01",
+                "chayo_02",
+                "deportivo",
+                "disfraz_superheroe",
+                "elegante",
+                "fiesta",
+                "guero_01",
+                "guero_02",
+                "invierno",
+                "jersey",
+                "kevin_01",
+                "kevin_02",
+                "kevin_03",
+                "kevin_04",
+                "lluvia",
+                "mike_01",
+                "mike_02",
+                "pijama",
+                "ropa_casa",
+                "trabajo",
+                "uniforme_conalep",
+                "uniforme_escolar",
+                "valeria_01",
+                "valeria_02",
+                "valeria_03",
+                "valeria_04",
+                "ximena_01",
+                "ximena_02",
+                "yuli_01",
+                "yuli_02",
+                "yuli_03",
+                "yuli_04"
+              ]
+            },
+            "default": {}
+          },
+          "props": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "audifonos",
+                    "balon",
+                    "billete",
+                    "billetera",
+                    "bocina",
+                    "boleta",
+                    "boletos_rifa",
+                    "bolsa_mandado",
+                    "bolsa_papas",
+                    "bolsa_tortillas",
+                    "botella_agua",
+                    "caja_carton",
+                    "caja_dinero",
+                    "carpeta",
+                    "cartulina",
+                    "celular",
+                    "cinta_adhesiva",
+                    "consola",
+                    "control_tv",
+                    "control_videojuego",
+                    "credencial",
+                    "cuaderno",
+                    "cubeta",
+                    "dulces",
+                    "elote",
+                    "escoba",
+                    "esquite",
+                    "examen",
+                    "herramientas_juguete",
+                    "juguete",
+                    "lapiz",
+                    "laptop",
+                    "libreta",
+                    "lona",
+                    "medalla",
+                    "megafono",
+                    "mesa_plastico",
+                    "microfono",
+                    "mochila",
+                    "monedas",
+                    "objeto_reciclado",
+                    "paleta",
+                    "paquete_compra",
+                    "periodico",
+                    "plumon",
+                    "portafolio",
+                    "refresco",
+                    "silbato",
+                    "silla_plegable",
+                    "sombrilla",
+                    "taco",
+                    "tamal",
+                    "tijeras_gigantes",
+                    "torta",
+                    "tripie",
+                    "trofeo",
+                    "vaso"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "id"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "enum": [
+                        "audifonos",
+                        "balon",
+                        "billete",
+                        "billetera",
+                        "bocina",
+                        "boleta",
+                        "boletos_rifa",
+                        "bolsa_mandado",
+                        "bolsa_papas",
+                        "bolsa_tortillas",
+                        "botella_agua",
+                        "caja_carton",
+                        "caja_dinero",
+                        "carpeta",
+                        "cartulina",
+                        "celular",
+                        "cinta_adhesiva",
+                        "consola",
+                        "control_tv",
+                        "control_videojuego",
+                        "credencial",
+                        "cuaderno",
+                        "cubeta",
+                        "dulces",
+                        "elote",
+                        "escoba",
+                        "esquite",
+                        "examen",
+                        "herramientas_juguete",
+                        "juguete",
+                        "lapiz",
+                        "laptop",
+                        "libreta",
+                        "lona",
+                        "medalla",
+                        "megafono",
+                        "mesa_plastico",
+                        "microfono",
+                        "mochila",
+                        "monedas",
+                        "objeto_reciclado",
+                        "paleta",
+                        "paquete_compra",
+                        "periodico",
+                        "plumon",
+                        "portafolio",
+                        "refresco",
+                        "silbato",
+                        "silla_plegable",
+                        "sombrilla",
+                        "taco",
+                        "tamal",
+                        "tijeras_gigantes",
+                        "torta",
+                        "tripie",
+                        "trofeo",
+                        "vaso"
+                      ]
+                    },
+                    "instancia_id": {
+                      "type": "string"
+                    },
+                    "portador": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "mano": {
+                      "type": "string",
+                      "enum": [
+                        "hand_R",
+                        "hand_L",
+                        "back",
+                        "ground"
+                      ]
+                    },
+                    "slot": {
+                      "type": "string",
+                      "enum": [
+                        "hand_R",
+                        "hand_L",
+                        "back",
+                        "ground"
+                      ]
+                    },
+                    "pos": {
+                      "oneOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "superficie": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "heredar": {
+                      "type": "boolean",
+                      "default": false
+                    }
+                  }
+                }
+              ]
+            },
+            "default": []
+          },
+          "transferencias_props": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "prop_id",
+                "tiempo_s"
+              ],
+              "properties": {
+                "prop_id": {
+                  "type": "string",
+                  "enum": [
+                    "audifonos",
+                    "balon",
+                    "billete",
+                    "billetera",
+                    "bocina",
+                    "boleta",
+                    "boletos_rifa",
+                    "bolsa_mandado",
+                    "bolsa_papas",
+                    "bolsa_tortillas",
+                    "botella_agua",
+                    "caja_carton",
+                    "caja_dinero",
+                    "carpeta",
+                    "cartulina",
+                    "celular",
+                    "cinta_adhesiva",
+                    "consola",
+                    "control_tv",
+                    "control_videojuego",
+                    "credencial",
+                    "cuaderno",
+                    "cubeta",
+                    "dulces",
+                    "elote",
+                    "escoba",
+                    "esquite",
+                    "examen",
+                    "herramientas_juguete",
+                    "juguete",
+                    "lapiz",
+                    "laptop",
+                    "libreta",
+                    "lona",
+                    "medalla",
+                    "megafono",
+                    "mesa_plastico",
+                    "microfono",
+                    "mochila",
+                    "monedas",
+                    "objeto_reciclado",
+                    "paleta",
+                    "paquete_compra",
+                    "periodico",
+                    "plumon",
+                    "portafolio",
+                    "refresco",
+                    "silbato",
+                    "silla_plegable",
+                    "sombrilla",
+                    "taco",
+                    "tamal",
+                    "tijeras_gigantes",
+                    "torta",
+                    "tripie",
+                    "trofeo",
+                    "vaso"
+                  ]
+                },
+                "instancia_id": {
+                  "type": "string"
+                },
+                "de": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "a": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "mano": {
+                  "type": "string",
+                  "enum": [
+                    "hand_R",
+                    "hand_L",
+                    "back"
+                  ]
+                },
+                "superficie": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "tiempo_s": {
+                  "type": "number",
+                  "minimum": 0
+                }
+              }
+            },
+            "default": []
+          },
+          "vehiculos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "tipo"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "tipo": {
+                  "type": "string",
+                  "enum": [
+                    "ambulancia",
+                    "auto_compacto",
+                    "auto_familiar_antiguo",
+                    "bicicleta",
+                    "cablebus",
+                    "camion_basura",
+                    "camion_mudanzas",
+                    "camion_repartidor",
+                    "camioneta_lujo",
+                    "combi",
+                    "metro",
+                    "metrobus",
+                    "microbus",
+                    "moto_reparto",
+                    "mototaxi",
+                    "patrulla_ficticia",
+                    "pipa_agua",
+                    "taxi",
+                    "transporte_escolar",
+                    "vehiculo_perifoneo"
+                  ]
+                },
+                "pos": {
+                  "oneOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  ]
+                },
+                "rot_z": {
+                  "type": "number",
+                  "default": 0.0
+                },
+                "luces": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "puerta_abierta": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "movimiento": {
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                }
+              }
+            },
+            "default": []
+          },
+          "gags_fondo": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "GAG_01_ESTACIONANDO",
+                    "GAG_02_ALARMA_AUTO",
+                    "GAG_03_PERRO_REPARTIDOR",
+                    "GAG_04_PINTOR_PARED",
+                    "GAG_05_BACHE_CRECIENTE",
+                    "GAG_06_OBRA_ABANDONADA",
+                    "GAG_07_LOCAL_CAMBIANTE",
+                    "GAG_08_ANUNCIO_POLITICO",
+                    "GAG_09_DONA_CUBETAS",
+                    "GAG_10_ANTENA_MOVIL",
+                    "GAG_11_VECINO_BARRIENDO",
+                    "GAG_12_MECANICO_ETERNO",
+                    "GAG_13_BICI_DESVALIJADA"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "id"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "enum": [
+                        "GAG_01_ESTACIONANDO",
+                        "GAG_02_ALARMA_AUTO",
+                        "GAG_03_PERRO_REPARTIDOR",
+                        "GAG_04_PINTOR_PARED",
+                        "GAG_05_BACHE_CRECIENTE",
+                        "GAG_06_OBRA_ABANDONADA",
+                        "GAG_07_LOCAL_CAMBIANTE",
+                        "GAG_08_ANUNCIO_POLITICO",
+                        "GAG_09_DONA_CUBETAS",
+                        "GAG_10_ANTENA_MOVIL",
+                        "GAG_11_VECINO_BARRIENDO",
+                        "GAG_12_MECANICO_ETERNO",
+                        "GAG_13_BICI_DESVALIJADA"
+                      ]
+                    },
+                    "nivel": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "default": 1
+                    },
+                    "pos": {
+                      "oneOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "default": []
+          },
+          "acciones": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "personaje",
+                "accion"
+              ],
+              "properties": {
+                "personaje": {
+                  "type": "string"
+                },
+                "accion": {
+                  "type": "string",
+                  "enum": [
+                    "CALLE_INTERMINABLE",
+                    "CAMINAR_EN_EL_AIRE",
+                    "CORRER_SIN_AVANZAR",
+                    "DESLIZARSE_SIN_CAMINAR",
+                    "FLOTAR_GRAVEDAD_BAJA",
+                    "SALTO_GRAVEDAD_REDUCIDA",
+                    "aceptar_derrota",
+                    "acomodar_cabello_selfie",
+                    "acostarse",
+                    "aguantar_risa",
+                    "alegria",
+                    "alejarse_decepcionado",
+                    "alejarse_indignado",
+                    "aplauso_sarcastico",
+                    "arrepentimiento_falso",
+                    "arrepentirse",
+                    "aturdido_comico",
+                    "balonazo_comico",
+                    "bostezar",
+                    "brazos_cruzados",
+                    "buscar_perdido",
+                    "caer_estilizado",
+                    "camara_post_estupidez",
+                    "cambiar_tema",
+                    "caminar",
+                    "caminar_puntitas",
+                    "ceja_lenta",
+                    "celebrar",
+                    "celebrar_prematuro",
+                    "chocar_puerta",
+                    "confusion",
+                    "contar_monedas",
+                    "contener_risa",
+                    "correr_miedo",
+                    "correr_sueno",
+                    "curiosidad",
+                    "decepcion_intelectual",
+                    "defender_mentira",
+                    "descubrir_mentira",
+                    "despertar_lento",
+                    "despertar_sobresaltado",
+                    "desprecio_absoluto",
+                    "discurso_politico",
+                    "discutir_manos",
+                    "disimular",
+                    "disimular_mirando_cielo",
+                    "dormir",
+                    "dudar_explicacion",
+                    "encontrar_inesperado",
+                    "enojo",
+                    "entregar_objeto",
+                    "equivocarse",
+                    "esconder_objeto_torpe",
+                    "esconderse",
+                    "escuchar_atento",
+                    "escuchar_puerta",
+                    "esperar_respuesta",
+                    "espiar",
+                    "esquivar_objeto",
+                    "estirarse",
+                    "estirarse",
+                    "explicacion_absurda",
+                    "explicar_idea",
+                    "fingir_dormido",
+                    "fingir_enfermo",
+                    "fingir_indignacion",
+                    "fingir_interes",
+                    "fingir_lesion",
+                    "fingir_nada_paso",
+                    "girar_ojos",
+                    "hacerse_desentendido",
+                    "hacerse_victima",
+                    "huir_disimulado",
+                    "ignorar_caos",
+                    "ignorar_deliberado",
+                    "inclinar_cabeza",
+                    "incredulidad",
+                    "inmovil_absoluto",
+                    "inmovil_sorpresa",
+                    "intentar_disimular",
+                    "interrumpir",
+                    "inventar_excusa",
+                    "levantarse",
+                    "mentir_confiado",
+                    "mentir_nervioso",
+                    "mirada_camara",
+                    "mirada_reojo",
+                    "mirar_ambos_lados",
+                    "mirar_arriba_abajo",
+                    "mirar_camara_ayuda",
+                    "mirar_camara_cine",
+                    "mirar_camara_decepcionado",
+                    "mirar_camara_mentira",
+                    "mirar_objeto_confundido",
+                    "mirar_sobre_lentes",
+                    "mirar_sonido",
+                    "mostrar_preocupacion",
+                    "mover_cola",
+                    "negociar",
+                    "olfatear",
+                    "organizar_cooperacion",
+                    "orgullo",
+                    "parpadeo_lento",
+                    "pedir_explicaciones",
+                    "pedir_permiso",
+                    "pensar_intenso",
+                    "perder_discusion",
+                    "posar_foto_politico",
+                    "posar_heroico",
+                    "preocupacion",
+                    "presumir",
+                    "presumir_dinero",
+                    "quedarse_dormido",
+                    "reaccion_exagerada",
+                    "reaccion_tardia",
+                    "reclamar",
+                    "reclamar_exagerado",
+                    "reclamar_penal",
+                    "recordar_repentino",
+                    "recuperar_dignidad",
+                    "recuperarse_exagerado",
+                    "regresar_a_discutir",
+                    "reir_exagerado",
+                    "reir_incomodo",
+                    "reparar_con_cinta",
+                    "reposo",
+                    "reposo",
+                    "resbalar_comico",
+                    "revisar_bolsillos",
+                    "revisar_libreta",
+                    "rodear_personaje",
+                    "roncar",
+                    "salir_lento_cuadro",
+                    "saludar_vecino",
+                    "senalar_acusatorio",
+                    "sentarse",
+                    "sentirse_ofendido",
+                    "ser_descubierto",
+                    "silencio_incomodo",
+                    "sonrisa_falsa",
+                    "sonrisa_superioridad",
+                    "sorpresa_contenida",
+                    "sospecha",
+                    "suplicar",
+                    "suspender_incredulo",
+                    "tener_idea",
+                    "tener_sueno",
+                    "tristeza_moderada",
+                    "tropezar_comico",
+                    "verguenza",
+                    "verguenza_ajena"
+                  ]
+                },
+                "inicio_s": {
+                  "type": "number",
+                  "minimum": 0,
+                  "default": 0.0
+                },
+                "fin_s": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "intensidad": {
+                  "type": "number",
+                  "minimum": 0.0,
+                  "maximum": 1.5,
+                  "default": 1.0
+                },
+                "direccion": {
+                  "type": "number",
+                  "minimum": -1.0,
+                  "maximum": 1.0,
+                  "default": 0.0
+                },
+                "prioridad": {
+                  "type": "integer",
+                  "default": 10
+                },
+                "transicion_pose": {
+                  "type": "string",
+                  "enum": [
+                    "smooth",
+                    "comic_snap",
+                    "overshoot"
+                  ],
+                  "default": "smooth"
+                },
+                "mirada": {
+                  "type": [
+                    "string",
+                    "array",
+                    "null"
+                  ]
+                }
+              }
+            },
+            "default": []
+          },
+          "movimientos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "personaje",
+                "a"
+              ],
+              "properties": {
+                "personaje": {
+                  "type": "string"
+                },
+                "tipo": {
+                  "type": "string",
+                  "enum": [
+                    "caminar",
+                    "correr",
+                    "entrar",
+                    "salir",
+                    "deslizar",
+                    "girar"
+                  ],
+                  "default": "caminar"
+                },
+                "de": {
+                  "oneOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "a": {
+                  "oneOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  ]
+                },
+                "inicio_s": {
+                  "type": "number",
+                  "minimum": 0,
+                  "default": 0.0
+                },
+                "fin_s": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "yaw_final": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "puerta": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            "default": []
+          },
+          "cambios_mirada": {
+            "type": "array",
+            "default": []
+          },
+          "dialogos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "personaje",
+                "texto"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "personaje": {
+                  "type": "string"
+                },
+                "inicio_s": {
+                  "type": "number",
+                  "minimum": 0,
+                  "default": 0.0
+                },
+                "duracion_s": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "modo": {
+                  "type": "string",
+                  "enum": [
+                    "normal",
+                    "susurro",
+                    "grito",
+                    "sarcasmo",
+                    "nervioso",
+                    "presumido",
+                    "enojado",
+                    "lloriqueo",
+                    "fuera_de_cuadro",
+                    "pensamiento",
+                    "interrumpido",
+                    "simultaneo"
+                  ],
+                  "default": "normal"
+                },
+                "texto": {
+                  "type": "string"
+                },
+                "intencion": {
+                  "type": "string",
+                  "default": "dialogo"
+                },
+                "emocion": {
+                  "type": "string",
+                  "default": "neutral"
+                },
+                "pausa_despues_s": {
+                  "type": "number",
+                  "minimum": 0,
+                  "default": 0.0
+                },
+                "interrumpe": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "fonemas": {
+                  "type": [
+                    "array",
+                    "null"
+                  ]
+                }
+              }
+            },
+            "default": []
+          },
+          "realidad_temporal": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "accion": {
+                "type": "string",
+                "enum": [
+                  "aislada",
+                  "entrar",
+                  "mantener",
+                  "salir"
+                ],
+                "default": "aislada"
+              },
+              "tipo": {
+                "type": "string",
+                "enum": [
+                  "sueno",
+                  "pesadilla",
+                  "recuerdo",
+                  "fantasia",
+                  "exageracion",
+                  "mentira",
+                  "realidad_alternativa",
+                  "cutaway",
+                  "cuarta_pared",
+                  "mente_interior"
+                ],
+                "default": "cutaway"
+              },
+              "nombre": {
+                "type": "string"
+              },
+              "revertir_al_salir": {
+                "type": "boolean",
+                "default": true
+              }
+            }
+          },
+          "hud": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "satira_grafica": {
+            "type": [
+              "object",
+              "array",
+              "null"
+            ]
+          },
+          "fx_comedia": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "estrellas_comicas",
+                    "fondo_blanco",
+                    "fondo_oscuro",
+                    "fondo_radial",
+                    "gota_sudor",
+                    "indicador_confusion",
+                    "lineas_impacto",
+                    "lineas_preocupacion",
+                    "lineas_sorpresa",
+                    "lineas_velocidad",
+                    "mirada_perdida",
+                    "morado",
+                    "nube_polvo",
+                    "ojos_abiertos",
+                    "palido",
+                    "pupilas_reducidas",
+                    "signo_exclamacion",
+                    "signo_interrogacion",
+                    "sombra_rostro",
+                    "sonrojo",
+                    "temblor_comico",
+                    "triple_interrogacion",
+                    "verde_mareo"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "tipo"
+                  ],
+                  "properties": {
+                    "tipo": {
+                      "type": "string",
+                      "enum": [
+                        "estrellas_comicas",
+                        "fondo_blanco",
+                        "fondo_oscuro",
+                        "fondo_radial",
+                        "gota_sudor",
+                        "indicador_confusion",
+                        "lineas_impacto",
+                        "lineas_preocupacion",
+                        "lineas_sorpresa",
+                        "lineas_velocidad",
+                        "mirada_perdida",
+                        "morado",
+                        "nube_polvo",
+                        "ojos_abiertos",
+                        "palido",
+                        "pupilas_reducidas",
+                        "signo_exclamacion",
+                        "signo_interrogacion",
+                        "sombra_rostro",
+                        "sonrojo",
+                        "temblor_comico",
+                        "triple_interrogacion",
+                        "verde_mareo"
+                      ]
+                    },
+                    "personaje": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "inicio_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "fin_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "intensidad": {
+                      "type": "number",
+                      "default": 1.0
+                    }
+                  }
+                }
+              ]
+            },
+            "default": []
+          },
+          "efectos_temporales": {
+            "type": "array",
+            "default": []
+          },
+          "cuarta_pared": {
+            "type": "array",
+            "default": []
+          },
+          "ritmo_comico": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "aceleracion_discusion",
+              "corte_post_palabra",
+              "desaceleracion_drama",
+              "pausa_incomoda",
+              "pausa_pre_insulto",
+              "plano_sostenido",
+              "reaccion_tardia",
+              "remate_fuera_cuadro",
+              "remate_post_creditos",
+              "silencio_post_remate",
+              null
+            ]
+          },
+          "transicion_entrada": {
+            "type": "string",
+            "enum": [
+              "barrido_lateral",
+              "barrido_rapido_camara",
+              "barrido_vertical",
+              "cambio_canal",
+              "cambio_version_historia",
+              "cerrar_ojos",
+              "corte_abrupto_comico",
+              "corte_directo",
+              "despertar_pesadilla",
+              "despertar_repentino",
+              "disolucion",
+              "entrada_dibujo",
+              "entrada_flashback",
+              "entrada_pensamiento",
+              "entrada_pesadilla",
+              "entrada_sueno",
+              "fundido_blanco",
+              "fundido_negro",
+              "objeto_wipe",
+              "pagina_comic",
+              "pantalla_dividida",
+              "parpadeo",
+              "puerta",
+              "rebobinado",
+              "salida_dibujo",
+              "salida_flashback",
+              "salida_pensamiento",
+              "ventana",
+              "videojuego"
+            ],
+            "default": "corte_directo"
+          },
+          "transicion_salida": {
+            "type": "string",
+            "enum": [
+              "barrido_lateral",
+              "barrido_rapido_camara",
+              "barrido_vertical",
+              "cambio_canal",
+              "cambio_version_historia",
+              "cerrar_ojos",
+              "corte_abrupto_comico",
+              "corte_directo",
+              "despertar_pesadilla",
+              "despertar_repentino",
+              "disolucion",
+              "entrada_dibujo",
+              "entrada_flashback",
+              "entrada_pensamiento",
+              "entrada_pesadilla",
+              "entrada_sueno",
+              "fundido_blanco",
+              "fundido_negro",
+              "objeto_wipe",
+              "pagina_comic",
+              "pantalla_dividida",
+              "parpadeo",
+              "puerta",
+              "rebobinado",
+              "salida_dibujo",
+              "salida_flashback",
+              "salida_pensamiento",
+              "ventana",
+              "videojuego"
+            ],
+            "default": "corte_directo"
+          },
+          "transicion_duracion_s": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "transicion_duracion_frames": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "excepciones_visuales": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "default": []
+          },
+          "instrucciones_direccion": {
+            "type": "string",
+            "default": ""
+          },
+          "semilla": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "permitir_recurso_nuevo": {
+            "type": "boolean",
+            "default": false
+          }
+        }
+      }
+    }
+  }
+}

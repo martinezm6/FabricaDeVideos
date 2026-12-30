@@ -1,0 +1,33 @@
+# Entornos y secretos locales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env*
+!.env.example
+*.pem
+*.key
+*.pfx
+*credentials*.json
+*secrets*.json
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Copias, herramientas y salidas de producción
+/_backups/
+/TRANSFERENCIA_*/
+/tools/Rhubarb*/
+/producciones/
+/evidencia_brian/
+*.zip
+*.blend[0-9]*
+*.mp4
+*.mov
+*.avi
+*.wav
+*.mp3
+/*.png
+*.log
+/coordinacion/*.lock*

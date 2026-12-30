@@ -1,0 +1,677 @@
+{
+  "nombre": "Colonia San Judas del Sur v3",
+  "dimensiones_m": [
+    260,
+    210
+  ],
+  "total_casas": 70,
+  "desglose_casas": {
+    "pudiente": 6,
+    "medio": 51,
+    "pobre": 13
+  },
+  "calles_ew": {
+    "av_insurgentes": 0.0,
+    "calle_zapata": 32.0,
+    "calle_16sept": -32.0
+  },
+  "calles_ns": {
+    "calle_madero": -56.0,
+    "calle_juarez": 0.0,
+    "calle_hidalgo": 56.0
+  },
+  "calles_diagonales": {
+    "diagonal_san_judas_ne": {
+      "angulo_deg": 26
+    },
+    "calle_del_cerro_sw": {
+      "angulo_deg": -19
+    }
+  },
+  "callejon_del_aguacate": {
+    "x": -26.0,
+    "y_inicio": 5.65,
+    "y_fin": 26.8,
+    "ancho_m": 4.0,
+    "fogata": [
+      -26.0,
+      16.8
+    ],
+    "el_punto_tenis": [
+      -26.0,
+      22.4
+    ]
+  },
+  "casas": [
+    {
+      "name": "AVN_-47",
+      "pos": [
+        -47,
+        10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_-47",
+      "pos": [
+        -47,
+        -10.2
+      ],
+      "tier": "pobre",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_-37",
+      "pos": [
+        -37,
+        10.2
+      ],
+      "tier": "pudiente",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_-37",
+      "pos": [
+        -37,
+        -10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_-14",
+      "pos": [
+        -14,
+        10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_-14",
+      "pos": [
+        -14,
+        -10.2
+      ],
+      "tier": "pudiente",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_10",
+      "pos": [
+        10,
+        10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_10",
+      "pos": [
+        10,
+        -10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_19.5",
+      "pos": [
+        19.5,
+        10.2
+      ],
+      "tier": "pudiente",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_19.5",
+      "pos": [
+        19.5,
+        -10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_29",
+      "pos": [
+        29,
+        10.2
+      ],
+      "tier": "pobre",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_29",
+      "pos": [
+        29,
+        -10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_39",
+      "pos": [
+        39,
+        10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_39",
+      "pos": [
+        39,
+        -10.2
+      ],
+      "tier": "pudiente",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_47",
+      "pos": [
+        47,
+        10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_47",
+      "pos": [
+        47,
+        -10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_-70",
+      "pos": [
+        -70,
+        10.2
+      ],
+      "tier": "pudiente",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_-70",
+      "pos": [
+        -70,
+        -10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_-80",
+      "pos": [
+        -80,
+        10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_-80",
+      "pos": [
+        -80,
+        -10.2
+      ],
+      "tier": "pobre",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_70",
+      "pos": [
+        70,
+        10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_70",
+      "pos": [
+        70,
+        -10.2
+      ],
+      "tier": "pudiente",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "AVN_80",
+      "pos": [
+        80,
+        10.2
+      ],
+      "tier": "pobre",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "AVS_80",
+      "pos": [
+        80,
+        -10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "ZPS_-46",
+      "pos": [
+        -46,
+        22.0
+      ],
+      "tier": "pobre",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "ZPS_-36",
+      "pos": [
+        -36,
+        22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "ZPS_-12",
+      "pos": [
+        -12,
+        22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "ZPS_34",
+      "pos": [
+        34,
+        22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "ZPS_44",
+      "pos": [
+        44,
+        22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "ZPS_-70",
+      "pos": [
+        -70,
+        22.0
+      ],
+      "tier": "pobre",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "ZPS_-80",
+      "pos": [
+        -80,
+        22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "ZPS_70",
+      "pos": [
+        70,
+        22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "ZPS_80",
+      "pos": [
+        80,
+        22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "ZPN_-46",
+      "pos": [
+        -46,
+        42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "ZPN_-36",
+      "pos": [
+        -36,
+        42.0
+      ],
+      "tier": "pobre",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "ZPN_-24",
+      "pos": [
+        -24,
+        42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "ZPN_-12",
+      "pos": [
+        -12,
+        42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "ZPN_66",
+      "pos": [
+        66,
+        42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "ZPN_76",
+      "pos": [
+        76,
+        42.0
+      ],
+      "tier": "pobre",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "ZPN_-68",
+      "pos": [
+        -68,
+        42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "ZPN_-78",
+      "pos": [
+        -78,
+        42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "S16N_-46",
+      "pos": [
+        -46,
+        -22.0
+      ],
+      "tier": "pobre",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "S16N_-36",
+      "pos": [
+        -36,
+        -22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "S16N_-16",
+      "pos": [
+        -16,
+        -22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "S16N_12",
+      "pos": [
+        12,
+        -22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "S16N_38",
+      "pos": [
+        38,
+        -22.0
+      ],
+      "tier": "pobre",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "S16N_46",
+      "pos": [
+        46,
+        -22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "S16N_-70",
+      "pos": [
+        -70,
+        -22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "S16N_70",
+      "pos": [
+        70,
+        -22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "S16S_12",
+      "pos": [
+        12,
+        -42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "S16S_22",
+      "pos": [
+        22,
+        -42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "S16S_32",
+      "pos": [
+        32,
+        -42.0
+      ],
+      "tier": "pobre",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "S16S_42",
+      "pos": [
+        42,
+        -42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "S16S_68",
+      "pos": [
+        68,
+        -42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "S16S_78",
+      "pos": [
+        78,
+        -42.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "FILL_-70_20",
+      "pos": [
+        -90.0,
+        22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "FILL_-80_-22",
+      "pos": [
+        -80.0,
+        -22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "FILL_70_-22",
+      "pos": [
+        90.0,
+        -22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "FILL_80_-22",
+      "pos": [
+        80.0,
+        -22.0
+      ],
+      "tier": "medio",
+      "rot_deg": 0.0
+    },
+    {
+      "name": "FILL_-4_-10.2",
+      "pos": [
+        -4.0,
+        -10.2
+      ],
+      "tier": "medio",
+      "rot_deg": 180.0
+    },
+    {
+      "name": "DIAGNE_0",
+      "pos": [
+        13.9,
+        48.6
+      ],
+      "tier": "medio",
+      "rot_deg": 26.0
+    },
+    {
+      "name": "DIAGNE_1",
+      "pos": [
+        21.8,
+        52.5
+      ],
+      "tier": "medio",
+      "rot_deg": 26.0
+    },
+    {
+      "name": "DIAGNE_2",
+      "pos": [
+        29.7,
+        56.3
+      ],
+      "tier": "medio",
+      "rot_deg": 26.0
+    },
+    {
+      "name": "DIAGNE_3",
+      "pos": [
+        37.6,
+        60.2
+      ],
+      "tier": "medio",
+      "rot_deg": 26.0
+    },
+    {
+      "name": "DIAGNE_4",
+      "pos": [
+        45.5,
+        64.1
+      ],
+      "tier": "pobre",
+      "rot_deg": 26.0
+    },
+    {
+      "name": "DIAGSW_0",
+      "pos": [
+        -53.9,
+        -50.8
+      ],
+      "tier": "pobre",
+      "rot_deg": 161.0
+    },
+    {
+      "name": "DIAGSW_1",
+      "pos": [
+        -45.6,
+        -53.7
+      ],
+      "tier": "medio",
+      "rot_deg": 161.0
+    },
+    {
+      "name": "DIAGSW_2",
+      "pos": [
+        -37.3,
+        -56.6
+      ],
+      "tier": "medio",
+      "rot_deg": 161.0
+    },
+    {
+      "name": "DIAGSW_3",
+      "pos": [
+        -28.9,
+        -59.4
+      ],
+      "tier": "medio",
+      "rot_deg": 161.0
+    },
+    {
+      "name": "DIAGSW_4",
+      "pos": [
+        -20.6,
+        -62.3
+      ],
+      "tier": "medio",
+      "rot_deg": 161.0
+    }
+  ]
+}

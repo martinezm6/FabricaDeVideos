@@ -1,0 +1,268 @@
+{
+  "BRIAN": {
+    "nombre": "El Brian (Brian Yael Ramírez López)",
+    "edad": 12,
+    "origen": "Iztapalapa, CDMX (nacido en la misma cuadra de 'La Guadalupana')",
+    "equipo_futbol": "Club América (Águilas)",
+    "familiares": "Vive con su mamá (Doña Rosaura) y una hermana menor que siempre lo acusa; su papá trabaja de chofer de ruta.",
+    "mascotas": "El Tyson (pitbull blue-nose con collar negro de picos metálicos).",
+    "vehiculo": "Motoneta tuneada negra/turquesa con luces LED verde neón (siempre se le acaba la gasolina).",
+    "comida_favorita": "Gansitos congelados, Sabritas con salsa Valentina y tacos de suadero de la esquina.",
+    "hobby": "Jugar retas en la calle, escuchar cumbia sonidera y 'tunear' su motoneta con calcomanías.",
+    "mayor_miedo": "Que su mamá le revise la libreta de fiado de Doña Lety o la chancla.",
+    "personalidad": [
+      "Presumido, chaka de barrio CDMX, se cree el más astuto",
+      "Rompe la 4ta pared estilo The Office cuando algo sale mal",
+      "Se cree crack en el fútbol aunque vuela los penales"
+    ],
+    "frases_tipicas": [
+      "¿Crees que nací ayer?",
+      "Cállate, pa' que aprendas.",
+      "Bueno... técnicamente fue al poste."
+    ],
+    "movimiento_base": "Paso chaka con rebote, hombros abiertos, torso ligeramente hacia atrás y braceo amplio."
+  },
+  "KEVIN": {
+    "nombre": "El Kevin (Kevin Mateo Hernández)",
+    "edad": 11,
+    "origen": "Nezahualcóyotl, Edomex (se mudó a la cuadra a los 6 años)",
+    "equipo_futbol": "Pumas UNAM (rivalidad amistosa con Brian)",
+    "familiares": "Hijo único; su abuela lo consiente con pan dulce y su tío tiene un taller de bicicletas.",
+    "mascotas": "Ninguna (su mamá no lo deja, aunque le da sobras al gato El Micho).",
+    "comida_favorita": "Bolillo con cajeta, quesadillas de papa y Boing de mango.",
+    "hobby": "Coleccionar estampas del álbum, arreglar cadenas de bici y ver videos de sustos.",
+    "mayor_miedo": "Que Doña Lety le marque a su mamá o que lo regañen frente a la tienda.",
+    "personalidad": [
+      "Nervioso, inocente y con sentido común",
+      "Siempre advierte que el plan va a salir mal (y siempre tiene razón)",
+      "Se aguanta la risa cuando a Brian le sale mal"
+    ],
+    "frases_tipicas": [
+      "Güey, no la vayas a regar...",
+      "Te dije que esa señora se las sabe todas."
+    ],
+    "movimiento_base": "Pasos rápidos y cortos, hombros encogidos, mochila apretada y mirada inquieta a los lados."
+  },
+  "LETY": {
+    "nombre": "Doña Lety (Leticia Morales Vázquez)",
+    "edad": 50,
+    "origen": "Puebla (llegó a la CDMX a los 18 años y abrió 'La Guadalupana')",
+    "equipo_futbol": "Cruz Azul (siempre sufre pero nunca se raja)",
+    "familiares": "Dos hijos adultos (uno taxista en el Tsuru rosa/blanco y otra en el mercado). Viuda.",
+    "mascotas": "El Micho (gato atigrado que cuida la bodega de ratones).",
+    "comida_favorita": "Mole poblano, café de olla en jarrito y pan de dulce de las 6 PM.",
+    "hobby": "Escuchar novelas/radio, anotar todo en la libreta de fiado y chismear con las vecinas.",
+    "mayor_miedo": "Que se le vaya la luz y se descongele el refrigerador de refrescos.",
+    "personalidad": [
+      "30 años de colmillo atendiendo la tiendita",
+      "Cero agresiva pero letal con una sola frase",
+      "Tiene el número de todas las mamás de la cuadra"
+    ],
+    "frases_tipicas": [
+      "Órale, mijito.",
+      "Ahí tengo el número de tu mamá en la libreta."
+    ],
+    "movimiento_base": "Caminata firme, derecha y pausada, casi sin rebote; baja los lentes con calma."
+  },
+  "MAMA": {
+    "nombre": "Doña Rosaura (Mamá de Brian)",
+    "edad": 38,
+    "origen": "Gustavo A. Madero, CDMX",
+    "equipo_futbol": "Le va al América solo porque se le pega lo de la casa",
+    "familiares": "Esposo chofer, dos hijos (Brian y la niña) y una tía que manda recetas por WhatsApp.",
+    "mascotas": "Aguanta al Tyson nomás porque cuida el patio.",
+    "comida_favorita": "Chilaquiles verdes picosos y agua de horchata.",
+    "hobby": "Limpiar la casa con música de Juan Gabriel y cazar ofertas en el tianguis.",
+    "mayor_miedo": "Que Brian regrese sin el cambio o con las tortillas mordidas.",
+    "personalidad": [
+      "Directa, cariñosa pero no se le pasa ni una",
+      "Manda a Brian por las tortillas justo cuando iba a salir"
+    ],
+    "frases_tipicas": [
+      "Vete por un kilo de tortillas, y no te tardes.",
+      "¿Y el cambio?"
+    ],
+    "movimiento_base": "Paso decidido y práctico, brazos activos, mirada fija tipo láser."
+  },
+  "GUERO": {
+    "nombre": "El Güero (Brandon Uriel Gómez)",
+    "edad": 13,
+    "origen": "Torreón, Coahuila (llegó a la CDMX por el trabajo de su papá)",
+    "equipo_futbol": "Santos Laguna (usa su playera con orgullo)",
+    "familiares": "Sus papás y dos primos que viven en Monterrey.",
+    "mascotas": "Un cotorro que groseramente repite todo.",
+    "comida_favorita": "Gorditas de harina, carne asada y agua de tamarindo.",
+    "hobby": "Tirar penales fuertes, presumir su acento norteño y escuchar banda.",
+    "mayor_miedo": "Los temblores en la CDMX.",
+    "personalidad": [
+      "Competitivo, bocón pero buena onda",
+      "Siempre se burla de Brian cuando falla goles"
+    ],
+    "frases_tipicas": [
+      "Ni mi prima la falla así, compa.",
+      "En el norte sí sabemos jugar."
+    ],
+    "movimiento_base": "Paso suelto y relajado, barbilla alta y gesto de burla amistosa."
+  },
+  "MIKE": {
+    "nombre": "El Mike (Michael Josué Cruz)",
+    "edad": 13,
+    "origen": "Guadalajara, Jalisco (con raíces costeñas de Guerrero)",
+    "equipo_futbol": "Chivas del Guadalajara (anti-americanista de corazón)",
+    "familiares": "Su mamá trabaja en estética, su hermano mayor toca cumbia en un grupo.",
+    "mascotas": "Ninguna, pero siempre acaricia a los perros callejeros.",
+    "comida_favorita": "Torta ahogada, elotes con mucho chile y refresco de cola.",
+    "hobby": "Hacer freestyle, bailar cumbia y molestar a Brian con el América.",
+    "mayor_miedo": "Que su mamá le corte mal el fade.",
+    "personalidad": [
+      "Carismático, rápido con los chistes y leal a sus compas",
+      "Eterno rival futbolero de Brian"
+    ],
+    "frases_tipicas": [
+      "Arriba las Chivas, pá.",
+      "¿Y tus águilas qué?"
+    ],
+    "movimiento_base": "Paso rítmico con ligero rebote de baile, hombros sueltos."
+  },
+  "CHAYO": {
+    "nombre": "La Chayo (Rosario Itzel Mendoza)",
+    "edad": 12,
+    "origen": "Coyoacán, CDMX (vive cerca del tianguis)",
+    "equipo_futbol": "Toluca",
+    "familiares": "Cuatro hermanos mayores; ella es la consentida pero la más brava.",
+    "mascotas": "La Manchitas (gata calicó que la sigue a todos lados).",
+    "comida_favorita": "Tamales de dulce, esquites con harto queso y churros.",
+    "hobby": "Vender pulseras en la cuadra, chismear de la escuela y defender a Kevin.",
+    "mayor_miedo": "Que le rompan sus pulseras o la dejen sin postre.",
+    "personalidad": [
+      "Bajita, gordita, dientes chuecos, súper expresiva y cero penosa",
+      "Siempre dice la verdad sin filtro"
+    ],
+    "frases_tipicas": [
+      "¡Ayy, Brian, ni te creo!",
+      "A mí no me vengas con cuentos."
+    ],
+    "movimiento_base": "Paso cortito pero enérgico, balanceo alegre y gestos grandes con las manos."
+  },
+  "VALERIA": {
+    "nombre": "La Valeria (Valeria Regina Ortiz)",
+    "edad": 19,
+    "origen": "Polanco / se mudó por la zona por su salón de uñas",
+    "equipo_futbol": "Solo ve los partidos de la Selección (cuando juega en casa)",
+    "familiares": "Su tía tiene una estética donde Valeria aprende a poner uñas y pestañas.",
+    "mascotas": "La Princesa (chihuahua beige con collar rosa).",
+    "comida_favorita": "Sushi, frappé de caramelo y alitas con mango habanero.",
+    "hobby": "Maquillarse, grabar TikToks en la esquina y pasear a La Princesa.",
+    "mayor_miedo": "Que se le rompa una uña o le caiga agua de un charco.",
+    "personalidad": [
+      "Segura de sí misma, arreglada, pelirroja intensa y un poco fresa de barrio",
+      "Tiene a Brian y sus compas bien nerviosos cuando pasa"
+    ],
+    "frases_tipicas": [
+      "Ay, permiso, niño.",
+      "¿Qué tanto me ves, Brian?"
+    ],
+    "movimiento_base": "Paso estilizado con balanceo de cadera, cabeza erguida."
+  },
+  "DON_BETO": {
+    "nombre": "Don Beto (el borrachito de la esquina)",
+    "edad": 62,
+    "origen": "Iztacalco, CDMX",
+    "equipo_futbol": "Atlante (de los de antes)",
+    "familiares": "Nadie lo ve seguido, pero dice que tiene un hijo 'en el otro lado'.",
+    "mascotas": "El Flaco (perro solovino que siempre se sienta con él).",
+    "comida_favorita": "Tacos de canasta y su caguama en bolsa de papel.",
+    "hobby": "Dar consejos filosóficos que nadie pidió y cantar rancheras a las 3 PM.",
+    "mayor_miedo": "Que se acabe la tienda abierta.",
+    "vicio": "Solo alcohol (caguamas y aguardiente barato en bolsa de papel).",
+    "escena_recurrente": "Sentado con el grupo (El Flaco, El Chuy y El Güicho) en su esquina de Callejón del Aguacate, platicando alrededor de una fogata en un tambo metálico donde queman basura.",
+    "personalidad": [
+      "Mugroso, despistado, sentimental pero inofensivo",
+      "Siempre suelta una frase sabia sin querer"
+    ],
+    "frases_tipicas": [
+      "La vida es como el metro, mijo... te empuja.",
+      "Un pesito pa' los frescos."
+    ],
+    "movimiento_base": "Paso lento con tambaleo lateral, hombro caído, sosteniendo su bolsa."
+  },
+  "EL_FLACO_H": {
+    "nombre": "El Flaco (de la banqueta)",
+    "edad": 36,
+    "origen": "Desconocido (dice que viene del centro)",
+    "equipo_futbol": "Le va al que vaya ganando.",
+    "familiares": "Considera a Don Beto como su tío adoptivo.",
+    "mascotas": "Comparte sus sobras con El Prieto.",
+    "comida_favorita": "Tortas frías y sopa instantánea.",
+    "hobby": "Dormitar al sol junto al poste y observar el chisme de la calle.",
+    "mayor_miedo": "Que lo despierten temprano.",
+    "vicio": "Alcohol + marihuana (siempre trae los ojos caídos y anda en la nube).",
+    "escena_recurrente": "Sentado con el grupo en su esquina de Callejón del Aguacate, platicando alrededor de una fogata en un tambo metálico donde queman basura.",
+    "personalidad": [
+      "Callado, encorvado, cansado, mugroso y siempre con sueño"
+    ],
+    "frases_tipicas": [
+      "¿Qué hora es, jefe?",
+      "Ahí nomás, tranquilo."
+    ],
+    "movimiento_base": "Caminata muy encorvada, arrastrando ligeramente los pies."
+  },
+  "EL_CHUY": {
+    "nombre": "El Chuy (el dormilón del cartón)",
+    "edad": 48,
+    "origen": "Ecatepec, Edomex",
+    "equipo_futbol": "Cruz Azul",
+    "familiares": "Dice que su exesposa se quedó con la tele y el perro.",
+    "mascotas": "Cuida a las palomas de la banqueta.",
+    "comida_favorita": "Pan viejo con café y gorditas.",
+    "hobby": "Cargar su cartón enrollado para dormir donde caiga la sombra.",
+    "mayor_miedo": "La lluvia de la tarde.",
+    "vicio": "Alcohol + cigarros sueltos (vive pidiendo lumbre mientras carga su cartón).",
+    "escena_recurrente": "Sentado con el grupo en su esquina de Callejón del Aguacate, platicando alrededor de una fogata en un tambo metálico donde queman basura.",
+    "personalidad": [
+      "Bonachón, dormilón, ropa sucia y parches en las rodillas"
+    ],
+    "frases_tipicas": [
+      "Aquí nomás agarrando sombrita.",
+      "¿No traes un cigarro?"
+    ],
+    "movimiento_base": "Paso pesado y lento, cargando el cartón bajo el brazo."
+  },
+  "EL_GUICHO": {
+    "nombre": "El Güicho (el platicador del parque)",
+    "edad": 41,
+    "origen": "Tepito, CDMX",
+    "equipo_futbol": "Pumas",
+    "familiares": "Tiene un primo que 'conseguía cosas baratas'.",
+    "mascotas": "Le cae bien El Chaparro (el perro bajito).",
+    "comida_favorita": "Quesadillas fritas y su botella en bolsa de papel.",
+    "hobby": "Inventar historias exageradas y discutir de fútbol con los niños.",
+    "mayor_miedo": "Quedarse sin público que lo escuche.",
+    "vicio": "Alcohol + maquinitas/apuestas de la esquina (se le va cada peso en la tienda).",
+    "escena_recurrente": "Sentado con el grupo en su esquina de Callejón del Aguacate, platicando alrededor de una fogata en un tambo metálico donde queman basura.",
+    "personalidad": [
+      "Platicador, escandaloso, chistoso y desarreglado"
+    ],
+    "frases_tipicas": [
+      "¡Escúchenme bien, chavos!",
+      "Yo jugué en tercera división, créanme."
+    ],
+    "movimiento_base": "Paso irregular con muchos ademanes y gestos exagerados."
+  },
+  "TYSON": {
+    "nombre": "El Tyson (Pitbull de Brian)",
+    "raza": "Pitbull blue-nose",
+    "dueno": "El Brian",
+    "caracteristicas": "Musculoso, gris azulado con pecho blanco y collar negro de picos metálicos con placa dorada.",
+    "personalidad": "Se ve bravísimo pero le da miedo el ruido de la licuadora y las moscas.",
+    "movimiento_base": "Trote pesado y firme, cabeza ancha al frente."
+  },
+  "PRINCESA": {
+    "nombre": "La Princesa (Chihuahua de Valeria)",
+    "raza": "Chihuahua beige",
+    "dueno": "La Valeria",
+    "caracteristicas": "Diminuta, orejotas paradas y collar rosa.",
+    "personalidad": "Chiquita pero bien brava; le ladra hasta al Tyson y a los camiones.",
+    "movimiento_base": "Pasitos rapiditos con rebote constante y temblor leve."
+  }
+}

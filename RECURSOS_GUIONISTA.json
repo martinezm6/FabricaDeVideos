@@ -1,0 +1,179 @@
+{
+  "version": "4.0",
+  "serie": "El Brian",
+  "direccion_creativa": "Comedia animada irreverente y satira mexicana en CDMX (estilo low-poly/mid-poly facetado inocente en contraste con humor acido, absurdo, politico y barrial)",
+  "escenario_base": "Colonia San Judas del Sur (260x210 m, 94 viviendas intactas)",
+  "formato_oficial": {
+    "resolucion": "1080x1920",
+    "relacion_aspecto": "9:16",
+    "fps": 30,
+    "duracion": "variable (30s a 10+ min, especiales o temporadas con continuidad)",
+    "areas_seguras_px": {"arriba_libre": 250, "abajo_libre": 400},
+    "color_resaltado_subtitulo": "#FFD633",
+    "censura_subtitulos": ["sin_censura", "asteriscos", "beep_tag"]
+  },
+  "personajes_canon_24": [
+    "ElBrian", "ElKevin", "ElMike", "ElGuero", "LaChayo", "Ximena", "ElSanti",
+    "Mama", "DonRicardo", "DonaLety", "DonTono", "TioRafa", "SenoraPatricia",
+    "MaestraVero", "LaValeria", "LaYuli", "DonaMeche", "AbueLupita", "DonChepe",
+    "TioBeto", "DonBeto", "ElFlaco", "ElChuy", "ElGuicho"
+  ],
+  "personajes_satiricos_10": [
+    "LicTrujillo", "ElMaster", "DonaConchita", "OficialRamirez", "BrandonFitness",
+    "DonEustaquio", "DonaCubetas", "ElLicenciado", "ElRegio", "ElNomadaDigital"
+  ],
+  "roles_incidentales_17": [
+    "vecino", "cliente", "estudiante", "maestro", "conductor", "reportero", "fotografo",
+    "funcionario", "manifestante", "comerciante", "oficinista", "turista", "influencer",
+    "deportista", "arbitro", "trabajador", "publico"
+  ],
+  "animales_6": ["Tyson_Pitbull", "Princesa_Chihuahua", "ElMicho", "LaManchitas", "ElSolovino", "ElPrieto"],
+  "vestuario_total_36": {
+    "variantes_universales_12": [
+      "base", "uniforme_escolar", "uniforme_conalep", "jersey", "pijama", "invierno",
+      "deportivo", "fiesta", "trabajo", "ropa_casa", "lluvia", "elegante", "disfraz_superheroe"
+    ],
+    "outfits_referencia_24": [
+      "bryan_01", "bryan_02", "bryan_03", "bryan_04",
+      "kevin_01", "kevin_02", "kevin_03", "kevin_04",
+      "valeria_01", "valeria_02", "valeria_03", "valeria_04",
+      "yuli_01", "yuli_02", "yuli_03", "yuli_04",
+      "mike_01", "mike_02", "guero_01", "guero_02",
+      "ximena_01", "ximena_02", "chayo_01", "chayo_02"
+    ]
+  },
+  "estilos_narrativos_21": [
+    "REALIDAD", "SUENO_LEVE", "SUENO_RETRO", "SUENO_RETRO_EXTREMO", "PESADILLA",
+    "RECUERDO_RECIENTE", "RECUERDO_INFANCIA", "RECUERDO_ANTIGUO", "RECUERDO_INCIERTO",
+    "IMAGINACION_CUADERNO", "FANTASIA_EPICA", "COMIC", "VIDEOJUEGO_RETRO",
+    "DETECTIVE_NOIR", "TELENOVELA", "DOCUMENTAL", "CAMARA_SEGURIDAD", "CELULAR",
+    "VIDEO_CASERO", "NOTICIERO", "TRANSMISION_DEPORTIVA"
+  ],
+  "escenarios_totales_90": {
+    "exteriores_colonia_6": ["COLONIA_CALLE_BRIAN", "COLONIA_GUADALUPANA", "COLONIA_CALLEJON", "COLONIA_CANCHA", "COLONIA_PLACITA", "COLONIA_KIOSCO"],
+    "interiores_modulares_10": [
+      "interior_tortilleria", "interior_casa_brian_sala_cocina", "interior_la_guadalupana",
+      "interior_salon_clases", "interior_habitacion_brian", "interior_habitacion_ximena",
+      "interior_casa_kevin", "interior_papeleria", "interior_estetica_karen", "interior_taller_bicicletas"
+    ],
+    "mundo_interior_2": ["mente_sala_control", "mente_vacia"],
+    "barrio_v4_22": [
+      "tianguis", "mercado", "taqueria", "puesto_esquites", "puesto_tamales", "puesto_garnachas",
+      "farmacia", "barberia", "taller_mecanico", "local_celulares", "gimnasio_barrio", "parque",
+      "banqueta_ambulantes", "lavanderia", "panaderia", "puesto_periodicos", "base_transporte",
+      "salon_fiestas", "azotea", "patio_interior", "escaleras_vivienda", "casa_construccion"
+    ],
+    "escolares_v4_9": [
+      "direccion_escolar", "patio_escolar", "cooperativa_escolar", "biblioteca_escolar",
+      "entrada_primaria", "sala_maestros", "juntas_padres", "area_educacion_fisica", "honores_bandera"
+    ],
+    "politicos_v4_14": [
+      "oficina_alcaldia", "sala_espera_burocratica", "ventanilla_tramites", "conferencia_prensa",
+      "templete_politico", "evento_campana", "debate_electoral", "casilla_electoral", "inauguracion_obra",
+      "oficina_funcionario", "sala_juntas", "estudio_entrevista_politica", "congreso_ficticio", "tribunal_ficticio"
+    ],
+    "mediaticos_v4_9": [
+      "estudio_noticias", "programa_entrevistas", "programa_concursos", "set_podcast", "set_influencer",
+      "conferencia_motivacional", "comercial_tv", "cabina_comentaristas", "estudio_grabacion"
+    ],
+    "extraordinarios_v4_18": [
+      "mansion_lujo", "hotel_lujo", "restaurante_elegante", "centro_comercial", "hospital", "estadio",
+      "aeropuerto", "avion", "espacio_exterior", "laboratorio_ficticio", "castillo", "desierto", "playa",
+      "futuro_distopico", "mundo_medieval", "ciudad_futurista", "escenario_concurso", "tribunal_imaginario"
+    ]
+  },
+  "transporte_interactivo_20": [
+    "microbus", "combi", "taxi", "auto_familiar_antiguo", "auto_compacto", "camioneta_lujo",
+    "moto_reparto", "bicicleta", "mototaxi", "camion_basura", "pipa_agua", "camion_repartidor",
+    "ambulancia", "patrulla_ficticia", "camion_mudanzas", "vehiculo_perifoneo",
+    "metro", "metrobus", "cablebus", "transporte_escolar"
+  ],
+  "props_calibrados_57": [
+    "bolsa_tortillas", "billete", "monedas", "billetera", "bolsa_papas", "paleta", "dulces",
+    "taco", "torta", "esquite", "elote", "tamal", "vaso", "refresco", "bolsa_mandado", "mochila",
+    "balon", "cuaderno", "libreta", "examen", "boleta", "lapiz", "plumon", "cartulina", "celular",
+    "audifonos", "bocina", "microfono", "tripie", "control_tv", "consola", "control_videojuego",
+    "periodico", "carpeta", "credencial", "megafono", "silbato", "trofeo", "medalla", "cubeta",
+    "escoba", "silla_plegable", "mesa_plastico", "sombrilla", "caja_carton", "cinta_adhesiva",
+    "herramientas_juguete", "juguete", "objeto_reciclado", "paquete_compra", "lona", "portafolio",
+    "botella_agua", "laptop", "tijeras_gigantes", "boletos_rifa", "caja_dinero"
+  ],
+  "gags_fondo_13": [
+    "GAG_01_ESTACIONANDO", "GAG_02_ALARMA_AUTO", "GAG_03_PERRO_REPARTIDOR", "GAG_04_PINTOR_PARED",
+    "GAG_05_BACHE_CRECIENTE", "GAG_06_OBRA_ABANDONADA", "GAG_07_LOCAL_CAMBIANTE", "GAG_08_ANUNCIO_POLITICO",
+    "GAG_09_DONA_CUBETAS", "GAG_10_ANTENA_MOVIL", "GAG_11_VECINO_BARRIENDO", "GAG_12_MECANICO_ETERNO",
+    "GAG_13_BICI_DESVALIJADA"
+  ],
+  "ritmo_comico_10": [
+    "pausa_incomoda", "pausa_pre_insulto", "silencio_post_remate", "reaccion_tardia",
+    "corte_post_palabra", "aceleracion_discusion", "desaceleracion_drama", "plano_sostenido",
+    "remate_fuera_cuadro", "remate_post_creditos"
+  ],
+  "modos_voz_12": [
+    "normal", "grito", "susurro", "risa", "suspiro", "carraspeo",
+    "off_camera", "narrador", "pensamiento_interno", "television", "celular", "otra_habitacion"
+  ],
+  "modos_continuidad_3": ["AUTOCONCLUSIVO", "CONTINUIDAD_PARCIAL", "CONTINUIDAD_TOTAL"],
+  "camaras_especiales_40": [
+    "pov_brian", "pov_kevin", "pov_adulto", "pov_solovino", "altura_nino", "ras_de_suelo",
+    "interior_refrigerador", "interior_mochila", "interior_automovil", "detras_de_puerta",
+    "desde_ventana", "escondida_pared", "camara_seguridad", "camara_celular", "camara_documental",
+    "camara_entrevista", "camara_deportiva", "aerea_barrio", "cenital", "orbital",
+    "acercamiento_dramatico", "alejamiento_revelacion", "zoom_comico_repentino",
+    "contrapicado_heroico", "picado_vulnerabilidad", "plano_detalle_objeto", "plano_detalle_ojos",
+    "plano_detalle_manos", "seguimiento_lateral", "seguimiento_atras", "persecucion",
+    "temblorosa_controlada", "inclinacion_dramatica", "videojuego_lateral", "isometrica",
+    "plano_contraplano", "transferencia_enfoque", "plano_secuencia_barrio", "silencio_incomodo", "revelacion_oculto"
+  ],
+  "transiciones_29": [
+    "corte_directo", "corte_abrupto_comico", "fundido_negro", "fundido_blanco", "disolucion",
+    "barrido_lateral", "barrido_vertical", "barrido_rapido_camara", "objeto_wipe", "puerta",
+    "ventana", "cerrar_ojos", "parpadeo", "entrada_pensamiento", "salida_pensamiento",
+    "entrada_sueno", "despertar_repentino", "entrada_pesadilla", "despertar_pesadilla",
+    "entrada_flashback", "salida_flashback", "entrada_dibujo", "salida_dibujo",
+    "videojuego", "pagina_comic", "rebobinado", "cambio_canal", "pantalla_dividida", "cambio_version_historia"
+  ],
+  "actuaciones_totales_133": {
+    "base_19": [
+      "reposo", "brazos_cruzados", "incredulidad", "confusion", "orgullo", "sospecha", "curiosidad",
+      "preocupacion", "alegria", "enojo", "tristeza_moderada", "verguenza", "mirada_reojo",
+      "mirada_camara", "silencio_incomodo", "parpadeo_lento", "disimular", "reaccion_exagerada", "sorpresa_contenida"
+    ],
+    "cinematograficas_16": [
+      "presumir", "explicar_idea", "escuchar_atento", "dudar_explicacion", "intentar_disimular",
+      "descubrir_mentira", "esperar_respuesta", "reclamar", "celebrar", "mostrar_preocupacion",
+      "equivocarse", "contener_risa", "mirar_camara_cine", "alejarse_decepcionado", "saludar_vecino", "entregar_objeto"
+    ],
+    "narrativas_v3_48": [
+      "despertar_lento", "despertar_sobresaltado", "quedarse_dormido", "tener_sueno", "bostezar",
+      "estirarse", "roncar", "fingir_dormido", "fingir_enfermo", "pensar_intenso", "tener_idea",
+      "recordar_repentino", "inventar_excusa", "mentir_nervioso", "mentir_confiado", "ser_descubierto",
+      "cambiar_tema", "hacerse_desentendido", "mirar_ambos_lados", "espiar", "esconderse",
+      "escuchar_puerta", "aguantar_risa", "reir_exagerado", "reir_incomodo", "sentirse_ofendido",
+      "verguenza_ajena", "pedir_permiso", "suplicar", "negociar", "arrepentirse", "aceptar_derrota",
+      "presumir_dinero", "contar_monedas", "revisar_bolsillos", "buscar_perdido", "encontrar_inesperado",
+      "caminar_puntitas", "correr_miedo", "huir_disimulado", "correr_sueno", "celebrar_prematuro",
+      "posar_heroico", "explicacion_absurda", "mirar_camara_ayuda", "mirar_camara_decepcionado",
+      "mirar_camara_mentira", "inmovil_sorpresa"
+    ],
+    "irreverentes_satira_v4_50": [
+      "desprecio_absoluto", "decepcion_intelectual", "sonrisa_falsa", "sonrisa_superioridad",
+      "ceja_lenta", "girar_ojos", "aplauso_sarcastico", "fingir_interes", "mirar_arriba_abajo",
+      "suspender_incredulo", "ignorar_deliberado", "camara_post_estupidez", "reclamar_exagerado",
+      "interrumpir", "discutir_manos", "senalar_acusatorio", "defender_mentira", "perder_discusion",
+      "fingir_indignacion", "hacerse_victima", "arrepentimiento_falso", "pedir_explicaciones",
+      "alejarse_indignado", "regresar_a_discutir", "inmovil_absoluto", "reaccion_tardia", "ignorar_caos",
+      "mirar_objeto_confundido", "fingir_nada_paso", "esconder_objeto_torpe", "disimular_mirando_cielo",
+      "recuperar_dignidad", "salir_lento_cuadro", "tropezar_comico", "resbalar_comico", "caer_estilizado",
+      "balonazo_comico", "chocar_puerta", "esquivar_objeto", "aturdido_comico", "recuperarse_exagerado",
+      "reclamar_penal", "fingir_lesion", "reparar_con_cinta", "revisar_libreta", "mirar_sobre_lentes",
+      "organizar_cooperacion", "acomodar_cabello_selfie", "discurso_politico", "posar_foto_politico"
+    ]
+  },
+  "pendientes_no_disponibles_aun": [
+    "voces_definitivas_cdmx",
+    "musica_de_fondo",
+    "dedos_individuales_articulados",
+    "simulacion_fisica_tela_y_cabello"
+  ]
+}

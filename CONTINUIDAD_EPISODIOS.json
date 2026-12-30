@@ -1,0 +1,19 @@
+{
+  "version": "4.0",
+  "modos_soportados": {
+    "AUTOCONCLUSIVO": "La historia termina sin modificar permanentemente el universo oficial.",
+    "CONTINUIDAD_PARCIAL": "Se conservan únicamente los acontecimientos, deudas, relaciones o gags declarados explícitamente en 'consecuencias_permanentes'.",
+    "CONTINUIDAD_TOTAL": "Los acontecimientos principales, daños, cambios de estado y relaciones alteran directamente episodios posteriores."
+  },
+  "regla_oro": "Los sueños, pesadillas, cutaways, imaginaciones, parodias y recuerdos falsos JAMÁS se vuelven oficiales salvo declaración explícita en el guion.",
+  "estado_actual_colonia": {
+    "episodios_registrados": 0,
+    "nivel_bache_principal": 1,
+    "cubetas_dona_cubetas": 3,
+    "giro_local_cambiante": "Taquería Express",
+    "piezas_faltantes_bicicleta_encadenada": 1,
+    "promesas_lic_trujillo_incumplidas": 14,
+    "cambios_vivienda_autorizados": []
+  },
+  "historial_episodios": []
+}

@@ -1,0 +1,53 @@
+{
+  "BRIAN": {
+    "nombre": "El Brian",
+    "motor": "chatterbox",
+    "ref": "assets/mi_voz.wav",
+    "exaggeration": 0.65,
+    "cfg_weight": 0.50,
+    "color_etiqueta": "#d62828",
+    "nota": "Tu propia voz clonada en Chatterbox (MIT, local en RTX 4070)."
+  },
+  "KEVIN": {
+    "nombre": "El Kevin",
+    "motor": "edge",
+    "voz": "es-US-AlonsoNeural",
+    "rate": "+6%",
+    "color_etiqueta": "#1d70b8",
+    "nota": "Voz masculina distinta e inocente/nerviosa."
+  },
+  "LETY": {
+    "nombre": "Doña Lety",
+    "motor": "edge",
+    "voz": "es-MX-DaliaNeural",
+    "rate": "-6%",
+    "pitch": "-12Hz",
+    "color_etiqueta": "#7b2cbf",
+    "nota": "Voz femenina mexicana real, un poco más grave/seria para señora de tiendita."
+  },
+  "MAMA": {
+    "nombre": "Mamá",
+    "motor": "edge",
+    "voz": "es-US-PalomaNeural",
+    "rate": "-2%",
+    "pitch": "-4Hz",
+    "color_etiqueta": "#386641",
+    "nota": "Voz femenina mexicana cálida pero directa para la mamá de Brian."
+  },
+  "NARRADOR": {
+    "nombre": "Narrador",
+    "motor": "edge",
+    "voz": "es-MX-JorgeNeural",
+    "rate": "+0%",
+    "color_etiqueta": "#1b7a5c",
+    "nota": "Voz extra guardada para futuros Reels."
+  },
+  "VECINA": {
+    "nombre": "Vecina",
+    "motor": "edge",
+    "voz": "es-US-PalomaNeural",
+    "rate": "+2%",
+    "color_etiqueta": "#e76f51",
+    "nota": "Voz femenina extra guardada para futuros Reels."
+  }
+}
