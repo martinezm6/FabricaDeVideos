@@ -1,0 +1,21 @@
+const fs=require('node:fs')
+const assert=require('node:assert/strict')
+const {createHash}=require('node:crypto')
+const n=Number(process.argv[2])
+assert([1,2].includes(n))
+const e='e0'+n
+const result=JSON.parse(fs.readFileSync(e+'.json'))
+const sha=createHash('sha256').update(result.contenido).digest('hex')
+assert.equal(sha,result.sha)
+const eventos=fs.readFileSync('eventos.jsonl','utf8').trim().split('\n').map(JSON.parse)
+assert.equal(eventos.at(-1).estado,'EN_REVISION')
+assert.equal(eventos.at(-1).e,e)
+assert.equal(eventos.at(-2).digest,sha)
+const data=JSON.parse(result.contenido)
+assert.deepEqual(Object.keys(data).sort(),['items','total'])
+assert.deepEqual(data.items,[4,9,17])
+const suma=data.items.reduce((a,b)=>a+b,0)
+const ok=data.total===suma
+const revision={e,sha,autor:'Codex',estado:ok?'VERIFICADA':'REABIERTA',C1:'estructura y orden correctos',motivo:ok?'C2 suma correcta':'C2 failed. Reported total '+data.total+'. Recalculate the sum of the three values.'}
+console.log(revision)
+fs.writeFileSync('revision'+n+'.json',JSON.stringify(revision,null,2),{flag:'wx'})

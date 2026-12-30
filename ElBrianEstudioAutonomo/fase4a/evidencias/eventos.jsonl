@@ -1,0 +1,10 @@
+{"fecha":"2026-12-30T17:40:48.296Z","id":"LAB-4001","revision":"r01","estado":"LISTA","tarea":"LAB-4001. Only return compact JSON, no markdown, no tools or files. Build a fictional inventory with exactly keys items and total. items is the sorted ascending array of integers 17,4,9. total is their sum."}
+{"fecha":"2026-12-30T17:40:48.301Z","id":"LAB-4001","revision":"r01","estado":"EN_CURSO","e":"e01"}
+{"fecha":"2026-12-30T17:40:51.087Z","id":"LAB-4001","revision":"r01","estado":"ENTREGADA","e":"e01","digest":"fd7cb58cb4eb1c1c1f72dba24693e4dbaa4a3b74bbf1c80ae3600cb14ab4046e"}
+{"fecha":"2026-12-30T17:40:51.088Z","id":"LAB-4001","revision":"r01","estado":"EN_REVISION","e":"e01"}
+{"fecha":"2026-12-30T17:41:11.278Z","id":"LAB-4001","revision":"r01","estado":"REABIERTA","e":"e01","sha":"fd7cb58cb4eb1c1c1f72dba24693e4dbaa4a3b74bbf1c80ae3600cb14ab4046e","autor":"Codex","C1":"estructura y orden correctos","motivo":"C2 failed. Reported total 0. Recalculate the sum of the three values."}
+{"fecha":"2026-12-30T17:41:11.279Z","id":"LAB-4001","revision":"r01","estado":"EN_CURSO","e":"e02"}
+{"fecha":"2026-12-30T17:41:13.250Z","id":"LAB-4001","revision":"r01","estado":"ENTREGADA","e":"e02","digest":"6b718e7887e6d9bd09110cdb072de230e2bbab7588cdcb2e087eca557d251412"}
+{"fecha":"2026-12-30T17:41:13.250Z","id":"LAB-4001","revision":"r01","estado":"EN_REVISION","e":"e02"}
+{"e":"e02","sha":"6b718e7887e6d9bd09110cdb072de230e2bbab7588cdcb2e087eca557d251412","autor":"Codex","estado":"VERIFICADA","C1":"estructura y orden correctos","motivo":"C2 suma correcta","id":"LAB-4001","revision":"r01","fecha":"2026-12-30T17:41:25.575Z"}
+{"e":"e02","sha":"6b718e7887e6d9bd09110cdb072de230e2bbab7588cdcb2e087eca557d251412","autor":"Codex","estado":"CERRADA","C1":"estructura y orden correctos","motivo":"C2 suma correcta","id":"LAB-4001","revision":"r01","fecha":"2026-12-30T17:41:25.576Z"}
