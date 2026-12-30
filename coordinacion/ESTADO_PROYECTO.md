@@ -40,3 +40,6 @@ Corte inicial del 29 de diciembre de 2026, CDMX · Codex · Protocolo 1.0 · Mot
 - Instalación documental en AGENTS.md, GEMINI.md y coordinacion/. Sin cambios previstos en motor, guiones ni recursos. No hay monitoreo automático.
 
 En el siguiente corte indica fecha, responsable, versiones, IDs abiertos y cerrados, evidencia, bloqueos, reservas y siguiente acción por rol.
+
+## 2026-12-30T00:20:18.3033654-06:00 · Codex · EB-T-0008/r01/e01
+Protocolo 1.1 sobre main ee8f759. Codex integra y verifica cada commit. Antigravity debe releer la sección Git al retomar y entregar rutas con huellas. EB-T-0003 sigue separado. Sin cambios de canon ni cierres técnicos. Pendiente revisión de Manuel y publicación del protocolo.

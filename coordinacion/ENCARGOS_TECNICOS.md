@@ -48,3 +48,8 @@ EB-T-0006/r1 · 2026-12-30T00:12:38.9963753-06:00 · C1 main inicializada, git c
 Manuel autoriza segundo commit sin reescritura. Base ce4a8cc. Reserva 5d5c99ae-c9c1-4d53-8448-997ce80ddce8 sobre .git/, .gitignore y coordinacion/ENCARGOS_TECNICOS.md. C1 excluir resultados generados solo del índice. C2 preservar pruebas reproducibles y comprobar archivos locales y rama remota.
 
 EB-T-0007/r1 · 2026-12-30T00:18:16.8243075-06:00 · C1 y C2 locales comprobados con git diff --cached y Test-Path. Los 576 PNG y 230 JSON retirados siguen en disco. Se conservan scripts, guiones e informes Markdown. Rutas liberadas al archivar reserva. Comprobar publicación comparando git rev-parse HEAD y git ls-remote origin refs/heads/main.
+
+## EB-T-0008/r01 · Codex · EN_CURSO · 2026-12-30T00:19:41.3951217-06:00
+Manuel solicita coordinar Git entre agentes. Base ee8f759, protocolo 1.0. Reserva 4715676b-cb40-4686-9dab-409b6fea2503 en coordinacion/ para PROTOCOLO_TRABAJO.md, ENCARGOS_TECNICOS.md y ESTADO_PROYECTO.md. C1 separar rutas e índice. C2 definir integración, conflictos y relevo.
+
+2026-12-30T00:20:18.3033654-06:00 · Codex · EB-T-0008/r01/e01 · ENTREGADA para revisión de Manuel. Protocolo 1.1 SHA-256 7A34568DBDF2E85EE0C637BB4ED9FF89A312683ED684F765814D011E3EE7B345. C1 y C2 documentados. Solo cambios de documentación. Rutas liberadas al archivar la reserva.
