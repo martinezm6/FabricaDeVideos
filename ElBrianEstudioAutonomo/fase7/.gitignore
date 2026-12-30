@@ -1,0 +1,10 @@
+*.local
+*.stop*
+EMERGENCIA
+*.fin
+*.log
+*.jsonl
+recepcion-*.json
+ensayo-monitor-*/
+motor/*/
+.env*
