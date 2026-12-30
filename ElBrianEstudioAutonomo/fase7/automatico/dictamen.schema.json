@@ -1,0 +1,1 @@
+{"type":"object","properties":{"estado":{"type":"string","enum":["REABIERTA","VERIFICADA"]},"suma":{"type":"integer"}},"required":["estado","suma"],"additionalProperties":false}

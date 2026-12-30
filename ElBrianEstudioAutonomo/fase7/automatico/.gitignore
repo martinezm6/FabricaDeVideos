@@ -1,0 +1,8 @@
+*.local
+*.fin
+*.part
+*.log
+*.jsonl
+ensayo-monitor-*/
+EMERGENCIA
+.env*
