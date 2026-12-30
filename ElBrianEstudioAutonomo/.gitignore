@@ -1,0 +1,12 @@
+*.sqlite*
+*.lock
+*.fin
+*.log
+.env*
+node_modules/
+ensayo-*/
+run-*/
+exchange/
+fase1/*.json*
+fase2/historial.json
+PAUSA

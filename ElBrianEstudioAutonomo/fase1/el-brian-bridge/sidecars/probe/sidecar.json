@@ -1,0 +1,1 @@
+{"command":"C:\\Program Files\\nodejs\\node.exe","args":["probe.cjs"],"restart_policy":"never","display_name":"El Brian Bridge","description":"Solo verifica solicitudes sinteticas locales durante 10 minutos."}
