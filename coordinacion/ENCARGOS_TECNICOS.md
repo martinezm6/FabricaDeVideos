@@ -43,3 +43,8 @@ Reproducir primero, corregir solo fallos demostrados y repetir pruebas. Usar cas
 Manuel solicita Git y su repo GitHub. Reserva b10672c6-9544-4bfa-b42c-818708d5ce58 sobre .git/, .gitignore y coordinacion/ENCARGOS_TECNICOS.md. Base sin Git. C1 verificar rama y exclusiones. C2 verificar destino e historial antes de sincronizar.
 
 EB-T-0006/r1 · 2026-12-30T00:12:38.9963753-06:00 · C1 main inicializada, git check-ignore confirma exclusiones de .env, MP4, respaldos y reservas. C2 origin martinezm6/FabricaDeVideos sin referencias en git ls-remote. Se libera la edición de archivos. Siguiente paso verificar el primer commit contra origin/main con git ls-remote.
+
+## EB-T-0007/r1 · Codex · EN_CURSO · 2026-12-30T00:17:50.8592409-06:00
+Manuel autoriza segundo commit sin reescritura. Base ce4a8cc. Reserva 5d5c99ae-c9c1-4d53-8448-997ce80ddce8 sobre .git/, .gitignore y coordinacion/ENCARGOS_TECNICOS.md. C1 excluir resultados generados solo del índice. C2 preservar pruebas reproducibles y comprobar archivos locales y rama remota.
+
+EB-T-0007/r1 · 2026-12-30T00:18:16.8243075-06:00 · C1 y C2 locales comprobados con git diff --cached y Test-Path. Los 576 PNG y 230 JSON retirados siguen en disco. Se conservan scripts, guiones e informes Markdown. Rutas liberadas al archivar reserva. Comprobar publicación comparando git rev-parse HEAD y git ls-remote origin refs/heads/main.

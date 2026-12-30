@@ -31,3 +31,12 @@ desktop.ini
 /*.png
 *.log
 /coordinacion/*.lock*
+
+# Resultados de auditoría y pruebas. Conservar scripts reproducibles.
+/coordinacion/evidencias/**/*
+!/coordinacion/evidencias/**/
+!/coordinacion/evidencias/**/*.py
+/reporte_*.json
+/personajes/preview_*.png
+/personajes/validacion_*.png
+/personajes/tour_*.png
