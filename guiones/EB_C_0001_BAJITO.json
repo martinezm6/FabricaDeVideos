@@ -1,0 +1,1001 @@
+{
+  "episodio_id": "EB_C_0001_BAJITO",
+  "titulo": "Bajito",
+  "tipo_continuidad": "AUTOCONCLUSIVO",
+  "sinopsis": "Prueba sin canon. Brian inventa un encargo de su mamá y Doña Lety le sigue el juego.",
+  "consecuencias_permanentes": [],
+  "semilla": 901,
+  "fps": 30,
+  "tomas": [
+    {
+      "id": "B01",
+      "duracion_segundos": 6.0,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": "mostrador_dos",
+      "personajes": [
+        {
+          "id": "DonaLety",
+          "pos": "detras_mostrador",
+          "mirada": "ElBrian"
+        },
+        {
+          "id": "ElBrian",
+          "pos": "cliente_mostrador_1",
+          "mirada": "DonaLety"
+        }
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo",
+      "acciones": [
+        {
+          "personaje": "ElBrian",
+          "accion": "orgullo",
+          "inicio_s": 0,
+          "fin_s": 6.0
+        }
+      ],
+      "dialogos": [
+        {
+          "id": "L01",
+          "personaje": "ElBrian",
+          "inicio_s": 0.4,
+          "duracion_s": 5.251,
+          "modo": "normal",
+          "texto": "Doña Lety, me da un refresco, porfa. Dice mi mamá que se lo apunte.",
+          "fonemas": [
+            {
+              "t_inicio_s": 0.0,
+              "t_fin_s": 0.03,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.03,
+              "t_fin_s": 0.07,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.07,
+              "t_fin_s": 0.18,
+              "forma": "E"
+            },
+            {
+              "t_inicio_s": 0.18,
+              "t_fin_s": 0.25,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.25,
+              "t_fin_s": 0.33,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.33,
+              "t_fin_s": 0.53,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 0.53,
+              "t_fin_s": 0.81,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.81,
+              "t_fin_s": 0.98,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.98,
+              "t_fin_s": 1.06,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.06,
+              "t_fin_s": 1.13,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 1.13,
+              "t_fin_s": 1.25,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.25,
+              "t_fin_s": 1.32,
+              "forma": "E"
+            },
+            {
+              "t_inicio_s": 1.32,
+              "t_fin_s": 1.39,
+              "forma": "F"
+            },
+            {
+              "t_inicio_s": 1.39,
+              "t_fin_s": 1.6,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.6,
+              "t_fin_s": 1.67,
+              "forma": "G"
+            },
+            {
+              "t_inicio_s": 1.67,
+              "t_fin_s": 1.74,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 1.74,
+              "t_fin_s": 2.09,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 2.09,
+              "t_fin_s": 2.28,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 2.28,
+              "t_fin_s": 2.35,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 2.35,
+              "t_fin_s": 2.49,
+              "forma": "E"
+            },
+            {
+              "t_inicio_s": 2.49,
+              "t_fin_s": 2.56,
+              "forma": "G"
+            },
+            {
+              "t_inicio_s": 2.56,
+              "t_fin_s": 2.7,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 2.7,
+              "t_fin_s": 3.54,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 3.54,
+              "t_fin_s": 3.62,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 3.62,
+              "t_fin_s": 4.08,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 4.08,
+              "t_fin_s": 4.11,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 4.11,
+              "t_fin_s": 4.19,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 4.19,
+              "t_fin_s": 4.29,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 4.29,
+              "t_fin_s": 4.58,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 4.58,
+              "t_fin_s": 4.64,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 4.64,
+              "t_fin_s": 4.7,
+              "forma": "E"
+            },
+            {
+              "t_inicio_s": 4.7,
+              "t_fin_s": 4.76,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 4.76,
+              "t_fin_s": 4.88,
+              "forma": "E"
+            },
+            {
+              "t_inicio_s": 4.88,
+              "t_fin_s": 4.95,
+              "forma": "F"
+            },
+            {
+              "t_inicio_s": 4.95,
+              "t_fin_s": 5.03,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 5.03,
+              "t_fin_s": 5.13,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 5.13,
+              "t_fin_s": 5.2,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 5.2,
+              "t_fin_s": 5.25,
+              "forma": "X"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "duracion_segundos": 2.2,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": {
+        "tipo": "primer_plano",
+        "objetivo": "DonaLety"
+      },
+      "personajes": [
+        {
+          "id": "DonaLety",
+          "pos": "detras_mostrador",
+          "mirada": "ElBrian"
+        },
+        {
+          "id": "ElBrian",
+          "pos": "cliente_mostrador_1",
+          "mirada": "DonaLety"
+        }
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo",
+      "acciones": [
+        {
+          "personaje": "DonaLety",
+          "accion": "sospecha",
+          "inicio_s": 0,
+          "fin_s": 2.2
+        }
+      ],
+      "dialogos": [
+        {
+          "id": "L02",
+          "personaje": "DonaLety",
+          "inicio_s": 0.3333,
+          "duracion_s": 1.342,
+          "modo": "normal",
+          "texto": "¿Y por qué no vino ella?",
+          "fonemas": [
+            {
+              "t_inicio_s": 0.0,
+              "t_fin_s": 0.03,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.03,
+              "t_fin_s": 0.1,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.1,
+              "t_fin_s": 0.16,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.16,
+              "t_fin_s": 0.22,
+              "forma": "F"
+            },
+            {
+              "t_inicio_s": 0.22,
+              "t_fin_s": 0.3,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.3,
+              "t_fin_s": 0.45,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.45,
+              "t_fin_s": 0.52,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 0.52,
+              "t_fin_s": 0.6,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.6,
+              "t_fin_s": 0.7,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.7,
+              "t_fin_s": 0.84,
+              "forma": "E"
+            },
+            {
+              "t_inicio_s": 0.84,
+              "t_fin_s": 0.91,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.91,
+              "t_fin_s": 0.98,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 0.98,
+              "t_fin_s": 1.05,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.05,
+              "t_fin_s": 1.26,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 1.26,
+              "t_fin_s": 1.33,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.33,
+              "t_fin_s": 1.34,
+              "forma": "X"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "duracion_segundos": 4.5,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": {
+        "tipo": "primer_plano",
+        "objetivo": "ElBrian"
+      },
+      "personajes": [
+        {
+          "id": "DonaLety",
+          "pos": "detras_mostrador",
+          "mirada": "ElBrian"
+        },
+        {
+          "id": "ElBrian",
+          "pos": "cliente_mostrador_1",
+          "mirada": "DonaLety"
+        }
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo",
+      "acciones": [
+        {
+          "personaje": "ElBrian",
+          "accion": "explicar_idea",
+          "inicio_s": 0,
+          "fin_s": 4.5
+        }
+      ],
+      "dialogos": [
+        {
+          "id": "L03",
+          "personaje": "ElBrian",
+          "inicio_s": 0.2,
+          "duracion_s": 3.865,
+          "modo": "nervioso",
+          "texto": "Es que amaneció sin voz. No le sale ni una palabra.",
+          "fonemas": [
+            {
+              "t_inicio_s": 0.0,
+              "t_fin_s": 0.02,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.02,
+              "t_fin_s": 0.09,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 0.09,
+              "t_fin_s": 0.3,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.3,
+              "t_fin_s": 0.38,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.38,
+              "t_fin_s": 0.45,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.45,
+              "t_fin_s": 0.52,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.52,
+              "t_fin_s": 0.58,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.58,
+              "t_fin_s": 0.84,
+              "forma": "F"
+            },
+            {
+              "t_inicio_s": 0.84,
+              "t_fin_s": 0.98,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.98,
+              "t_fin_s": 1.09,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 1.09,
+              "t_fin_s": 1.41,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.41,
+              "t_fin_s": 2.31,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 2.31,
+              "t_fin_s": 2.38,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 2.38,
+              "t_fin_s": 2.45,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 2.45,
+              "t_fin_s": 2.52,
+              "forma": "E"
+            },
+            {
+              "t_inicio_s": 2.52,
+              "t_fin_s": 2.73,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 2.73,
+              "t_fin_s": 2.8,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 2.8,
+              "t_fin_s": 3.08,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 3.08,
+              "t_fin_s": 3.15,
+              "forma": "F"
+            },
+            {
+              "t_inicio_s": 3.15,
+              "t_fin_s": 3.21,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 3.21,
+              "t_fin_s": 3.27,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 3.27,
+              "t_fin_s": 3.35,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 3.35,
+              "t_fin_s": 3.42,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 3.42,
+              "t_fin_s": 3.56,
+              "forma": "H"
+            },
+            {
+              "t_inicio_s": 3.56,
+              "t_fin_s": 3.69,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 3.69,
+              "t_fin_s": 3.81,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 3.81,
+              "t_fin_s": 3.86,
+              "forma": "X"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "duracion_segundos": 3.0,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": {
+        "tipo": "primer_plano",
+        "objetivo": "DonaLety"
+      },
+      "personajes": [
+        {
+          "id": "DonaLety",
+          "pos": "detras_mostrador",
+          "mirada": "ElBrian"
+        },
+        {
+          "id": "ElBrian",
+          "pos": "cliente_mostrador_1",
+          "mirada": "DonaLety"
+        }
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo",
+      "acciones": [
+        {
+          "personaje": "DonaLety",
+          "accion": "brazos_cruzados",
+          "inicio_s": 0,
+          "fin_s": 3.0
+        }
+      ],
+      "dialogos": [
+        {
+          "id": "L04",
+          "personaje": "DonaLety",
+          "inicio_s": 0.1667,
+          "duracion_s": 1.692,
+          "modo": "normal",
+          "texto": "¿Y cómo te pidió el refresco?",
+          "fonemas": [
+            {
+              "t_inicio_s": 0.0,
+              "t_fin_s": 0.04,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.04,
+              "t_fin_s": 0.08,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.08,
+              "t_fin_s": 0.16,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.16,
+              "t_fin_s": 0.28,
+              "forma": "D"
+            },
+            {
+              "t_inicio_s": 0.28,
+              "t_fin_s": 0.33,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 0.33,
+              "t_fin_s": 0.43,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.43,
+              "t_fin_s": 0.75,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.75,
+              "t_fin_s": 0.82,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 0.82,
+              "t_fin_s": 0.89,
+              "forma": "E"
+            },
+            {
+              "t_inicio_s": 0.89,
+              "t_fin_s": 1.03,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.03,
+              "t_fin_s": 1.1,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 1.1,
+              "t_fin_s": 1.17,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.17,
+              "t_fin_s": 1.24,
+              "forma": "G"
+            },
+            {
+              "t_inicio_s": 1.24,
+              "t_fin_s": 1.31,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.31,
+              "t_fin_s": 1.59,
+              "forma": "F"
+            },
+            {
+              "t_inicio_s": 1.59,
+              "t_fin_s": 1.66,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.66,
+              "t_fin_s": 1.69,
+              "forma": "X"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "duracion_segundos": 4.5,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": {
+        "tipo": "primer_plano",
+        "objetivo": "ElBrian"
+      },
+      "personajes": [
+        {
+          "id": "DonaLety",
+          "pos": "detras_mostrador",
+          "mirada": "ElBrian"
+        },
+        {
+          "id": "ElBrian",
+          "pos": "cliente_mostrador_1",
+          "mirada": "DonaLety"
+        }
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo",
+      "acciones": [
+        {
+          "personaje": "ElBrian",
+          "accion": "intentar_disimular",
+          "inicio_s": 0,
+          "fin_s": 4.5
+        }
+      ],
+      "dialogos": [
+        {
+          "id": "L05",
+          "personaje": "ElBrian",
+          "inicio_s": 0.2,
+          "duracion_s": 1.111,
+          "modo": "normal",
+          "texto": "Así, mire.",
+          "fonemas": [
+            {
+              "t_inicio_s": 0.0,
+              "t_fin_s": 0.47,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.47,
+              "t_fin_s": 0.68,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.68,
+              "t_fin_s": 1.07,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.07,
+              "t_fin_s": 1.11,
+              "forma": "X"
+            }
+          ]
+        },
+        {
+          "id": "L06",
+          "personaje": "ElBrian",
+          "inicio_s": 1.7667,
+          "duracion_s": 2.107,
+          "modo": "susurro",
+          "texto": "Brian, tráeme un refresco.",
+          "fonemas": [
+            {
+              "t_inicio_s": 0.0,
+              "t_fin_s": 0.04,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.04,
+              "t_fin_s": 0.14,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.14,
+              "t_fin_s": 0.19,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.19,
+              "t_fin_s": 0.23,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 0.23,
+              "t_fin_s": 0.37,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.37,
+              "t_fin_s": 0.44,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 0.44,
+              "t_fin_s": 0.58,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.58,
+              "t_fin_s": 0.86,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.86,
+              "t_fin_s": 0.91,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.91,
+              "t_fin_s": 1.09,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 1.09,
+              "t_fin_s": 1.16,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.16,
+              "t_fin_s": 1.26,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 1.26,
+              "t_fin_s": 1.31,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 1.31,
+              "t_fin_s": 1.56,
+              "forma": "F"
+            },
+            {
+              "t_inicio_s": 1.56,
+              "t_fin_s": 2.05,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 2.05,
+              "t_fin_s": 2.1,
+              "forma": "X"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "duracion_segundos": 4.5,
+      "escenario": "interior_la_guadalupana",
+      "estilo": "REALIDAD",
+      "hora": "tarde",
+      "clima": "despejado",
+      "camara": "mostrador_dos",
+      "personajes": [
+        {
+          "id": "DonaLety",
+          "pos": "detras_mostrador",
+          "mirada": "ElBrian"
+        },
+        {
+          "id": "ElBrian",
+          "pos": "cliente_mostrador_1",
+          "mirada": "DonaLety"
+        }
+      ],
+      "transicion_entrada": "corte_directo",
+      "transicion_salida": "corte_directo",
+      "acciones": [
+        {
+          "personaje": "ElBrian",
+          "accion": "confusion",
+          "inicio_s": 1.45,
+          "fin_s": 4.5
+        }
+      ],
+      "dialogos": [
+        {
+          "id": "L07",
+          "personaje": "DonaLety",
+          "inicio_s": 0.4,
+          "duracion_s": 0.903,
+          "modo": "susurro",
+          "texto": "No te fío.",
+          "fonemas": [
+            {
+              "t_inicio_s": 0.0,
+              "t_fin_s": 0.03,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.03,
+              "t_fin_s": 0.46,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.46,
+              "t_fin_s": 0.6,
+              "forma": "G"
+            },
+            {
+              "t_inicio_s": 0.6,
+              "t_fin_s": 0.88,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.88,
+              "t_fin_s": 0.9,
+              "forma": "X"
+            }
+          ]
+        },
+        {
+          "id": "L08",
+          "personaje": "ElBrian",
+          "inicio_s": 1.8,
+          "duracion_s": 0.603,
+          "modo": "normal",
+          "texto": "¿Mande?",
+          "fonemas": [
+            {
+              "t_inicio_s": 0.0,
+              "t_fin_s": 0.01,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.01,
+              "t_fin_s": 0.06,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.06,
+              "t_fin_s": 0.17,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.17,
+              "t_fin_s": 0.22,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 0.22,
+              "t_fin_s": 0.4,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.4,
+              "t_fin_s": 0.47,
+              "forma": "C"
+            },
+            {
+              "t_inicio_s": 0.47,
+              "t_fin_s": 0.54,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.54,
+              "t_fin_s": 0.6,
+              "forma": "X"
+            }
+          ]
+        },
+        {
+          "id": "L09",
+          "personaje": "DonaLety",
+          "inicio_s": 2.8,
+          "duracion_s": 0.76,
+          "modo": "normal",
+          "texto": "¡Que no te fío!",
+          "fonemas": [
+            {
+              "t_inicio_s": 0.0,
+              "t_fin_s": 0.01,
+              "forma": "X"
+            },
+            {
+              "t_inicio_s": 0.01,
+              "t_fin_s": 0.17,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.17,
+              "t_fin_s": 0.25,
+              "forma": "A"
+            },
+            {
+              "t_inicio_s": 0.25,
+              "t_fin_s": 0.38,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.38,
+              "t_fin_s": 0.45,
+              "forma": "G"
+            },
+            {
+              "t_inicio_s": 0.45,
+              "t_fin_s": 0.73,
+              "forma": "B"
+            },
+            {
+              "t_inicio_s": 0.73,
+              "t_fin_s": 0.75,
+              "forma": "X"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
