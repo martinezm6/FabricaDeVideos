@@ -20,3 +20,6 @@ Solicitud directa de subir a GitHub todos los cambios de la carpeta activa segú
 
 ## EB-D-0005 · APROBADA · Manuel · 2026-12-30T16:57:08.7993394-06:00
 Solicitud directa de publicar todo lo versionable en GitHub y avanzar con EB-T-0005. Se autoriza el desarrollo del progreso visible y sus pruebas aisladas. Sin cambios de canon, audio ni producción completa.
+
+## EB-D-0006 · APROBADA · Manuel · 2026-12-30T18:20:54.8806275-06:00
+Manuel solicitó publicar todo lo versionable y revisar los pendientes técnicos y creativos. Incluye V5.0.9 y coordinación. La propuesta de siguiente paso queda para revisión de Manuel.

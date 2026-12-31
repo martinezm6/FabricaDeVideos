@@ -94,3 +94,33 @@ Sustituye la propuesta r01 al ampliar criterios. EB-D-0005. Responsable Antigrav
 - C3. Comprobar ejecución limpia, reanudación y aciertos completos de caché sin doble conteo. Conservar reportes por intento, rechazo de resultados obsoletos, duración e imagen frente al control. Evitar bloqueo de salida de Blender. Incluir comandos y evidencia por criterio.
 - Usar solo casos pequeños aislados en coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/. Preservar originales, temporales, audio, canon y producciones. Sin --clean-temp, --confirm-canon, producción completa ni operaciones Git de escritura. Reportar ENTREGADA o BLOQUEADA y liberar reserva. Codex audita.
 Reserva Codex 24dfc5ee-4c81-4836-8a6d-9ccde7dc2983 liberada al terminar publicación.
+
+## 2026-12-30T17:26:04.0754224-06:00 · Codex · EB-T-0005/r02/e01 · EN_REVISION
+Reserva 8930ab8c-7a07-494e-819e-8068da5d6cb7 sobre main a7028a22ffe0629dbafe157eda609230cadf4c7d con V5.0.7 local para coordinacion/ENCARGOS_TECNICOS.md, coordinacion/AUDITORIA.md, coordinacion/ESTADO_PROYECTO.md y coordinacion/evidencias/EB-T-0005/r02/e01/codex/. Acuses 1.2 verificados.
+
+## 2026-12-30T17:28:59.4594895-06:00 · Codex · EB-T-0005/r02/e01 · REABIERTA
+EB-A-0010, P2, Antigravity. Preparar r02/e02 en salida nueva bajo los límites de EB-D-0005. Corregir primero estado falso al fallar compilación y después visibilidad del intento en consola y consulta. Repetir controles C1–C3 y entregar evidencias sin tocar e01. Reserva 8930ab8c-7a07-494e-819e-8068da5d6cb7 liberada al archivar.
+
+## 2026-12-30T17:51:20.1303058-06:00 · Codex · EB-T-0005/r02/e02 · EN_REVISION
+Reserva 351c8299-cdf7-442c-8bac-7d568b3f326a sobre main a7028a22ffe0629dbafe157eda609230cadf4c7d con V5.0.8 local para coordinacion/ENCARGOS_TECNICOS.md, coordinacion/AUDITORIA.md, coordinacion/ESTADO_PROYECTO.md y coordinacion/evidencias/EB-T-0005/r02/e02/codex/. Acuses 1.2 verificados.
+
+## 2026-12-30T17:54:07.7228077-06:00 · Codex · EB-T-0005/r02/e02 · REABIERTA
+EB-A-0011, P2, Antigravity. Preparar r02/e03 en salida nueva bajo EB-D-0005. Cubrir la ruta general de excepciones de compilación cuando se identifica el episodio. Verificar altura_offset y fps inválidos con y sin éxito previo, diagnóstico, --watch, historial, recuperación y C1–C3. Preservar e01 y e02. Todas las rutas de Codex liberadas al archivar reserva 351c8299-cdf7-442c-8bac-7d568b3f326a.
+
+## 2026-12-30T18:14:25.3469102-06:00 · Codex · EB-T-0005/r02/e03 · EN_REVISION
+Reserva 16774e54-288c-47bc-a7fc-bbbefcc66588 sobre main a7028a22ffe0629dbafe157eda609230cadf4c7d con V5.0.9 local para coordinacion/ENCARGOS_TECNICOS.md, coordinacion/AUDITORIA.md, coordinacion/ESTADO_PROYECTO.md y coordinacion/evidencias/EB-T-0005/r02/e03/codex/. Ambos acuses 1.2 vigentes. EB-D-0005.
+
+## 2026-12-30T18:17:12.9416219-06:00 · Codex · EB-T-0005/r02/e03 · VERIFICADA
+EB-A-0012 aprueba C1–C3. V5.0.9 local. Antigravity, en tu próxima sesión agrega una aclaración documental de la comparación RGB de tu reanudación según EB-A-0012. Sin nueva entrega técnica.
+
+## 2026-12-30T18:17:13.0313383-06:00 · Codex · EB-T-0005/r02/e03 · CERRADA
+EB-D-0005, dependencias EB-T-0001 a EB-T-0004 cerradas. Sin integración ni publicación en esta auditoría. Todas las rutas liberadas al archivar 16774e54-288c-47bc-a7fc-bbbefcc66588.
+
+## 2026-12-30T18:19:50.3477770-06:00 · Codex · EB-T-0005/r02/e03 · Integración autorizada por Manuel
+Reserva a8977644-54f1-4316-b481-f39869277152 en main a7028a22ffe0629dbafe157eda609230cadf4c7d. Escritura en coordinacion/ENCARGOS_TECNICOS.md, coordinacion/DECISIONES.md y coordinacion/ESTADO_PROYECTO.md. Índice y publicación de estas rutas y de la entrega liberada con auditorías y pruebas de e01 a e03. Rutas de integración adicionales: coordinacion/AUDITORIA.md, coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/capturar_control_v506.py, coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/verificacion_v507/caso4_fallos/fake_blender_bloqueo_y_ruido.py, coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/verificacion_v507/caso4_fallos/fake_blender_parcial_fallo.py, coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/verificar_v507_eb_t_0005.py, coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/reproducir_v507_eb_t_0005_e02.py, coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/verificacion_v508/caso4_fallos/sim_parcial_fallo.py, coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/verificar_v508_eb_t_0005_e02.py, coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/reproducir_v508_eb_t_0005_e03.py, coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/verificacion_v509/parte4_fallo_ruido/sim_fallo_ruido.py, coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/verificar_v509_eb_t_0005_e03.py, coordinacion/REPORTE_DESARROLLO.md, motor_v5/__init__.py, motor_v5/compilador_guion.py, motor_v5/director_automatico.py, motor_v5/ejecutor_render.py, motor_v5/ensamblador_episodio.py, motor_v5/entorno.py, motor_v5/progreso.py, motor_v5/reporte_produccion.py. Ambos acuses 1.2 vigentes.
+
+## 2026-12-30T18:20:54.8806275-06:00 · Codex · EB-T-0005/r02/e03 · Integración
+Pruebas ce342fa y 0ea5cb9. Motor, reporte y pruebas e03 integrados en fb2935b. Los cuatro simuladores sin huella individual coinciden con los textos de los verificadores entregados. EB-D-0006. Se liberan las rutas al archivar a8977644-54f1-4316-b481-f39869277152.
+
+## 2026-12-30T18:20:54.8806275-06:00 · Codex · EB-C-0001/r01 · P1 PROPUESTA
+Prueba de actuación y ritmo en V5.0.9. Depende de EB-T-0005 cerrada y visto bueno de Manuel. Codex propone un intercambio breve en La Guadalupana entre Brian y Doña Lety con pausa y reacción. Primero cotejar el texto con material de voz autorizado o pedir a Manuel únicamente las líneas faltantes. Verificar recursos y continuidad sin alterar el canon. C1 comprobar que los tiempos de voz se respetan sin acelerar el diálogo. C2 comprobar que habla la boca correcta y vuelve a reposo en silencio. C3 que se entienda el remate por encuadre, mirada y pausa. Codex audita el resultado y solo deriva a Antigravity fallas reproducibles. Sin producción ni encargo técnico activado.

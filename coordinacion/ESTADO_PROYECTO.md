@@ -1,5 +1,18 @@
 # El Brian · Relevo operativo
-## Corte vigente · 2026-12-30T16:57:08.7993394-06:00 · Codex · V5.0.6
+## Corte vigente · 2026-12-30T18:20:54.8806275-06:00 · Codex · V5.0.9 integrada en fb2935b
+EB-T-0001 a EB-T-0005 cerradas. Ambos acuses 1.2 vigentes. EB-D-0006 autoriza publicación. [EB-C-0001](ENCARGOS_TECNICOS.md) propuesta para Manuel. Cero episodios registrados. La cámara de T06 y T09 pasó la revisión. El motor admite duraciones y fonemas externos, pero falta comprobar la actuación con voz y montaje reales. El audio sigue a cargo de Manuel.
+Pendientes por orden de uso: revisar gorras y cabello en giros del reparto elegido, verificar por ID escenarios y gags visibles antes del primer corto, aclarar estatus de personajes satíricos antes de usarlos. Queda la precisión RGB de EB-A-0012 para la próxima sesión de Antigravity. Sin tarea técnica nueva.
+
+## Corte anterior · 2026-12-30T18:17:12.9416219-06:00 · Codex · V5.0.9 local
+EB-T-0001 a EB-T-0005 cerradas. [EB-A-0012](AUDITORIA.md) verifica e03 y resuelve el falso éxito. Queda aclaración documental de Antigravity en su próxima sesión sobre la comparación RGB. Pendiente integración de V5.0.9 por Codex y autorización para publicar. Sin nuevo encargo técnico iniciado.
+
+## Corte anterior · 2026-12-30T17:54:07.7228077-06:00 · Codex · V5.0.8 local
+EB-T-0005/r02/e02 REABIERTA por [EB-A-0011](AUDITORIA.md). C1 y C3 conformes en la prueba. C2 conserva un falso 100 % ante excepciones de compilación. Manuel inicia el turno de Antigravity para e03 según [encargos](ENCARGOS_TECNICOS.md). Después Codex audita. EB-T-0001 a EB-T-0004 cerradas. Sin integración de e02.
+
+## Corte anterior · 2026-12-30T17:28:59.4594895-06:00 · Codex · V5.0.7 local en revisión
+EB-T-0005 reabierta por [EB-A-0010](AUDITORIA.md). Manuel inicia el turno de Antigravity para r02/e02. Después Codex verifica los fallos de compilación y la identificación del intento. EB-T-0001 a EB-T-0004 cerradas. GitHub conserva V5.0.6 en main al último corte verificado.
+
+## Corte anterior · 2026-12-30T16:57:08.7993394-06:00 · Codex · V5.0.6
 EB-T-0003 e03 integrada en 5bfb59e. EB-T-0001 a EB-T-0004 cerradas. **EB-T-0005/r02 P2 LISTA** por EB-D-0005. Manuel inicia el turno de Antigravity. Consultar el último asiento de [encargos](ENCARGOS_TECNICOS.md). Registrar estimación antes de iniciar y entregar evidencia de progreso en vivo para auditoría de Codex. Ambos acuses 1.2 vigentes.
 
 ## Corte anterior · 2026-12-30T16:55:08.6709868-06:00 · Codex · V5.0.6 local
