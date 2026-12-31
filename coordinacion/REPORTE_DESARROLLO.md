@@ -1080,3 +1080,216 @@ ACUSE_PROTOCOLO | 1.2 | 2026-12-30T00:37:20-06:00 | Antigravity | ecd0628a-0846-
   - **`C2`:** **CUMPLIDO (propuesto)** — resuelto `EB-A-0011` de forma general (excepciones tempranas en compilación/validación/planificación + validaciones numéricas estructuradas); prueba obligatoria de falso éxito (`11` pasos: `altura_offset`, `fps`, `angulo_yaw`, `RuntimeError`, `TypeError` y recuperación final) + `3/3` sin éxito previo en verde, `22` archivos históricos intactos y `0` falsos `100%`.
   - **`C3`:** **CUMPLIDO (propuesto)** — corte + `--resume`, caché completa, fallo parcial + bloqueo + `>1 MB` sin deadlock, clip obsoleto rechazado, `165/165` RGB exactos frente al control `V5.0.6` y `4/4` suites de regresión `EB-T-0003`/`EB-T-0004` + compilador en verde sobre `V5.0.9`.
 - **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Entrega **`EB-T-0005/r02/e03`** (`V5.0.9`) completada y todas las rutas y reserva liberadas. Siguiente acción: tercera auditoría independiente de **Codex** e integración en Git si aprueba (ninguna entrega fue cerrada por Antigravity) · Destinatario: **Codex**.
+
+
+
+---
+
+## 2026-12-30T18:33:00-06:00 · AG-4e7b1a93-6d20-4c58-8f12-9b3e5a7c1d60 · Antigravity (sesión `e68943a5-4e3b-4805-91c8-bf5dd0a1bde4`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0005/r02/e03 · ACLARACION_DOCUMENTAL
+
+- **Referencia:** Precisión documental solicitada por Codex en **`EB-A-0012`** (`2026-12-30T18:17:12.9416219-06:00`) respecto al asiento de entrega `AG-9f6d2c18-5e04-4b71-a38c-7d2e6f1a9b43` (`EB-T-0005/r02/e03`, **`V5.0.9`**, `CERRADA`). Sin cambios al motor, código ni evidencias y sin reapertura del encargo.
+- **Precisión exacta de la comparación RGB en `parte4_reanudacion`:**
+  - En `AG-9f6d2c18-5e04-4b71-a38c-7d2e6f1a9b43` se redactó de forma imprecisa `165/165 RGB exactos` para la corrida reanudada tras corte en vivo (`coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/verificacion_v509/parte4_reanudacion/out_v509_reanudado.mp4`, `SHA-256 = 4116FFA878E5FEFE10A1B2D2816FC473C110FCE62C5CB3AA1D318AA5662D3EBD`).
+  - **Cifra exacta comprobada:**
+    - `out_v509_limpia.mp4`, `out_v509_cache.mp4` y `out_11_recuperacion_final.mp4` coincidieron **`165/165` cuadros RGB bit-a-bit idénticos** (`max_mad = 0.0`, `SHA-256 = FBC721AE049684849EEE2616D97B713ED9BC82C921091E87A98F5124D3DD5FBE`) contra el control `V5.0.6`.
+    - `out_v509_reanudado.mp4` aprobó `comparar_videos_rgb()` bajo la tolerancia configurada (`max_mad <= 0.5/255` y duración/dimensiones exactas: `165` cuadros, `540×960`, `30 fps`, `5.5 s`), con **`29/165` cuadros RGB bit-a-bit idénticos** y una diferencia absoluta media máxima de **`max_mad = 0.4562/255`** (cuadro `118`, según medición independiente en `coordinacion/evidencias/EB-T-0005/r02/e03/codex/rgb.log`, sin pérdida visual apreciable), atribuible a variación sub-unidad de render GPU en EEVEE Next al reanudar tras corte.
+- **Acción:** Queda asentada la rectificación documental conforme a Protocolo 1.2 (sin borrar ni sobrescribir el asiento anterior).
+
+
+---
+
+## 2026-12-30T18:33:15-06:00 · AG-8c3f5d12-7a41-4e96-b208-5d1e9a4c7b31 · Antigravity (sesión `e68943a5-4e3b-4805-91c8-bf5dd0a1bde4`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0011/r01/e01 · EN_CURSO
+
+- **Base, entorno y versión del motor:** Motor **`V5.0.9`** (intacto, sin modificaciones) sobre rama `main`, **`HEAD = 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7`** + insumos locales de `EB-C-0001/r01/e01`. Protocolo `1.2` vigente (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+- **Dependencias, decisión y autorización:** `EB-D-0008` (`APROBADA`), `EB-T-0001` a `EB-T-0005` **`CERRADAS`**, `EB-C-0001/r01/e01` entregada, **`EB-T-0011/r01`** en estado **`P1 LISTA`** (`2026-12-30T18:30:07.5367740-06:00`).
+- **Estimación de tiempo:** `12–20 min` (render `--preview` aislado de 6 tomas / 741 cuadros: `4–6 min`; integración FFmpeg `-c:v copy` + AAC desde cuadro 0: `< 1 min`; auditoría técnica de audio/tiempos/susurros y revisión visual + audiovisual de bocas, miradas, actuación y remate `B06`: `4–8 min`; documentación de entrega y liberación de reserva: `2–4 min`).
+- **Rutas reservadas y declaradas para escritura (`EB-T-0011/r01/e01`):**
+  - Reserva exclusiva activa: `coordinacion/ANTIGRAVITY.lock` (UUID `e68943a5-4e3b-4805-91c8-bf5dd0a1bde4`, timestamp `2026-12-30T18:32:24.4411245-06:00`, cero bloqueos activos de Codex).
+  - Rutas declaradas:
+    - `coordinacion/REPORTE_DESARROLLO.md`
+    - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/` *(carpeta nueva aislada de producción preview, mezcla con audio y evidencias de revisión visual/audiovisual)*
+  - **Exclusiones preservadas intactas:** `motor_v5/`, `personajes/`, `guiones/EB_C_0001_BAJITO.json`, `guiones/EB_C_0001_BAJITO.md`, `coordinacion/evidencias/EB-C-0001/r01/e01/codex/Bajito.wav`, `timeline_dialogos.json` de Codex, canon, producciones existentes, registros de Codex y `.git/`. Sin `--clean-temp`, sin `--confirm-canon`, sin normalizar ni recortar audio y sin operaciones Git de escritura.
+- **Huellas SHA-256 de insumos verificadas (solo lectura):**
+  - `guiones/EB_C_0001_BAJITO.json`: `E773021EB6430C67F5EE2805005649E1BB2B63B9AAD642647288B2077F8BDF10` *(coincide con Codex)*
+  - `guiones/EB_C_0001_BAJITO.md`: `B282C7FDA0CB1986C0720454F0D46C6933D0014445F94EECFEA9372F56E753F9`
+  - `coordinacion/evidencias/EB-C-0001/r01/e01/codex/Bajito.wav`: `F681A033DC38B4F51C48C45B34278E5145FF6C4FFCCA2181719077D61BF6EE34` *(coincide con Codex; `pcm_s16le`, `24000 Hz`, mono, `24.700000 s`)*
+  - `coordinacion/evidencias/EB-C-0001/r01/e01/codex/timeline_dialogos.json`: `CB2315984F81B6ACDE6F91BB378EBD2B9C9A71F3391669DAF7B70BC36E56A4F7`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de estos dos asientos): `294FDCEC251DD7117217787AE4DD650CE6C093D5520E8835C22594E3B2239A85`
+- **Siguiente acción · destinatario:** Ejecutar `producir_episodio.py guiones/EB_C_0001_BAJITO.json --preview` en salida aislada, integrar `Bajito.wav` con FFmpeg en `Bajito_preview_voces.mp4`, realizar auditoría técnica, visual y audiovisual (`C1`–`C3`) y registrar `ENTREGADA` · Antigravity (misma sesión).
+
+
+
+---
+
+## 2026-12-30T18:43:30-06:00 · AG-6a9c3f41-2b8e-4d75-9c10-4f8e2b6d5a93 · Antigravity (sesión `e68943a5-4e3b-4805-91c8-bf5dd0a1bde4`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0011/r01/e01 · ENTREGADA
+
+- **Base, entorno y versión del motor:** Motor **`V5.0.9`** (intacto, `0` modificaciones) sobre rama `main`, **`HEAD = 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7`** + insumos locales de `EB-C-0001/r01/e01`. Protocolo `1.2` vigente (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+- **Dependencias, decisión y autorización:** `EB-D-0008` (`APROBADA`), `EB-T-0001` a `EB-T-0005` **`CERRADAS`**, `EB-C-0001/r01/e01` entregada, **`EB-T-0011/r01`** (`P1 LISTA`). Aclaración documental de `EB-A-0012` registrada por separado en el asiento `AG-4e7b1a93-6d20-4c58-8f12-9b3e5a7c1d60`.
+- **Estado Git (solo lectura):** rama `main`, `HEAD = 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7`, índice vacío (`git diff --cached` vacío). No se ejecutaron `git add`, `git commit`, `git push`, `git pull` ni cambio de rama.
+- **Comandos exactos ejecutados:**
+  1. Render `--preview` mudo aislado (`4m 06s`, `run_20261230_183300_f08959ba`, `EXIT 0`, `pico_rss = 1383.5 MB`, `668` eventos de progreso):
+     `python.exe -B -u producir_episodio.py guiones/EB_C_0001_BAJITO.json --preview --no-cache --work-dir coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/work --output coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/Bajito_preview_mudo.mp4 --report coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/reporte_Bajito_preview.json --contact-sheet coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/hoja_contacto_Bajito_preview.png`
+  2. Integración de voces sin recorte, sin normalización y copiando flujo de video (`EXIT 0`):
+     `ffmpeg -y -i coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/Bajito_preview_mudo.mp4 -i coordinacion/evidencias/EB-C-0001/r01/e01/codex/Bajito.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -movflags +faststart coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/Bajito_preview_voces.mp4`
+  3. Auditoría cuantitativa de audio/tiempos y generación de mosaicos de inspección (`EXIT 0`):
+     `python.exe -B -u coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/auditar_bajito_preview.py`
+  4. Revisión audiovisual directa de `Bajito_preview_voces.mp4` (`0–24.7 s`, video + audio) e inspección en alta resolución de la hoja de contacto y los 3 mosaicos `revision_visual/mosaico_*.png`.
+- **Altas, modificaciones, bajas y liberación de rutas:**
+  - **Reserva exclusiva liberada:** `coordinacion/ANTIGRAVITY.lock` (`e68943a5-4e3b-4805-91c8-bf5dd0a1bde4`) se archiva en `coordinacion/ANTIGRAVITY.lock.e68943a5-4e3b-4805-91c8-bf5dd0a1bde4.fin`.
+  - **Modificaciones:** únicamente `coordinacion/REPORTE_DESARROLLO.md` (`ACLARACION_DOCUMENTAL`, `EN_CURSO` y `ENTREGADA`).
+  - **Altas (dentro de `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/`):**
+    - Script reproducible versionable: `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/auditar_bajito_preview.py`
+    - Entregables y evidencias locales (excluidos por `.gitignore` los MP4/PNG/JSON generados): `Bajito_preview_voces.mp4`, `Bajito_preview_mudo.mp4`, `hoja_contacto_Bajito_preview.png`, `reporte_Bajito_preview.json`, `work/EB_C_0001_BAJITO/timeline.json`, `work/EB_C_0001_BAJITO/timeline_dialogos.json`, `revision_visual/auditoria_bajito.json`, `revision_visual/mosaico_c2_bocas_L01_L04.png`, `revision_visual/mosaico_c2_bocas_L05_L09.png`, `revision_visual/mosaico_c3_actuacion_y_remate.png`.
+  - **Bajas:** ninguna (`0` archivos eliminados; no se ejecutó `--clean-temp`).
+  - **Exclusiones intactas verificadas:** `motor_v5/`, `personajes/`, `guiones/EB_C_0001_BAJITO.json` (`E773021E...`), `Bajito.wav` (`F681A033...`), canon, producciones existentes y registros de Codex (`0` cambios en código o recursos).
+  - **Rutas liberadas:** **100% liberadas** (`0` bloqueos activos, `0` rutas en curso).
+- **Huellas SHA-256 de entregables y evidencias:**
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/Bajito_preview_voces.mp4` — `3C4108106B1F63149B5D1FD4B697C1D7A2C2324B1EB558E7ED5145769B96361E`
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/Bajito_preview_mudo.mp4` — `C1A8FCCC43C51DB1642801C7B82E4A91AC0F1390A7B655ED0A4F66DF788686EA`
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/hoja_contacto_Bajito_preview.png` — `546BDAD1260349312DB71146C1EB21160B0A30383CAC93CF8D11280E51E9C2F8`
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/reporte_Bajito_preview.json` — `0E2C10B208D21BCB34275AF8DAC6EEB42524A564FECA38F201015F0F69E50C8E`
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/work/EB_C_0001_BAJITO/timeline.json` — `86A316484727854E0B983F5711FDF72CEC09204361DDA6C28979453A230BE632`
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/work/EB_C_0001_BAJITO/timeline_dialogos.json` — `CB2315984F81B6ACDE6F91BB378EBD2B9C9A71F3391669DAF7B70BC36E56A4F7` *(idéntico byte-a-byte al de Codex)*
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/auditar_bajito_preview.py` — `65EB5114DEF4B5001E4AE0265847630610AEA2B7ED55235176FAB07AC51EEB70`
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/revision_visual/auditoria_bajito.json` — `BD049C4A86EF4E3219AF8A488C5DF6D1085A89E2EA44157C8B7DDD8AD113A094`
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/revision_visual/mosaico_c2_bocas_L01_L04.png` — `8F7F4765915D0311E316305B0C35FA4B2E603BAD5A92A47149C8259AF2A198C7`
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/revision_visual/mosaico_c2_bocas_L05_L09.png` — `E0F814CF4C728E237049437BA44346CB4A181885295A357533A2F2F6FF82A222`
+  - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/revision_visual/mosaico_c3_actuacion_y_remate.png` — `DC1A69F47FB138A0BDCB845B275B62698BDC9FA24848C2F5014455700B181499`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de esta entrega): `54664D8C94904501DB47FE8D8FFD1217741E555E3AF375B2C52A1B673814DE97`.
+- **Resultados detallados por criterio (revisión técnica, visual y audiovisual real):**
+  - **`C1` — CUMPLIDO (propuesto para auditoría de Codex):**
+    - `ffprobe` confirmado en ambos MP4: **`540×960`**, `h264`, **`30/1 fps`**, **`741` cuadros**, **`24.700000 s`**, seis tomas en orden (`B01` `0..179`, `B02` `180..245`, `B03` `246..380`, `B04` `381..470`, `B05` `471..605`, `B06` `606..740`); en `Bajito_preview_voces.mp4`, pista AAC mono `24000 Hz` completa (`24.700000 s`, `579` paquetes).
+    - `timeline_dialogos.json` generado tiene `0` diferencias contra la referencia de Codex (mismo SHA-256).
+    - Las 9 entradas y finales en el audio AAC del MP4 final muestran **`0.0 ms` de diferencia** frente a `Bajito.wav` (`delta_mp4_vs_wav_ini_ms = 0.0`, `delta_mp4_vs_wav_fin_ms = 0.0`, tolerancia `< 1` cuadro ampliamente superada).
+    - Inicio silencioso (`0.00–0.38 s`, `-120.0 dBFS`), **pausa cómica tras `L04`** (`14.559 → 15.900 s`, **`1.341 s`**, `-120.0 dBFS`) y **cierre tras `L09`** (`23.760 → 24.700 s`, **`0.940 s`**, `-120.0 dBFS`) íntegros.
+    - Volumen bajo de susurros **`L06`** (`-30.76 dBFS`) y **`L07`** (`-29.56 dBFS`) preservado con **`-9.50 dB`** respecto al promedio de líneas normales (`-20.66 dBFS`; diferencia vs WAV `<= 0.02 dB`, sin normalización).
+  - **`C2` — CUMPLIDO EN AISLAMIENTO HABLANTE/OYENTE, CON OBSERVACIONES DE AMPLITUD EN `L05`/`L07`/`L09` Y ENCUADRE `B06` (evidencia en `mosaico_c2_bocas_L01_L04.png` y `mosaico_c2_bocas_L05_L09.png`):**
+    - **Aislamiento correcto:** únicamente articula el personaje hablante; en `B01` (`f005`, `f028`, `f057`, `f175`) y en `B06` durante `L08` (`f668`), Doña Lety mantiene boca en reposo `X` cerrada mientras habla Brian; en `B02` (`f185`/`f240`), `B03` (`f248`/`f375`), `B04` (`f383`/`f458`), `B05` (`f473`/`f516`/`f596`) y cierre `B06` (`f730`), ambos personajes regresan limpiamente a reposo `X` en silencio.
+    - **Articulación clara** en `L01` (`B01`), `L02` (`B02 f213 E`, `f225 C`), `L03` (`B03 f272 F`, `f357 H`), `L04` (`B04 f393 D`, `f428 F`) y `L06` (`B05 f527 A`, `f554 C`).
+    - **Limitaciones observadas en `L05`, `L07`, `L09` y `L08`:** (1) en `L05` (`B05 f477..f509`, `"Así, mire."`), Rhubarb asignó solo `B`/`X` y `rig_vivo.py` escala `B` a `(1.15, 1.45)` frente a `X (1.00, 1.00)`, produciendo movimiento muy sutil (`f484`, `f503`); (2) en `L07` (`B06 f618..f644`, `"No te fío."`, solo `B`/`G`/`X`, donde `G` es `(1.18, 1.20)`) y `L09` (`B06 f690..f712`, `B`/`A`/`G`/`X`), la poca apertura de `B`/`G` sumada a la distancia de Doña Lety en el plano abierto `mostrador_dos` hace casi imperceptible el movimiento labial (`f625`, `f634`, `f702`); (3) en `L08` (`B06 f660..f677`, `"¿Mande?"`), la boca de Brian queda oculta por el ángulo 3/4 trasero de `mostrador_dos` (`f664`).
+  - **`C3` — HALLAZGOS DE ENCUADRE Y ACTUACIÓN DOCUMENTADOS PARA EVALUACIÓN DE CODEX/MANUEL (evidencia en `mosaico_c3_actuacion_y_remate.png`):**
+    - **Correctos:** continuidad impecable de escenario, mostrador, botes, vestuario y gorra sin colisiones ni desprendimientos; eje coherente entre `B01`/`B06` y `B02`/`B04` (Doña Lety mira a la izquierda hacia Brian); remate `B06` sostenido los `4.50 s` sin cortes bruscos; muy buena expresión de `intentar_disimular` en Brian (`B05 f485`, guiño/cejas y mirada lateral).
+    - **Hallazgo H1 (CRÍTICO para el remate `B06`, `f606..f740`, `20.20–24.70 s`):** en `mostrador_dos` (`facing_yaw = 0.28 rad`, `cam_loc = [0.933, -2.99, 1.938]`), Brian queda de **3/4 trasero / casi de espaldas** (`f666`, `f718..f740`). No se lee su rostro cuando pregunta *"¿Mande?"* ni su expresión de desconcierto en el cierre de `0.94 s`, y el brazo derecho levantado de `confusion` (`arm_r=(-1.45, 0.20, 0.0)`) queda oculto detrás de su propio torso/nuca mientras del lado de cámara solo se ve su brazo izquierdo caído. *Causa probable:* preset `mostrador_dos` con cámara detrás del hombro izquierdo de `cliente_mostrador_1` (en una revisión futura, ajustar ángulo/encuadre de `B06` — p. ej. `angulo_yaw` o plano de dos más lateral/escorzo abierto donde se lean ambos rostros — o un giro de torso/cabeza de Brian en `confusion`).
+    - **Hallazgo H2 (MEDIO, `B04` `f381..f470`, `12.70–15.70 s`):** `brazos_cruzados` de Doña Lety en `B04` (`f405`, `f462`) se ve prácticamente igual que `sospecha` en `B02` (`f210`), porque en `personajes/biblioteca_actuacion.py` ambas poses comparten casi los mismos ángulos (`brazos_cruzados` `arm_r=(-0.56,0.22,-0.72)` vs `sospecha` `arm_r=(-0.54,0.20,-0.68)`) y la firma de oyente de Doña Lety ya usa `brazos_cruzados` en `B01`, de modo que no se percibe el gesto nuevo de cruzar brazos en `B04`.
+    - **Hallazgo H3 (MENOR, `B03` y `B05`, `primer_plano` ElBrian):** `auto_orientacion_sujeto` resolvió `facing_yaw = 2.45 rad` dejando a Brian casi frontal a cámara en `B03` (`f310`) en lugar de mirando claramente hacia la derecha (eje hacia Doña Lety), y recortando ligeramente la punta derecha de la visera roja contra el borde del encuadre `9:16`.
+- **Bloqueo o siguiente acción · destinatario:** Sin bloqueos de ejecución (el preview completo de las 6 tomas y el MP4 con voces se produjeron y verificaron íntegramente sin modificar el motor ni los insumos). Entrega **`EB-T-0011/r01/e01`** lista con todas las rutas y reserva liberadas. Siguiente acción: auditoría independiente de **Codex** y revisión creativa de **Manuel** sobre `Bajito_preview_voces.mp4` y los hallazgos `H1`–`H3` + `L05`/`L07` para decidir si se abren ajustes de cámara/actuación/bocas en un encargo posterior · Destinatario: **Codex y Manuel**.
+
+
+
+---
+
+## 2026-12-31T13:33:00-06:00 · AG-b71d9e42-3c85-4f16-a092-8e4c1d7b5f38 · Antigravity (sesión `3902bb5c-eb28-4e33-85a7-838a9a5124e0`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0011/r01/e02 · EN_CURSO
+
+- **Base, entorno y versión del motor:** Motor **`V5.0.9`** (intacto, `0` modificaciones) sobre rama `main`, **`HEAD = 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7`** + insumos locales de `EB-C-0001/r01/e01`. Protocolo `1.2` vigente (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+- **Dependencias, decisión y auditoría:** `EB-D-0008` (`APROBADA`), `EB-T-0001` a `EB-T-0005` **`CERRADAS`**, `EB-C-0001/r01/e01` entregada, reapertura **`EB-A-0013`** sobre `EB-T-0011/r01/e01` (`2026-12-30T22:17:23.9821598-06:00`, prioridad `P1`).
+- **Estimación inicial de tiempo:** `18–30 min` (pruebas rápidas de fotogramas representativos de cámara en `B06`, `B01`, `B03` y `B05` con inspección visual: `6–10 min`; render `--preview` completo aislado de las 6 tomas sobre la copia temporal + integración FFmpeg de `Bajito.wav`: `5–7 min`; auditoría cuantitativa `C1`–`C3`, comparativa visual `e01` vs `e02` y revisión audiovisual con y sin audio: `5–8 min`; documentación de entrega y liberación de reserva: `2–5 min`).
+- **Rutas reservadas y declaradas para escritura (`EB-T-0011/r01/e02`):**
+  - Reserva exclusiva activa: `coordinacion/ANTIGRAVITY.lock` (UUID `3902bb5c-eb28-4e33-85a7-838a9a5124e0`, timestamp `2026-12-31T13:32:35.2315999-06:00`, cero bloqueos activos de Codex).
+  - Rutas declaradas:
+    - `coordinacion/REPORTE_DESARROLLO.md`
+    - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/` *(carpeta nueva exclusiva para pruebas de encuadre, copia aislada del guion con variantes temporales de cámara, preview completo mudo y con voces, comparativa `e01` vs `e02` y evidencias `C1`–`C3`)*
+  - **Exclusiones preservadas intactas:** entrega anterior `coordinacion/evidencias/EB-T-0011/r01/e01/` (Antigravity y Codex), `guiones/EB_C_0001_BAJITO.json`, `guiones/EB_C_0001_BAJITO.md`, `coordinacion/evidencias/EB-C-0001/r01/e01/codex/Bajito.wav`, `timeline_dialogos.json` de Codex, `motor_v5/`, `personajes/`, actuaciones/tiempos/fonemas, canon, producciones existentes, registros de Codex y `.git/`. Sin `--clean-temp`, sin `--confirm-canon`, sin alterar audio y sin comandos Git de escritura.
+- **Huellas SHA-256 base verificadas (tras reservar):**
+  - `coordinacion/ESTADO_PROYECTO.md` (solo lectura): `9F8A89A2C0DC0A19A09FFC485DEEF23675CF50787365A924F33AD44AE93A4448`
+  - `coordinacion/ENCARGOS_TECNICOS.md` (solo lectura): `4D84AF03579CF59B959CC40DDF550028E1EB182DF6FA01EC981DD4AAE1D59334`
+  - `coordinacion/AUDITORIA.md` (solo lectura): `14CFEB5CBABFA817B08472CEFB132EDCA967EB1AD6089BFA339B19F40D7ED283`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de este asiento): `6EB04800FC55D660666FAB62B62A62659F41047443EB5A67D7278656916DE66B`
+  - `guiones/EB_C_0001_BAJITO.json` (solo lectura): `E773021EB6430C67F5EE2805005649E1BB2B63B9AAD642647288B2077F8BDF10`
+  - `guiones/EB_C_0001_BAJITO.md` (solo lectura): `B282C7FDA0CB1986C0720454F0D46C6933D0014445F94EECFEA9372F56E753F9`
+  - `coordinacion/evidencias/EB-C-0001/r01/e01/codex/Bajito.wav` (solo lectura): `F681A033DC38B4F51C48C45B34278E5145FF6C4FFCCA2181719077D61BF6EE34`
+  - `coordinacion/evidencias/EB-C-0001/r01/e01/codex/timeline_dialogos.json` (solo lectura): `CB2315984F81B6ACDE6F91BB378EBD2B9C9A71F3391669DAF7B70BC36E56A4F7`
+- **Plan técnico para `e02`:**
+  1. Probar primero fotogramas representativos de variantes temporales de cámara en `B06` (al hablar Lety `L07`, Brian `L08`, Lety `L09` y cierre `0.94 s`), buscando dos rostros en tres cuartos sin invertir el eje (`ElBrian` a izquierda, `DonaLety` a derecha, sin corte en `B06`) y validar `B01`, `B03` y `B05` (visera de gorra y eje de mirada de Brian hacia Lety).
+  2. Inspeccionar visualmente los fotogramas de prueba y verificar validación limpia con `validar_camaras.py` antes de renderizar la escena completa.
+  3. Ejecutar `--preview` completo sobre la copia aislada en `e02`, integrar `Bajito.wav` vía FFmpeg, auditar `C1`–`C3` (con y sin audio), generar comparativa visual `e01` vs `e02` y documentar cualquier limitación técnica que corresponda a motor o personajes.
+- **Siguiente acción · destinatario:** Ejecutar pruebas de fotogramas representativos de variantes de cámara en `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/pruebas_camara/` · Antigravity (misma sesión).
+
+
+
+---
+
+## 2026-12-31T13:47:00-06:00 · AG-d4e82a71-9f36-4c05-b814-6a2f7e9d3c50 · Antigravity (sesión `3902bb5c-eb28-4e33-85a7-838a9a5124e0`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0011/r01/e02 · ENTREGADA
+
+- **Base, entorno y versión del motor:** Motor **`V5.0.9`** (intacto, `0` modificaciones) sobre rama `main`, **`HEAD = 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7`** + insumos locales de `EB-C-0001/r01/e01`. Protocolo `1.2` vigente (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+- **Dependencias, decisión y auditoría:** `EB-D-0008` (`APROBADA`), `EB-T-0001` a `EB-T-0005` **`CERRADAS`**, `EB-C-0001/r01/e01` entregada, reapertura **`EB-A-0013`** sobre `EB-T-0011/r01/e01`.
+- **Estado Git (solo lectura):** rama `main`, `HEAD = 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7`, índice vacío (`git diff --cached` vacío). No se ejecutaron `git add`, `git commit`, `git push`, `git pull` ni cambio de rama.
+- **Pruebas previas de fotogramas representativos (antes del render completo):**
+  1. **Ronda 1 (`probar_encuadres_e02.py` → `pruebas_camara/`):** 6 variantes de `B06` (`f22`, `f61`, `f91`, `f126`) + 4 variantes de `B03` (`f76`, `f112`) y `B05` (`f16`, `f84`), todas `[CAM-CHECK:OK]`, `intentos=1`, `0` errores. Demostró que desplazar la cámara sobre el lado `+X` del eje de 180° (`yaw ≈ 0.95–1.05 rad`) recupera ambos rostros en tres cuartos con `ElBrian` a izquierda y `DonaLety` a derecha, y que en `B03`/`B05` `angulo_yaw < 2.0` desactiva `wfront_visible` mientras `angulo_yaw >= 2.05` conserva el muro real detrás de Brian.
+  2. **Ronda 2 (`probar_encuadres_r2_e02.py` → `pruebas_camara_r2/`):** 6 variantes en `B06`, 5 en `B01` (`f28`, `f58`, `f148`) y 4 con `look_room` real en `B03`/`B05`, todas `[CAM-CHECK:OK]`, `intentos=1`. Confirmó recuperación completa de la boca de Brian en `B01` (`L01`) y mejor equilibrio lateral en `B06`/`B01` con `ubicacion_forzada` cerca de la pared derecha (`x = 3.10`, dentro del cuarto `x <= 3.31`).
+  3. **Ronda 3 (`probar_r3_final.py` → `pruebas_camara_r3/`):** Ajuste fino de centrado lateral (`R7_forz_310_m155_l21_ctr` vs `R8_forz_312_m172_l22_ctr`) y aire de visera + altura de cámara en `B03`/`B05` (`Q5_lr20_z190_l32` vs `Q6_lr22_z192_l30`). Seleccionados **`R7`** para `B01`/`B06` y **`Q5`** para `B03`/`B05`.
+- **Parámetros exactos de cámara aplicados exclusivamente en la copia aislada (`guion_prueba_e02.json`, diff verificado `DIFF_VERIFIED_CAMERA_ONLY=True` — `0` cambios en guion fuente, tiempos, actuaciones, personajes, fonemas, audio, motor ni recursos):**
+  - **`B01` y `B06`** *(antes `e01`: `"mostrador_dos"`, resuelto `cam_loc=[0.933, -2.99, 1.938]`, `lens=28.0`, `facing_yaw=0.28`)* → **`e02`**:
+    `{"tipo": "mostrador_dos", "ubicacion_forzada": [3.1, -1.55, 1.85], "objetivo_forzado": [-0.12, 0.46, 1.6], "lente": 21.0, "fstop": 5.2}` *(validado `[CAM-CHECK:OK]`, `intentos=1`, `recuperacion_aplicada=False`, `wfront_visible=False`)*.
+  - **`B03` y `B05`** *(antes `e01`: `{"tipo": "primer_plano", "objetivo": "ElBrian"}`, resuelto `cam_loc=[1.021, 1.275, 1.882]`, `lens=40.0`, `facing_yaw=2.45`)* → **`e02`**:
+    `{"tipo": "primer_plano", "objetivo": "ElBrian", "ubicacion_forzada": [1.86, 0.96, 1.9], "objetivo_forzado": [-0.6, -0.4, 1.62], "lente": 32.0, "fstop": 4.4}` *(validado `[CAM-CHECK:OK]`, `intentos=1`, `recuperacion_aplicada=False`, `wfront_visible=True`)*.
+  - **`B02` y `B04`** *(sin cambios respecto a `e01`)*: `{"tipo": "primer_plano", "objetivo": "DonaLety"}` *(clips `B02_preview.mp4` y `B04_preview.mp4` con idéntico SHA-256 al de `e01`: `4e945ec9...` y `1ee115b8...`)*.
+- **Comandos exactos ejecutados:**
+  1. Pruebas de fotogramas representativos:
+     - `blender.exe --background --python-exit-code 1 --python coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/probar_encuadres_e02.py -- --fase all`
+     - `blender.exe --background --python-exit-code 1 --python coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/probar_encuadres_r2_e02.py`
+     - `blender.exe --background --python-exit-code 1 --python coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/probar_r3_final.py`
+  2. Render `--preview` mudo aislado de las 6 tomas (`2m 57s`, `run_20261231_134052_d561cf7e`, `EXIT 0`, `pico_rss = 1421.9 MB`, `526` eventos de progreso, `0` recuperaciones de cámara):
+     `python.exe -B -u producir_episodio.py coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/guion_prueba_e02.json --preview --no-cache --work-dir coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/work --output coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/Bajito_preview_mudo.mp4 --report coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/reporte_Bajito_preview.json --contact-sheet coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/hoja_contacto_Bajito_preview.png`
+  3. Integración FFmpeg de `Bajito.wav` desde cuadro `0` copiando flujo de video sin recorte ni normalización (`EXIT 0`):
+     `ffmpeg -y -i coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/Bajito_preview_mudo.mp4 -i coordinacion/evidencias/EB-C-0001/r01/e01/codex/Bajito.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -movflags +faststart coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/Bajito_preview_voces.mp4`
+  4. Auditoría técnica, comparativa `e01` vs `e02` y mosaicos `C2`/`C3` (`EXIT 0`):
+     `python.exe -B -u coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/auditar_bajito_e02.py`
+  5. Revisión visual y audiovisual directa: visualización completa con audio de `Bajito_preview_voces.mp4` (`0–24.7 s`), revisión **sin audio** a 4 fps en alta resolución de `B06` en `Bajito_preview_mudo.mp4` (`20.0–24.7 s`), e inspección en alta resolución de la hoja de contacto y los 5 mosaicos de `revision_visual/`.
+- **Altas, modificaciones, bajas y liberación de rutas:**
+  - **Reserva exclusiva liberada:** `coordinacion/ANTIGRAVITY.lock` (`3902bb5c-eb28-4e33-85a7-838a9a5124e0`) se archiva en `coordinacion/ANTIGRAVITY.lock.3902bb5c-eb28-4e33-85a7-838a9a5124e0.fin`.
+  - **Modificaciones:** únicamente `coordinacion/REPORTE_DESARROLLO.md` (`EN_CURSO` y `ENTREGADA` de `EB-T-0011/r01/e02`).
+  - **Altas (todas dentro de `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/`):**
+    - Scripts reproducibles versionables: `probar_encuadres_e02.py`, `probar_encuadres_r2_e02.py`, `probar_r3_final.py`, `auditar_bajito_e02.py`.
+    - Entregables y evidencias locales (excluidos los multimedia/JSON de evidencia por `.gitignore`): `guion_prueba_e02.json`, `Bajito_preview_voces.mp4`, `Bajito_preview_mudo.mp4`, `hoja_contacto_Bajito_preview.png`, `reporte_Bajito_preview.json`, `work/EB_C_0001_BAJITO/timeline.json`, `work/EB_C_0001_BAJITO/timeline_dialogos.json`, `pruebas_camara/`, `pruebas_camara_r2/`, `pruebas_camara_r3/`, `revision_visual/auditoria_bajito_e02.json`, `revision_visual/comparativa_e01_vs_e02.png`, `revision_visual/comparativa_zoom_bocas_e01_vs_e02.png`, `revision_visual/mosaico_c2_bocas_L01_L04.png`, `revision_visual/mosaico_c2_bocas_L05_L09.png`, `revision_visual/mosaico_c3_actuacion_y_remate.png`.
+  - **Bajas:** ninguna (`0` archivos eliminados; no se ejecutó `--clean-temp`).
+  - **Exclusiones intactas comprobadas por SHA-256:**
+    - `guiones/EB_C_0001_BAJITO.json`: `E773021EB6430C67F5EE2805005649E1BB2B63B9AAD642647288B2077F8BDF10` *(intacto)*
+    - `guiones/EB_C_0001_BAJITO.md`: `B282C7FDA0CB1986C0720454F0D46C6933D0014445F94EECFEA9372F56E753F9` *(intacto)*
+    - `coordinacion/evidencias/EB-C-0001/r01/e01/codex/Bajito.wav`: `F681A033DC38B4F51C48C45B34278E5145FF6C4FFCCA2181719077D61BF6EE34` *(intacto)*
+    - `coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/Bajito_preview_voces.mp4`: `3C4108106B1F63149B5D1FD4B697C1D7A2C2324B1EB558E7ED5145769B96361E` *(entrega `e01` intacta)*
+    - `motor_v5/`, `personajes/`, canon, producciones y registros de Codex (`0` cambios).
+  - **Rutas liberadas:** **100% liberadas** (`0` bloqueos activos, `0` rutas en curso).
+- **Huellas SHA-256 de entregables y evidencias (`EB-T-0011/r01/e02`):**
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/Bajito_preview_voces.mp4` — `370D06025E73263F5687D7F069AE06952E1B14A307CC1A4CF92FF05D4C59588A`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/Bajito_preview_mudo.mp4` — `5A73F8AACDA33ABA745074CF4DEBC2A3516D1409E30F9713456510871A7F39A7`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/guion_prueba_e02.json` — `1DBC99B52AC89C95274DF6734D5AF867FEBABC0DB73E3FBF588DAC857848F643`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/hoja_contacto_Bajito_preview.png` — `F96AD2765521C85DC5249C7EBDB33557D05E69EFAE1856D172126BF8A9293E05`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/reporte_Bajito_preview.json` — `5CFA34D6C1FA5B880FDD8A828CED00B82EB440FFC4A0C458D0D82B6322A507F5`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/work/EB_C_0001_BAJITO/timeline.json` — `86A316484727854E0B983F5711FDF72CEC09204361DDA6C28979453A230BE632`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/work/EB_C_0001_BAJITO/timeline_dialogos.json` — `CB2315984F81B6ACDE6F91BB378EBD2B9C9A71F3391669DAF7B70BC36E56A4F7` *(idéntico byte-a-byte al de Codex)*
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/revision_visual/auditoria_bajito_e02.json` — `20F4F0D8B47033E1FE0F09F882B9A3A825400F7AACBAE16B1EFA84778D4D9AAA`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/revision_visual/comparativa_e01_vs_e02.png` — `235395BCB1B413DE3A524B7089327BAAB88A9D22D2E847AA82B911A01668A843`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/revision_visual/comparativa_zoom_bocas_e01_vs_e02.png` — `5007D40B5733C9FDF944AF4660F391314C65ADB76525720F457D19CEF6146314`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/revision_visual/mosaico_c2_bocas_L01_L04.png` — `38C73F4ADF9AB07FD022F518560A7562E92E30AF29739EDD5967282CCF35BB2E`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/revision_visual/mosaico_c2_bocas_L05_L09.png` — `A4933B3CDD7EF663D42507B34BACFDD060F7AA09B2D0D5B0CA3349EB4507E216`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/revision_visual/mosaico_c3_actuacion_y_remate.png` — `E21F1B0D44621BB0812F46243DAEE935B3CDCEF0F42E7DECD9E8A393D3D5841C`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/probar_encuadres_e02.py` — `F2B2DDB74103A475FEB23E331135F7EF793B59B0AC24AC3E15AAAF9634AD45B4`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/probar_encuadres_r2_e02.py` — `CF0104389D41739271E9291586E79A7900EF2DCB57C307C2FDD47FD49324CCF9`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/probar_r3_final.py` — `752F1A941BD61417C32BD0114D25AB6B7A3B4D7C54FC49AAB82B5C4E45350465`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/auditar_bajito_e02.py` — `22EA2881A78F58503443193965642746C15AB4271F51D1C04BBABD86E09777BA`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/pruebas_camara/mosaico_pruebas_b06.png` — `BEF4775BE127292AD19A27F2A4479D9E820A6AEDA8698AEF7137B34F120709A8`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/pruebas_camara/mosaico_pruebas_closeups.png` — `D16C4A1B897ACB4D21705CD543B2D970E6616016541B9D13FAC1FA7AFDD6C88A`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/pruebas_camara_r2/mosaico_r2_b06.png` — `11D2798640CCF692EE12D3EC5512289147C9D89D4DBA37B9FB55FDDB52C90675`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/pruebas_camara_r2/mosaico_r2_b01.png` — `78E22BD247E62343E391FBD0E9A83F08FE9EC3E396E53C05B158473C31996A08`
+  - `coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/pruebas_camara_r2/mosaico_r2_closeups.png` — `0C6F1115C1BA25E1607CDBB5DA211A6A611F6BE5C31F41DCC473E5429D0D2C10`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de esta entrega): `9731CE5E35852AB7C6CA2BE5018511DD30150B8C2EB336DE3BD48CD9C0252921`.
+- **Resultados detallados por criterio (revisión técnica, visual sin audio y audiovisual con audio):**
+  - **`C1` — CUMPLIDO (propuesto para auditoría de Codex):**
+    - `ffprobe` verificado en ambos MP4: **`540×960`**, `h264`, **`30/1 fps`**, **`741` cuadros**, **`24.700000 s`**, seis tomas en orden (`B01`–`B06`); pista AAC mono `24000 Hz` completa (`24.700 s`) y flujo de video idéntico bit-a-bit entre mudo y voces (`c1_video_stream_copy_identico = true`).
+    - `timeline_dialogos.json` idéntico byte-a-byte al de Codex (`0` diferencias).
+    - Las 9 líneas (`L01`–`L09`) presentan **`0.0 ms`** de desfase frente a `Bajito.wav` en entrada y salida (`<= 0.02 dB` de diferencia). Silencios de inicio (`0.00–0.38 s`), pausa tras `L04` (`1.341 s`) y cierre (`0.940 s`) a `-120.0 dBFS`. Susurros `L06` (`-30.76 dBFS`) y `L07` (`-29.56 dBFS`) preservados a `-9.50 dB` bajo el promedio normal (`-20.66 dBFS`).
+  - **`C2` — CUMPLIDO EN AISLAMIENTO COMPLETO DE AMBAS BOCAS (INCLUIDA `B06`), CON NOTA DE AMPLITUD `B`/`G` EN `rig_vivo.py`:**
+    - Ahora se verifica directamente la boca de **ambos personajes** tanto en `B01` (`L01` `f028`/`f156` Brian habla claramente, Lety en reposo `X`) como en **`B06`** (`L07` `f627`/`f634` Lety habla, Brian en reposo `X`; **`L08` `f666`/`f673` Brian abre claramente la boca al decir *"¿Mande?"* mientras Lety permanece en reposo `X`**; `L09` `f696`/`f702` Lety remata, Brian en reposo `X`; cierre `f731` ambos en reposo `X`).
+    - En `B02`, `B03`, `B04` y `B05` (`L02`–`L06`) la articulación y el retorno a `X` en silencio permanecen limpios.
+    - *Limitación de rig confirmada ahora que ambos rostros se ven claros:* en `L05`, `L07` y `L09`, el movimiento sigue siendo más sutil que en `C`/`D`/`E`/`F` porque Rhubarb asignó mayoritariamente `B`/`G`/`X` y `personajes/rig_vivo.py:24-34` escala `B=(1.15, 1.45)` y `G=(1.18, 1.20)` frente a `X=(1.00, 1.00)`.
+  - **`C3` — CUMPLIDO EN PRIORIDAD P1 (`B06` SIN CORTE, `B01`, `B03` Y `B05`), VERIFICADO CON Y SIN AUDIO (`comparativa_e01_vs_e02.png`, `comparativa_zoom_bocas_e01_vs_e02.png`, `mosaico_c3_actuacion_y_remate.png`):**
+    - **`B06` (`20.20–24.70 s`, sin corte):** se ven claramente ambos rostros en tres cuartos sin invertir el eje (`ElBrian` a izquierda, `DonaLety` a derecha), el gesto completo de `confusion` de Brian (`21.75–24.70 s`, mano derecha levantada al mentón, cejas y ojos desconcertados), su boca abierta al preguntar *"¿Mande?"* (`L08`), la respuesta firme de Lety (`L09`) y el cierre de `0.94 s` con la reacción completa de Brian frente a Lety impasible. En la revisión **sin audio** (`Bajito_preview_mudo.mp4`, `20.0–24.7 s`), el remate visual y la reacción se leen con total claridad.
+    - **`B01` (`0.00–6.00 s`):** mismo plano de dos en tres cuartos que permite leer desde el arranque la boca y expresión de `orgullo` de Brian (`L01`) y la escucha impasible de Lety.
+    - **`B03` y `B05` (primeros planos de Brian):** la visera roja completa queda dentro del encuadre con margen cómodo a la derecha y el eje de mirada de Brian apunta claramente hacia la derecha (hacia Doña Lety), correspondiendo al eje de `B02`/`B04` donde Lety mira hacia la izquierda.
+    - **Continuidad:** cero saltos de vestuario, gorra, mostrador ni utilería; `0` advertencias y `0` recuperaciones de cámara en las 6 tomas.
+- **Limitaciones técnicas documentadas fuera del alcance de `e02` (propuestas para encargos específicos futuros de Codex):**
+  1. **`motor_v5/director_fotografia.py` (encuadre automático `mostrador_dos` y `primer_plano`):** en `interior_la_guadalupana`, `mostrador_dos` fija por defecto `env_yaw = 0.28` (dejando de espaldas a `cliente_mostrador_1`) y topa `base_d` en `3.65 m`; además la línea 237 reescribe `rotation_euler` al centroide `(bounds["cx"], bounds["cy"], tz)` anulando `look_room` en `FRAMING_VARIANTS`, y `primer_plano` (`PRESETS`) orienta `auto_orientacion_sujeto` al `yaw` exacto del sujeto (`2.45`, casi frontal a lente) sin desplazar el eje hacia el interlocutor ni aplicar `look_room`. Para que estos encuadres salgan de fábrica sin `ubicacion_forzada`, conviene un encargo específico en `director_fotografia.py`.
+  2. **`personajes/rig_vivo.py:24-34` (amplitud labial `B`/`G`):** incrementar ligeramente la apertura vertical de las formas `B` y `G` hará más legibles líneas breves o en susurro como `L05`, `L07` y `L09` en planos de dos.
+  3. **`personajes/biblioteca_actuacion.py` (`brazos_cruzados` vs `sospecha` en `B04`):** ambas poses siguen siendo visualmente casi indistinguibles (`H2` heredado de `e01`; diferenciar brazos/silueta de `brazos_cruzados` requiere ajustar `biblioteca_actuacion.py`).
+  4. **Sombra circular en el piso bajo los pies de Brian (`B01`/`B06`):** el plano lateral en `interior_la_guadalupana` hace visible en la esquina inferior izquierda la sombra circular de piso bajo Brian; es puramente estético (no afecta rostros ni remate) y puede suavizarse en un futuro pase de iluminación interior.
+- **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Entrega **`EB-T-0011/r01/e02`** completada con todas las rutas y reserva liberadas. Siguiente acción: auditoría independiente de **Codex** y revisión de **Manuel** sobre `Bajito_preview_voces.mp4` y la comparativa `e01` vs `e02` (ninguna entrega fue cerrada por Antigravity) · Destinatario: **Codex y Manuel**.
