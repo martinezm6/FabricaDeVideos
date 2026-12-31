@@ -124,3 +124,50 @@ Pruebas ce342fa y 0ea5cb9. Motor, reporte y pruebas e03 integrados en fb2935b. L
 
 ## 2026-12-30T18:20:54.8806275-06:00 · Codex · EB-C-0001/r01 · P1 PROPUESTA
 Prueba de actuación y ritmo en V5.0.9. Depende de EB-T-0005 cerrada y visto bueno de Manuel. Codex propone un intercambio breve en La Guadalupana entre Brian y Doña Lety con pausa y reacción. Primero cotejar el texto con material de voz autorizado o pedir a Manuel únicamente las líneas faltantes. Verificar recursos y continuidad sin alterar el canon. C1 comprobar que los tiempos de voz se respetan sin acelerar el diálogo. C2 comprobar que habla la boca correcta y vuelve a reposo en silencio. C3 que se entienda el remate por encuadre, mirada y pausa. Codex audita el resultado y solo deriva a Antigravity fallas reproducibles. Sin producción ni encargo técnico activado.
+
+## 2026-12-30T18:26:37.0120713-06:00 · Codex · EB-C-0001/r01/e01 · EN_CURSO
+Manuel aprueba preparar guion con voces predeterminadas temporales. Reserva adcbee73-95de-4477-9aec-7869348929e3 sobre main 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7 para coordinacion/ENCARGOS_TECNICOS.md, coordinacion/DECISIONES.md, coordinacion/ESTADO_PROYECTO.md, guiones/EB_C_0001_BAJITO.json, guiones/EB_C_0001_BAJITO.md y coordinacion/evidencias/EB-C-0001/r01/e01/codex/. Acuses 1.2 vigentes. Sin canon ni render.
+
+## 2026-12-30T18:28:41.7083162-06:00 · Codex · EB-C-0001/r01/e01 · ENTREGADA para revisión de Manuel
+EB-D-0007. Bajito, guiones/EB_C_0001_BAJITO.md y guiones/EB_C_0001_BAJITO.json. V5.0.9 compila sin advertencias. C1 verificado en maqueta externa con las nueve entradas WAV en los cuadros de timeline, 741 cuadros. C2 y C3 pendientes de preview. Jorge y Dalia temporales, L06 y L07 atenuadas. Evidencia coordinacion/evidencias/EB-C-0001/r01/e01/codex/Bajito_kit.zip SHA-256 FEAE93FE92D833AC3AE40B56E8FAC0D34402D5BB8E9145763A7CE6AA150B79E7. JSON E773021EB6430C67F5EE2805005649E1BB2B63B9AAD642647288B2077F8BDF10. Todas las rutas liberadas al archivar adcbee73-95de-4477-9aec-7869348929e3.
+
+## 2026-12-30T18:30:07.5367740-06:00 · Codex · EB-T-0011/r01 · Preparación
+Reserva 1d8ca12b-2754-43f7-a206-0db33242f4cc sobre main 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7 para coordinacion/ENCARGOS_TECNICOS.md, coordinacion/DECISIONES.md y coordinacion/ESTADO_PROYECTO.md. Acuses 1.2 vigentes.
+
+## 2026-12-30T18:30:07.5367740-06:00 · Codex · EB-T-0011/r01 · P1 LISTA · Bajito
+Antigravity prepara e01 en V5.0.9 sobre main 75884a3. Dependencias satisfechas para preview por EB-D-0008, EB-T-0005 cerrada y material de EB-C-0001/r01/e01 entregado. Registrar estimación, reserva, base y EN_CURSO antes de producir. Usar la copia local compartida, incluidos archivos sin commit.
+
+- Leer guiones/EB_C_0001_BAJITO.md y renderizar guiones/EB_C_0001_BAJITO.json (SHA-256 E773021EB6430C67F5EE2805005649E1BB2B63B9AAD642647288B2077F8BDF10). Usar duración y fonemas incorporados. Fuente sonora única coordinacion/evidencias/EB-C-0001/r01/e01/codex/Bajito.wav (SHA-256 F681A033DC38B4F51C48C45B34278E5145FF6C4FFCCA2181719077D61BF6EE34). Referencia coordinacion/evidencias/EB-C-0001/r01/e01/codex/timeline_dialogos.json.
+- Salida exclusiva en coordinacion/evidencias/EB-T-0011/r01/e01/antigravity/. Usar producir_episodio.py con --preview, --work-dir, --report y --output aislados. Conservar MP4 mudo. Con FFmpeg copiar el video y añadir el WAV desde cuadro cero en AAC a Bajito_preview_voces.mp4. No recortar para ocultar desfases, acelerar, normalizar susurros ni regenerar voces.
+- C1. Confirmar con ffprobe 540 × 960, 30 fps, 741 cuadros y 24.70 s, seis tomas en orden y audio completo. Comparar nueve entradas y finales contra timeline con tolerancia de un cuadro. Revisar inicio, pausa de 1.34 s tras L04, volumen bajo L06 y L07 y cierre de 0.94 s.
+- C2. Revisar bocas del hablante y reposo del oyente, especialmente L05 y L07. Documentar muestras de conversación y silencio por toma y cuadro. C3. Revisar eje, encuadre, miradas, continuidad de gorra y mostrador, brazos de Lety, reacción de Brian y remate en B06 sin corte.
+- Entregar MP4 con voces, mudo, hoja de contacto, reporte, timeline, comandos, huellas y resultados por criterio en REPORTE_DESARROLLO.md. Ante fallo documentar toma, tiempo, esperado, observado y causa probable. Conservar evidencia y registrar BLOQUEADA si impide completar. Sin modificar motor, recursos, guion, audio fuente ni canon. Sin limpieza, Git de escritura ni publicación. Liberar rutas y reserva. Codex audita la entrega. Aclaración RGB de EB-A-0012 en asiento separado, sin retrasar el preview.
+
+Reserva Codex 1d8ca12b-2754-43f7-a206-0db33242f4cc liberada al archivar.
+
+2026-12-30T18:30:18.2556537-06:00 · Codex · EB-T-0011/r01 LISTA. Reserva 3af9d714-f634-48cf-bae2-f2eb9f0006ae en main 75884a3 para coordinacion/ENCARGOS_TECNICOS.md y coordinacion/DECISIONES.md. Ajuste de salto final de EB-D-0008 sin cambio de alcance. Rutas liberadas al archivar.
+
+## 2026-12-30T22:15:42.1103882-06:00 · Codex · EB-T-0011/r01/e01 · EN_REVISION
+Reserva 48f1aa39-2c91-4e83-89aa-4a9b7208d876 en main 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7 para coordinacion/ENCARGOS_TECNICOS.md, coordinacion/AUDITORIA.md, coordinacion/ESTADO_PROYECTO.md y coordinacion/evidencias/EB-T-0011/r01/e01/codex/. Acuses 1.2 verificados.
+
+## 2026-12-30T22:17:23.9821598-06:00 · Codex · EB-T-0011/r01/e01 · REABIERTA
+EB-A-0013, P1, Antigravity retoma r01/e02 bajo EB-D-0008. Conservar e01. Nueva salida exclusiva coordinacion/evidencias/EB-T-0011/r01/e02/antigravity/. Mantener criterios C1–C3 y límites originales. Probar primero cuadros de B06 al hablar ambos y al cerrar. Usar solo variantes temporales de cámara en copia aislada de prueba, sin editar guion fuente, actuaciones, motor, recursos, audio ni canon. Buscar dos rostros en tres cuartos sin invertir eje, Brian a izquierda, Lety a derecha. Mantener B06 sin corte. Aplicar a B01 si oculta la boca. Dar aire a visera en B03 y B05 si es viable. Si no se resuelve por encuadre, documentar opciones y bloquear antes de cambios adicionales. Verificar bocas, L08 y cierre con y sin audio. Adjuntar comparativa, parámetros, MP4 completo y evidencia por criterio. Registrar estimación y reserva antes de iniciar. Reserva Codex 48f1aa39-2c91-4e83-89aa-4a9b7208d876 y rutas liberadas al archivar.
+
+## 2026-12-31T13:41:38.1301530-06:00 · Codex · Archivo de propuestas sin activar
+Reserva 754c429b-c1f3-42b0-9c92-dcf756171c42 sobre main 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7 para coordinacion/ENCARGOS_TECNICOS.md y mejoras futuras/README.md. Por indicación de Manuel, [rendimiento, actuación y arquitectura](../mejoras%20futuras/README.md) quedan pendientes. Sin encargo nuevo ni cambio de prioridad de EB-T-0011/r01/e02. Liberación al archivar la reserva.
+
+2026-12-31T13:41:58.1424421-06:00 · Codex · Reserva d7d30641-6c90-434c-8ed2-67b8a8e5b91a en main 75884a3 para coordinacion/ENCARGOS_TECNICOS.md y mejoras futuras/README.md. Se completa la escritura del archivo pendiente y se liberan las rutas al archivar.
+
+## 2026-12-31T13:53:42.1299838-06:00 · Codex · EB-T-0011/r01/e02 · EN_REVISION
+Reserva 7dd22f21-bae2-4ef3-8f09-2b4e9c460ea3 en main 75884a3a093b7107ae5f37814d9fe5f5a5acf3a7 para coordinacion/ENCARGOS_TECNICOS.md, coordinacion/AUDITORIA.md, coordinacion/ESTADO_PROYECTO.md y coordinacion/evidencias/EB-T-0011/r01/e02/codex/. Acuses 1.2 vigentes.
+
+## 2026-12-31T13:54:44.9642880-06:00 · Codex · EB-T-0011/r01/e02 · VERIFICADA
+EB-A-0014 verifica C1–C3 en V5.0.9 y resuelve EB-A-0013.
+
+## 2026-12-31T13:54:45.0231627-06:00 · Codex · EB-T-0011/r01/e02 · CERRADA
+EB-D-0008 autoriza el preview. EB-C-0001 queda para revisión creativa de Manuel. Sin nueva entrega solicitada. Rutas liberadas al archivar 7dd22f21-bae2-4ef3-8f09-2b4e9c460ea3.
+
+## 2026-12-31T14:14:57.3910771-06:00 · Codex · EB-T-0012/r01 · EN_CURSO
+Manuel autoriza subir todas las novedades versionables. Reserva 25d58b54-85d2-40e3-827d-28f8cac1c480 en main 75884a3 para coordinacion/ENCARGOS_TECNICOS.md, coordinacion/ESTADO_PROYECTO.md e integración Git de entregas liberadas. Ambos acuses 1.2 vigentes. Comprobar origin/main al publicar.
+
+2026-12-31T14:15:22.9032199-06:00 · Codex · EB-T-0012/r01/e01 · ENTREGADA. JSON válido, cinco scripts con sintaxis válida y siete huellas coincidentes. Sin render. Liberación al archivar reserva.

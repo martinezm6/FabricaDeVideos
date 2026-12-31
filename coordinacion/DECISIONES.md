@@ -23,3 +23,9 @@ Solicitud directa de publicar todo lo versionable en GitHub y avanzar con EB-T-0
 
 ## EB-D-0006 · APROBADA · Manuel · 2026-12-30T18:20:54.8806275-06:00
 Manuel solicitó publicar todo lo versionable y revisar los pendientes técnicos y creativos. Incluye V5.0.9 y coordinación. La propuesta de siguiente paso queda para revisión de Manuel.
+
+## EB-D-0007 · APROBADA · Manuel · 2026-12-30T18:28:41.7083162-06:00
+Avanzar EB-C-0001 con guion y voces por defecto. Manuel grabará después. Sin cambio de reparto permanente ni canon.
+
+## EB-D-0008 · APROBADA · Manuel · 2026-12-30T18:30:07.5367740-06:00
+Autoriza preview animado aislado de Bajito con las voces provisionales de EB-C-0001/r01/e01 y solicita el relevo a Antigravity. No cambia el reparto definitivo ni el canon.

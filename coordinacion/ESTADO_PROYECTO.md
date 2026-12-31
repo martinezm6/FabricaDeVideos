@@ -1,5 +1,17 @@
 # El Brian · Relevo operativo
-## Corte vigente · 2026-12-30T18:20:54.8806275-06:00 · Codex · V5.0.9 integrada en fb2935b
+## Corte vigente · 2026-12-31T13:54:44.9642880-06:00 · Codex · V5.0.9
+EB-T-0011/r01/e02 CERRADA por [EB-A-0014](AUDITORIA.md). [Bajito e02](evidencias/EB-T-0011/r01/e02/antigravity/Bajito_preview_voces.mp4) listo para revisión de Manuel. Conservar cámaras de guion_prueba_e02.json. Se recomienda iniciar desarrollo creativo del primer corto tras su visto bueno. Sin tarea nueva para Antigravity. Mejoras futuras pendientes.
+
+## Corte anterior · 2026-12-30T22:17:23.9821598-06:00 · Codex · V5.0.9
+EB-T-0011/r01/e01 REABIERTA por [EB-A-0013](AUDITORIA.md). Audio conforme, falta ver la reacción de Brian y verificar ambas bocas en B06. Manuel activa el turno de Antigravity para [e02](ENCARGOS_TECNICOS.md). Codex revisa después. EB-C-0001 sigue en prueba.
+
+## Corte anterior · 2026-12-30T18:30:07.5367740-06:00 · Codex · V5.0.9
+[EB-T-0011/r01](ENCARGOS_TECNICOS.md) P1 LISTA para Antigravity por EB-D-0008. Manuel inicia la sesión de preview de Bajito con voces provisionales. Usar guion y WAV locales de EB-C-0001. Codex revisará imagen y audio tras la entrega. Sin cambios de canon.
+
+## Corte anterior · 2026-12-30T18:28:41.7083162-06:00 · Codex · V5.0.9
+EB-C-0001/r01/e01 · [Bajito](../guiones/EB_C_0001_BAJITO.md) con [maqueta](evidencias/EB-C-0001/r01/e01/codex/Bajito.wav) entregada a Manuel para revisión. Siguiente paso propuesto tras su visto bueno, preview aislado con voces temporales para evaluar bocas, miradas y remate. Antigravity sin encargo nuevo. EB-T-0001 a EB-T-0005 cerradas.
+
+## Corte anterior · 2026-12-30T18:20:54.8806275-06:00 · Codex · V5.0.9 integrada en fb2935b
 EB-T-0001 a EB-T-0005 cerradas. Ambos acuses 1.2 vigentes. EB-D-0006 autoriza publicación. [EB-C-0001](ENCARGOS_TECNICOS.md) propuesta para Manuel. Cero episodios registrados. La cámara de T06 y T09 pasó la revisión. El motor admite duraciones y fonemas externos, pero falta comprobar la actuación con voz y montaje reales. El audio sigue a cargo de Manuel.
 Pendientes por orden de uso: revisar gorras y cabello en giros del reparto elegido, verificar por ID escenarios y gags visibles antes del primer corto, aclarar estatus de personajes satíricos antes de usarlos. Queda la precisión RGB de EB-A-0012 para la próxima sesión de Antigravity. Sin tarea técnica nueva.
 
@@ -74,3 +86,6 @@ Protocolo 1.1 sobre main ee8f759. Codex integra y verifica cada commit. Antigrav
 
 ## 2026-12-30T00:28:48.5637071-06:00 · Codex · EB-T-0009/r01/e01 · Protocolo 1.2
 Codex registró su acuse en ENCARGOS_TECNICOS.md. Antigravity pendiente al corte. Al retomar, leer y acusar en REPORTE_DESARROLLO.md antes de continuar EB-T-0003. Codex cotejará ambos registros antes de integrar entregas ajenas. Sin cambios de canon ni cierres técnicos.
+
+## 2026-12-31T14:15:22.9032199-06:00 · Codex · EB-T-0012/r01/e01
+Ambos acuses 1.2 comprobados. Bajito ead022f, pruebas e5a3b55 y f429dcb, propuestas pendientes 64fe0c8. EB-T-0011 cerrado según auditoría. Sigue revisión creativa de Manuel. Sin cambios de canon.
