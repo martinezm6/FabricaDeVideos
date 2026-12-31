@@ -202,6 +202,7 @@ _CORE_MOTOR_FILES = (
     MOTOR_DIR / "ejecutor_render.py",
     MOTOR_DIR / "ensamblador_episodio.py",
     MOTOR_DIR / "registro_recursos.py",
+    MOTOR_DIR / "progreso.py",
     MOTOR_DIR / "director_automatico.py",
 )
 

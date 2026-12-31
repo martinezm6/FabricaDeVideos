@@ -36,38 +36,55 @@ for _p in (str(PROJECT_ROOT), str(PERSONAJES_DIR)):
         sys.path.insert(0, _p)
 
 
-def _get_rss_mb() -> float:
-    """Obtiene consumo aproximado de memoria RSS del proceso Blender en MB (Windows/POSIX)."""
+def _get_rss_mb_optional() -> float | None:
+    """Obtiene consumo real de memoria RSS del proceso Blender en MB (None si no disponible)."""
+    if os.name == "nt":
+        try:
+            import ctypes
+            from ctypes import wintypes
+
+            class PROCESS_MEMORY_COUNTERS(ctypes.Structure):
+                _fields_ = [
+                    ("cb", wintypes.DWORD),
+                    ("PageFaultCount", wintypes.DWORD),
+                    ("PeakWorkingSetSize", ctypes.c_size_t),
+                    ("WorkingSetSize", ctypes.c_size_t),
+                    ("QuotaPeakPagedPoolUsage", ctypes.c_size_t),
+                    ("QuotaPagedPoolUsage", ctypes.c_size_t),
+                    ("QuotaPeakNonPagedPoolUsage", ctypes.c_size_t),
+                    ("QuotaNonPagedPoolUsage", ctypes.c_size_t),
+                    ("PagefileUsage", ctypes.c_size_t),
+                    ("PeakPagefileUsage", ctypes.c_size_t),
+                ]
+
+            pmc = PROCESS_MEMORY_COUNTERS()
+            pmc.cb = ctypes.sizeof(PROCESS_MEMORY_COUNTERS)
+            k32 = ctypes.windll.kernel32
+            k32.GetCurrentProcess.restype = ctypes.c_void_p
+            h = k32.GetCurrentProcess()
+            fn = getattr(k32, "K32GetProcessMemoryInfo", None) or ctypes.windll.psapi.GetProcessMemoryInfo
+            fn.argtypes = [ctypes.c_void_p, ctypes.c_void_p, wintypes.DWORD]
+            if fn(h, ctypes.byref(pmc), pmc.cb):
+                return round(pmc.WorkingSetSize / (1024.0 * 1024.0), 1)
+        except Exception:
+            return None
+        return None
     try:
-        import ctypes
-        from ctypes import wintypes
-
-        class PROCESS_MEMORY_COUNTERS(ctypes.Structure):
-            _fields_ = [
-                ("cb", wintypes.DWORD),
-                ("PageFaultCount", wintypes.DWORD),
-                ("PeakWorkingSetSize", ctypes.c_size_t),
-                ("WorkingSetSize", ctypes.c_size_t),
-                ("QuotaPeakPagedPoolUsage", ctypes.c_size_t),
-                ("QuotaPagedPoolUsage", ctypes.c_size_t),
-                ("QuotaPeakNonPagedPoolUsage", ctypes.c_size_t),
-                ("QuotaNonPagedPoolUsage", ctypes.c_size_t),
-                ("PagefileUsage", ctypes.c_size_t),
-                ("PeakPagefileUsage", ctypes.c_size_t),
-            ]
-
-        pmc = PROCESS_MEMORY_COUNTERS()
-        pmc.cb = ctypes.sizeof(PROCESS_MEMORY_COUNTERS)
-        k32 = ctypes.windll.kernel32
-        k32.GetCurrentProcess.restype = ctypes.c_void_p
-        h = k32.GetCurrentProcess()
-        fn = getattr(k32, "K32GetProcessMemoryInfo", None) or ctypes.windll.psapi.GetProcessMemoryInfo
-        fn.argtypes = [ctypes.c_void_p, ctypes.c_void_p, wintypes.DWORD]
-        if fn(h, ctypes.byref(pmc), pmc.cb):
-            return round(pmc.WorkingSetSize / (1024 * 1024), 1)
+        sp = Path(f"/proc/{os.getpid()}/status")
+        if sp.exists():
+            for line in sp.read_text(encoding="utf-8", errors="ignore").splitlines():
+                if line.startswith("VmRSS:"):
+                    parts = line.split()
+                    if len(parts) >= 2:
+                        return round(float(parts[1]) / 1024.0, 1)
     except Exception:
-        pass
-    return 0.0
+        return None
+    return None
+
+
+def _get_rss_mb() -> float:
+    val = _get_rss_mb_optional()
+    return val if val is not None else 0.0
 
 
 def _png_ok(p: Path, expected_size: tuple[int, int] | None = None) -> bool:
@@ -134,6 +151,7 @@ def _run_job(job_path: Path) -> int:
     raw_mp4 = Path(job["raw_mp4"]).resolve()
     result_path = Path(job["result_path"]).resolve()
     latest_result_path = Path(job["latest_result_path"]).resolve() if job.get("latest_result_path") else None
+    worker_progress_path = Path(job["worker_progress_path"]).resolve() if job.get("worker_progress_path") else None
     resume = bool(job.get("resume", True))
     shot_hash = job.get("shot_hash")
     run_id = job.get("run_id")
@@ -147,6 +165,65 @@ def _run_job(job_path: Path) -> int:
         if os.name == "nt" and len(s) >= 245 and not s.startswith("\\\\?\\"):
             return Path("\\\\?\\" + s)
         return p
+
+    worker_peak_rss: list[float | None] = [None]
+    reused_set: set[int] = set()
+    rendered_set: set[int] = set()
+    last_frame_actual: list[int | None] = [None]
+    last_render_frames_s: list[float] = [0.0]
+    build_elapsed_ref: list[float] = [0.0]
+    total_units_ref: list[int] = [int(shot_tl["frames_render"])]
+
+    def _emit_worker_progress(
+        etapa_worker: str,
+        frame_actual: int | None = None,
+        tiempo_render_frames_s: float | None = None,
+        detalle: str | None = None,
+        error: str | None = None,
+    ) -> None:
+        if worker_progress_path is None:
+            return
+        if frame_actual is not None:
+            last_frame_actual[0] = int(frame_actual)
+        if tiempo_render_frames_s is not None:
+            last_render_frames_s[0] = round(max(0.0, float(tiempo_render_frames_s)), 3)
+        rss = _get_rss_mb_optional()
+        if rss is not None:
+            worker_peak_rss[0] = rss if worker_peak_rss[0] is None else max(worker_peak_rss[0], rss)
+        reut_n = len(reused_set)
+        rend_n = len(rendered_set)
+        payload = {
+            "pid": os.getpid(),
+            "toma_id": shot["id"],
+            "mode": mode,
+            "run_id": run_id,
+            "attempt_id": attempt_id,
+            "etapa_worker": etapa_worker,
+            "detalle": detalle,
+            "frame_actual": last_frame_actual[0],
+            "frames_reutilizados": reut_n,
+            "frames_renderizados": rend_n,
+            "frames_procesados": reut_n + rend_n,
+            "frames_totales": total_units_ref[0],
+            "tiempo_construccion_s": build_elapsed_ref[0],
+            "tiempo_render_frames_s": last_render_frames_s[0],
+            "rss_mb": rss,
+            "pico_rss_mb": worker_peak_rss[0],
+            "fecha_local_iso": datetime.now().astimezone().isoformat(timespec="milliseconds"),
+            "error": error,
+        }
+        raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
+        wp = _win_long(worker_progress_path)
+        tmp_w = _win_long(worker_progress_path.with_suffix(f"{worker_progress_path.suffix}.tmp"))
+        for i in range(4):
+            try:
+                wp.parent.mkdir(parents=True, exist_ok=True)
+                tmp_w.write_text(raw, encoding="utf-8")
+                os.replace(tmp_w, wp)
+                return
+            except OSError:
+                if i < 3:
+                    time.sleep(0.01 * (i + 1))
 
     def _write_shot_report(rep_obj: dict) -> None:
         rep_obj["fecha_iso"] = datetime.now().astimezone().isoformat()
@@ -188,10 +265,12 @@ def _run_job(job_path: Path) -> int:
     }
 
     try:
+        _emit_worker_progress("construccion_escena", detalle="construyendo_escenario_y_personajes")
         # 1. Construir escena
         ctx = construir_escena_toma(shot, cont_toma, mode=mode, work_dir=ep_dir)
         scene = ctx["scene"]
 
+        _emit_worker_progress("actuacion_y_camara", detalle="animando_y_validando_camara")
         # 2. Paso previo de actuacion + camara validada (si la camara ajusta encuadre, re-apunta 4ta pared!)
         # Camara provisional rapida para que las miradas a camara tengan objetivo real
         cam_prov = None
@@ -202,11 +281,13 @@ def _run_job(job_path: Path) -> int:
         # Segunda pasada ligera de actuacion ya con la camara final validada (garantiza mirada 4ta pared exacta!)
         act_stats = animar_toma_completa(ctx, shot_tl, cam_obj=cam_obj)
 
+        _emit_worker_progress("efectos_3d", detalle="aplicando_efectos_y_estilo")
         # 3. Efectos 3D, estilos narrativos y cuarta pared
         fx_stats = aplicar_efectos_3d_toma(ctx, shot_tl, mode=mode)
 
         t_build = time.perf_counter()
-        report["tiempo_construccion_s"] = round(t_build - t0, 3)
+        build_elapsed_ref[0] = round(t_build - t0, 3)
+        report["tiempo_construccion_s"] = build_elapsed_ref[0]
         report["camara"] = cam_meta
         report["actuacion"] = act_stats
         report["efectos_3d"] = fx_stats
@@ -219,6 +300,7 @@ def _run_job(job_path: Path) -> int:
 
         # --- MODO STORYBOARD: 3 cuadros clave representativos ---
         if mode == "storyboard":
+            total_units_ref[0] = 3
             prev_dir = ep_dir / "previews"
             prev_dir.mkdir(parents=True, exist_ok=True)
             key_frames = [
@@ -227,21 +309,35 @@ def _run_job(job_path: Path) -> int:
                 ("fin", max(1, render_frames)),
             ]
             out_pngs = []
-            for tag, fr in key_frames:
+            t_sb_render0 = time.perf_counter()
+            _emit_worker_progress("render_blender", detalle="storyboard_3_cuadros")
+            for idx_k, (tag, fr) in enumerate(key_frames, start=1):
                 out_p = prev_dir / f"{shot['id']}_sb_{tag}.png"
                 if resume and _png_ok(out_p, expected_size=exp_size):
-                    report["frames_reutilizados"] += 1
+                    reused_set.add(idx_k)
+                    _emit_worker_progress("render_blender", frame_actual=fr, detalle=f"storyboard:{tag}(cache)")
                 else:
                     if out_p.exists():
                         out_p.unlink(missing_ok=True)
                     scene.frame_set(fr)
                     scene.render.filepath = str(out_p)
                     bpy.ops.render.render(write_still=True)
-                    report["frames_renderizados"] += 1
+                    reused_set.discard(idx_k)
+                    rendered_set.add(idx_k)
+                    _emit_worker_progress(
+                        "render_blender",
+                        frame_actual=fr,
+                        tiempo_render_frames_s=time.perf_counter() - t_sb_render0,
+                        detalle=f"storyboard:{tag}",
+                    )
                 out_pngs.append(str(out_p))
+            report["frames_reutilizados"] = len(reused_set)
+            report["frames_renderizados"] = len(rendered_set)
             report["storyboard_pngs"] = out_pngs
             report["tiempo_render_s"] = round(time.perf_counter() - t_build, 3)
+            report["memoria_rss_mb"] = max(report["memoria_rss_mb"], _get_rss_mb())
             report["ok"] = True
+            _emit_worker_progress("toma_renderizada", detalle="storyboard_ok")
             pl.cleanup_blender_orphans()
             _write_shot_report(report)
             return 0
@@ -304,21 +400,43 @@ def _run_job(job_path: Path) -> int:
         step = 6 if mode == "animatic" else 1
 
         if step == 1:
+            total_units_ref[0] = render_frames
             # Limpiar frames corruptos o de resolucion invalida antes del render nativo de animacion
-            reused = 0
             for fr in range(1, render_frames + 1):
                 fpng = frames_dir / f"frame_{fr:04d}.png"
                 if resume and _png_ok(fpng, expected_size=exp_size):
-                    reused += 1
+                    reused_set.add(fr)
                 elif fpng.exists():
                     fpng.unlink(missing_ok=True)
-            report["frames_reutilizados"] = reused
-            report["frames_renderizados"] = render_frames - reused
-            if reused < render_frames:
+            _emit_worker_progress(
+                "render_blender",
+                frame_actual=max(reused_set) if reused_set else None,
+                detalle=f"inicio_render (reutilizados={len(reused_set)}/{render_frames})",
+            )
+            t_render_loop0 = time.perf_counter()
+            if len(reused_set) < render_frames:
+                def _on_render_write(scene_arg, _depsgraph=None) -> None:
+                    fr_cur = int(getattr(scene_arg, "frame_current", 0))
+                    if 1 <= fr_cur <= render_frames:
+                        reused_set.discard(fr_cur)
+                        rendered_set.add(fr_cur)
+                    _emit_worker_progress(
+                        "render_blender",
+                        frame_actual=fr_cur if fr_cur >= 1 else None,
+                        tiempo_render_frames_s=time.perf_counter() - t_render_loop0,
+                        detalle=f"frame_{fr_cur:04d}",
+                    )
+
                 scene.render.use_overwrite = not resume
                 scene.render.use_placeholder = False
                 scene.render.filepath = str(frames_dir / "frame_")
-                bpy.ops.render.render(animation=True)
+                bpy.app.handlers.render_write.append(_on_render_write)
+                try:
+                    bpy.ops.render.render(animation=True)
+                finally:
+                    if _on_render_write in bpy.app.handlers.render_write:
+                        bpy.app.handlers.render_write.remove(_on_render_write)
+
             # Comprobar integridad final de los N frames antes de codificar MP4
             for fr in range(1, render_frames + 1):
                 fpng = frames_dir / f"frame_{fr:04d}.png"
@@ -327,23 +445,46 @@ def _run_job(job_path: Path) -> int:
                     scene.frame_set(fr)
                     scene.render.filepath = str(fpng)
                     bpy.ops.render.render(write_still=True)
+                    reused_set.discard(fr)
+                    rendered_set.add(fr)
+                    _emit_worker_progress(
+                        "render_blender",
+                        frame_actual=fr,
+                        tiempo_render_frames_s=time.perf_counter() - t_render_loop0,
+                        detalle=f"reparacion_frame_{fr:04d}",
+                    )
+            report["frames_reutilizados"] = len(reused_set)
+            report["frames_renderizados"] = len(rendered_set)
         else:
             frames_to_render = list(range(1, render_frames + 1, step))
             if frames_to_render[-1] != render_frames:
                 frames_to_render.append(render_frames)
             kf_set = set(frames_to_render)
+            total_units_ref[0] = len(frames_to_render)
+            _emit_worker_progress("render_blender", detalle=f"animatic_{len(frames_to_render)}_keyframes")
+            t_anim_loop0 = time.perf_counter()
 
             for fr in frames_to_render:
                 fpng = frames_dir / f"frame_{fr:04d}.png"
                 if resume and _png_ok(fpng, expected_size=exp_size):
-                    report["frames_reutilizados"] += 1
+                    reused_set.add(fr)
+                    _emit_worker_progress("render_blender", frame_actual=fr, detalle=f"animatic_kf_{fr:04d}(cache)")
                     continue
                 if fpng.exists():
                     fpng.unlink(missing_ok=True)
                 scene.frame_set(fr)
                 scene.render.filepath = str(fpng)
                 bpy.ops.render.render(write_still=True)
-                report["frames_renderizados"] += 1
+                reused_set.discard(fr)
+                rendered_set.add(fr)
+                _emit_worker_progress(
+                    "render_blender",
+                    frame_actual=fr,
+                    tiempo_render_frames_s=time.perf_counter() - t_anim_loop0,
+                    detalle=f"animatic_kf_{fr:04d}",
+                )
+            report["frames_reutilizados"] = len(reused_set)
+            report["frames_renderizados"] = len(rendered_set)
 
             # En animatic, rellenar frames intermedios copiando siempre desde el keyframe vigente
             import shutil
@@ -356,6 +497,7 @@ def _run_job(job_path: Path) -> int:
                     shutil.copy2(last_valid, fpng)
 
         # Codificar MP4 crudo de la toma (30 fps exactos, SIN audio!)
+        _emit_worker_progress("codificacion_toma", detalle="ffmpeg_raw_mp4")
         raw_mp4.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run([
             ffmpeg_exe, "-y", "-framerate", "30",
@@ -368,6 +510,7 @@ def _run_job(job_path: Path) -> int:
         report["tiempo_render_s"] = round(time.perf_counter() - t_build, 3)
         report["memoria_rss_mb"] = max(report["memoria_rss_mb"], _get_rss_mb())
         report["ok"] = True
+        _emit_worker_progress("toma_renderizada", detalle="ok")
         pl.cleanup_blender_orphans()
         _write_shot_report(report)
         return 0
@@ -378,6 +521,9 @@ def _run_job(job_path: Path) -> int:
         report["error"] = f"{type(ex).__name__}: {ex}"
         report["traceback"] = traceback.format_exc()
         report["tiempo_render_s"] = round(time.perf_counter() - t0, 3)
+        report["frames_reutilizados"] = len(reused_set)
+        report["frames_renderizados"] = len(rendered_set)
+        _emit_worker_progress("fallo_worker", detalle=report["error"], error=report["error"])
         _write_shot_report(report)
         print(f"[ERROR_RENDER:{shot['id']}] {report['error']}", file=sys.stderr)
         return 1

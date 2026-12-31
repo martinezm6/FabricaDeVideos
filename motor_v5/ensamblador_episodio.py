@@ -15,7 +15,7 @@ from __future__ import annotations
 
 import subprocess
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 from motor_v5.entorno import detect_ffmpeg, detect_ffprobe, ensure_paths_on_syspath
 
@@ -89,6 +89,7 @@ def ensamblar_episodio(
     timeline: dict[str, Any],
     out_mp4: Path,
     ffmpeg_exe: str | Path | None = None,
+    progress_cb: Callable[[int, int, str], None] | None = None,
 ) -> Path:
     """
     Ensambla todos los clips del episodio respetando exactamente:
@@ -105,6 +106,8 @@ def ensamblar_episodio(
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
 
     if len(clip_paths) == 1:
+        if progress_cb is not None:
+            progress_cb(0, 1, "ensamblando toma unica")
         exp_f = int(tomas_tl[0]["frames_nominales"])
         _run_ff([
             ff, "-y", "-i", str(clip_paths[0]),
@@ -112,6 +115,8 @@ def ensamblar_episodio(
             "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "17", "-an",
             str(out_mp4),
         ])
+        if progress_cb is not None:
+            progress_cb(1, 1, "toma unica ensamblada")
         return out_mp4
 
     # Detectar resolucion real de los clips (1080x1920 en final, 540x960 en preview, 360x640 en animatic)
@@ -122,6 +127,9 @@ def ensamblar_episodio(
     cur = clip_paths[0]
     cur_frames = int(tomas_tl[0]["frames_render"])
     temps: list[Path] = []
+    total_steps = len(clip_paths) - 1
+    if progress_cb is not None:
+        progress_cb(0, total_steps, f"iniciando ensamblado de {len(clip_paths)} clips")
 
     for i in range(1, len(clip_paths)):
         nxt_clip = clip_paths[i]
@@ -140,6 +148,8 @@ def ensamblar_episodio(
             _concat_exact(ff, [cur, nxt_clip], step_out, expected_frames=merged_frames, fps=fps)
             cur = step_out
             cur_frames = merged_frames
+            if progress_cb is not None:
+                progress_cb(i, total_steps, f"corte directo {i}/{total_steps}")
             continue
 
         if kind in ("xfade", "eyelids_close_open"):
@@ -160,6 +170,8 @@ def ensamblar_episodio(
             ])
             cur = step_out
             cur_frames = merged_frames
+            if progress_cb is not None:
+                progress_cb(i, total_steps, f"transicion {tipo} {i}/{total_steps}")
             continue
 
         # flash_cut / tv_static: recortar trim_out_a y trim_in_b e insertar df frames exactos en medio
@@ -198,6 +210,8 @@ def ensamblar_episodio(
         ])
         cur = step_out
         cur_frames = merged_frames
+        if progress_cb is not None:
+            progress_cb(i, total_steps, f"transicion {tipo} {i}/{total_steps}")
 
     for tp in temps:
         tp.unlink(missing_ok=True)

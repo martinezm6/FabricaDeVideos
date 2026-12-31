@@ -95,9 +95,9 @@ def _normalize_camara(cam_raw: Any) -> dict[str, Any]:
             "fstop": cam_raw.get("fstop"),
             "distancia": cam_raw.get("distancia"),
             "angulo_yaw": cam_raw.get("angulo_yaw"),
-            "altura_offset": float(cam_raw.get("altura_offset", 0.0)),
-            "look_room": float(cam_raw.get("look_room", 0.0)),
-            "excepciones": list(cam_raw.get("excepciones", [])),
+            "altura_offset": cam_raw.get("altura_offset", 0.0),
+            "look_room": cam_raw.get("look_room", 0.0),
+            "excepciones": list(cam_raw.get("excepciones", [])) if isinstance(cam_raw.get("excepciones", []), list) else [],
             "ubicacion_forzada": cam_raw.get("ubicacion_forzada"),
             "objetivo_forzado": cam_raw.get("objetivo_forzado"),
         }
@@ -190,12 +190,22 @@ def compilar_guion(
             f"censura_subtitulos invalido: '{censura}'.", MODOS_CENSURA,
         ))
 
-    fps = int(raw_data.get("fps", 30))
-    if fps <= 0 or fps > 120:
-        errores.append(_err("$.fps", "INVALID_FPS", f"fps invalido: {fps}. Debe ser 30 (o 1..120)."))
+    raw_fps = raw_data.get("fps", 30)
+    if isinstance(raw_fps, bool) or not isinstance(raw_fps, (int, float)) or not math.isfinite(float(raw_fps)) or float(raw_fps) != int(raw_fps):
+        errores.append(_err("$.fps", "INVALID_FPS", f"fps invalido: {raw_fps!r}. Debe ser un entero entre 1 y 120 (canon: 30)."))
         fps = 30
+    else:
+        fps = int(raw_fps)
+        if fps <= 0 or fps > 120:
+            errores.append(_err("$.fps", "INVALID_FPS", f"fps invalido: {fps}. Debe ser 30 (o 1..120)."))
+            fps = 30
 
-    base_seed = int(seed_override if seed_override is not None else raw_data.get("semilla", _seed_from_id(ep_id)))
+    raw_seed = seed_override if seed_override is not None else raw_data.get("semilla", _seed_from_id(ep_id))
+    if isinstance(raw_seed, bool) or not isinstance(raw_seed, (int, float)) or not math.isfinite(float(raw_seed)) or float(raw_seed) != int(raw_seed):
+        errores.append(_err("$.semilla", "INVALID_SEED", f"semilla invalida: {raw_seed!r}. Debe ser un entero."))
+        base_seed = _seed_from_id(ep_id)
+    else:
+        base_seed = int(raw_seed)
     consecuencias = list(raw_data.get("consecuencias_permanentes", []))
     refs_ext = dict(raw_data.get("referencias_temporales_externas", {}))
 
@@ -316,6 +326,22 @@ def compilar_guion(
                 cam_norm["angulo_yaw"] = None
             else:
                 cam_norm["angulo_yaw"] = float(raw_yaw)
+
+        for field_name, err_code_cam in (
+            ("altura_offset", "INVALID_CAMERA_HEIGHT_OFFSET"),
+            ("look_room", "INVALID_CAMERA_LOOK_ROOM"),
+        ):
+            raw_val = cam_norm.get(field_name)
+            if raw_val is None:
+                cam_norm[field_name] = 0.0
+            elif isinstance(raw_val, bool) or not isinstance(raw_val, (int, float)) or not math.isfinite(float(raw_val)):
+                errores.append(_err(
+                    f"{tpath}.camara.{field_name}", err_code_cam,
+                    f"[{tid}] 'camara.{field_name}' debe ser un numero finito (recibido: {raw_val!r}).",
+                ))
+                cam_norm[field_name] = 0.0
+            else:
+                cam_norm[field_name] = float(raw_val)
 
         # Realidad temporal (soporta entrada, salida, aislada/cutaway y anidamiento)
         rt_raw = t.get("realidad_temporal")

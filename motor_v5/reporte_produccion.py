@@ -46,6 +46,7 @@ def generar_reporte_produccion(
     etapa_fallo: str | None = None,
     reporte_previo_referencia: dict[str, Any] | None = None,
     immutable_run_report_path: Path | None = None,
+    progreso_resumen: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     cache_hits = sum(1 for r in shot_results if r.get("desde_cache"))
     cache_misses = len(shot_results) - cache_hits
@@ -125,6 +126,8 @@ def generar_reporte_produccion(
     }
     if reporte_previo_referencia is not None:
         rep["reporte_previo_referencia"] = reporte_previo_referencia
+    if progreso_resumen is not None:
+        rep["progreso_local"] = progreso_resumen
     if immutable_run_report_path is not None:
         rep["reporte_inmutable_intento"] = to_relative_posix(immutable_run_report_path)
         _atomic_write_json(immutable_run_report_path, rep)

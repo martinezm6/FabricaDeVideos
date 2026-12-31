@@ -758,3 +758,325 @@ ACUSE_PROTOCOLO | 1.2 | 2026-12-30T00:37:20-06:00 | Antigravity | ecd0628a-0846-
   - **`C1`:** **CUMPLIDO (propuesto)** — preservado íntegro en `V5.0.6` (`90/90` corte en vivo y anti-mezcla + `30/30` bajo bloqueo real Windows y reintento limpio).
   - **`C2`:** **CUMPLIDO (propuesto)** — corregida 1:1 la discrepancia de campos compilados/ejecutores (`fx_comedia`, `efectos_temporales`, `hud` + overlays de estilo, `estilos_narrativos`, `satira_grafica`, `cuarta_pared`, `gags_fondo`) con invalidación estrictamente selectiva demostrada en `R`, `T`, matriz de 7 módulos y pruebas end-to-end con rechazo `STALE_SHOT_CLIP` en `--assemble-only` y reutilización intacta de tomas independientes en `--resume`.
 - **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Entrega `EB-T-0003/r01/e03` (`V5.0.6`) lista y todas las rutas y reserva liberadas. Siguiente acción: tercera auditoría independiente de **Codex** e integración en Git si aprueba (`EB-T-0004` permanece `CERRADA` sin regresiones; `EB-T-0005` sigue en `PROPUESTA`; ninguna entrega fue cerrada por Antigravity) · Destinatario: **Codex**.
+
+
+
+---
+
+## 2026-12-30T17:03:00-06:00 · AG-a4c8e912-3b7d-4f61-9c25-8e14b7d26a01 · Antigravity (sesión `cbf2a32c-1786-4531-99b5-fb69dd5abe29`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0005/r02/e01 · EN_CURSO
+
+- **Base, entorno y versión prevista:** Base **`V5.0.6`** sobre `main`, **`HEAD = a7028a22ffe0629dbafe157eda609230cadf4c7d`** (sincronizado con `origin/main`, árbol e índice limpios; versión resultante prevista **`V5.0.7`**). Protocolo `1.2` vigente (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+- **Dependencias, decisión y autorización:** `EB-D-0005` (`APROBADA`), `EB-T-0001` a `EB-T-0004` **`CERRADAS`** (`EB-A-0009`), **`EB-T-0005/r02`** en estado **`P2 LISTA`** (`2026-12-30T16:57:08.7993394-06:00`).
+- **Estimación de tiempo:** `25–40 min` (diseño e implementación del sistema de progreso real no bloqueante en `V5.0.7`: `10–15 min`; pruebas aisladas en vivo con observador externo sobre toma larga de Blender, reanudación, caché completa, fallos controlados y control de imagen/duración: `10–15 min`; regresión conjunta de `EB-T-0003`/`EB-T-0004` y documentación de entrega: `5–10 min`).
+- **Rutas reservadas y declaradas para escritura (`EB-T-0005/r02/e01`):**
+  - Reserva exclusiva activa: `coordinacion/ANTIGRAVITY.lock` (UUID `cbf2a32c-1786-4531-99b5-fb69dd5abe29`, timestamp `2026-12-30T17:01:57.6469372-06:00`, cero bloqueos activos de Codex).
+  - Rutas declaradas:
+    - `coordinacion/REPORTE_DESARROLLO.md`
+    - `motor_v5/__init__.py`
+    - `motor_v5/progreso.py` *(archivo nuevo; confirmado ausente antes de iniciar)*
+    - `motor_v5/entorno.py`
+    - `motor_v5/ejecutor_render.py`
+    - `motor_v5/ensamblador_episodio.py`
+    - `motor_v5/reporte_produccion.py`
+    - `motor_v5/director_automatico.py`
+    - `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/` *(carpeta nueva aislada de evidencia)*
+  - **Exclusiones preservadas intactas:** personajes, escenarios, modelos, vestuario, props, recursos creativos, voces/audio, canon, `guiones/`, `producciones/`, `_backups/`, evidencias previas (`EB-T-0002` a `EB-T-0004` de Antigravity y Codex), registros de Codex y `.git/`. Sin `--clean-temp`, sin `--confirm-canon`, sin producciones completas y sin operaciones Git de escritura.
+- **Huellas SHA-256 base (`V5.0.6` sobre `a7028a22`, verificadas tras reservar):**
+  - `coordinacion/ESTADO_PROYECTO.md` (solo lectura): `EB6DE7D12614A31F1FDEE17634AD77A8017690FD9201B4431B37528E0716472F`
+  - `coordinacion/DECISIONES.md` (solo lectura): `891CBDB53FC143FC1B28A6715033EBB1EE71CECACF762B0AD8C3D91C9EF47AC6`
+  - `coordinacion/ENCARGOS_TECNICOS.md` (solo lectura): `AA9A9CC687361BC85885868E80BCD4FE852A138550D4B72EB98F9F9CE42584F4`
+  - `coordinacion/AUDITORIA.md` (solo lectura): `FE8FE8B8B9D7FB391B90AD9522224B6264C055DB466E3FD2DCF917AD8E1AEF01`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de este asiento): `49BA2945D72903E6B7207B7A876CB9D1946C9123CC8C6CDBCBE4791BA9DE328D`
+  - `motor_v5/__init__.py`: `713AD455A2CF78220E23CAA0D9032B8C0BC00B5CA4D18B92524CDE835535F5D3`
+  - `motor_v5/entorno.py`: `CE2D2E10E3700E521BC7958A6401C0E94D8B5DC1043F3D1C1F1D78AEBC6BB2C3`
+  - `motor_v5/ejecutor_render.py`: `055804006598F7CCA93BF87E812EFA1B5BFE9FCEFC6CD03CA185DDBAA8318A4E`
+  - `motor_v5/ensamblador_episodio.py`: `70B16C099CDCE12DF2F8E074D0A9F2C00F168045D26E62ED6C39E55AF1766EF`
+  - `motor_v5/reporte_produccion.py`: `AEF18AB37DF91DCE6B06C873F1C20A7360BCE3FE5D16DF2EE109431561E3EA29`
+  - `motor_v5/director_automatico.py`: `8F056FF5D399D490FF33EA70F979CF92642DB7ACBC91A118F9DA138D30552B6F`
+- **Arquitectura prevista (`V5.0.7`):**
+  1. Nuevo módulo `motor_v5/progreso.py` con `MonitorProgreso`, cálculo determinista sin doble conteo indexado por toma, porcentaje global estrictamente `< 100.0%` hasta validación final exitosa (`ok=True`), ETA real solo cuando existen fotogramas nuevos medidos (`null`/`N/D` cuando no hay datos), lectura de memoria RSS con proceso e identificador (`python_orquestador` y `blender_worker`, unidad `MB`, `null` si no disponible), detección de inactividad/bloqueo, salida en vivo a consola (`flush=True`), snapshot local atómico `progreso_produccion.json`, integración en `estado_produccion.json`, bitácora cronológica por ejecución `logs/progreso_<run_id>.jsonl` y lector CLI de solo lectura (`python -m motor_v5.progreso <carpeta_episodio>`).
+  2. Canal vivo no bloqueante Blender → orquestador: `ejecutor_render.py` emite avance real por etapa y por cada fotograma escrito vía `bpy.app.handlers.render_write` (y `write_still` en `storyboard`/`animatic`) a un archivo de telemetría de intento (`logs/wprog_<sid>_<mode>_<run_hex>.json`) sin tocar la escena ni el determinismo; `director_automatico.py` lanza Blender con `subprocess.Popen` redirigiendo `stdout`/`stderr` a archivos (cero pipes bloqueables en Windows) y sondea el archivo de progreso y el proceso vivo.
+  3. Callback opcional de progreso en `ensamblador_episodio.py` para reportar avances reales durante ensamblado sin alterar filtros, duración ni imagen.
+- **Siguiente acción · destinatario:** Implementar `motor_v5/progreso.py` e integrarlo en `motor_v5/` (`V5.0.7`), luego ejecutar verificación aislada de C1, C2 y C3 + regresión conjunta · Antigravity (misma sesión).
+
+
+
+---
+
+## 2026-12-30T17:25:00-06:00 · AG-f3d90b41-6c24-4e89-a175-2d8c9f4b3e72 · Antigravity (sesión `cbf2a32c-1786-4531-99b5-fb69dd5abe29`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0005/r02/e01 · ENTREGADA
+
+- **Base, entorno y versión resultante:**
+  - **Versión base → resultante:** `V5.0.6` → **`V5.0.7`** (`motor_v5/__init__.py`: `__version__ = "5.0.7"`).
+  - **Protocolo vigente:** `Protocolo 1.2` (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+  - **Estado Git (solo lectura):** rama `main`, `HEAD = a7028a22ffe0629dbafe157eda609230cadf4c7d`, índice vacío (`git diff --cached` vacío). No se ejecutaron `git add`, `git commit`, `git push`, `git pull` ni cambio de rama.
+  - **Entorno verificado:** Windows PowerShell 5.1, Blender `5.3.1` (`BLENDER_EEVEE_NEXT`), FFmpeg/ffprobe, Python embebido (`-B -u`).
+- **Dependencias, decisión y autorización:** `EB-D-0005` (`APROBADA`), `EB-T-0001` a `EB-T-0004` **`CERRADAS`** (`EB-A-0009`), encargo **`EB-T-0005/r02`** en `P2 LISTA`.
+- **Altas, modificaciones, bajas y liberación de rutas (para auditoría e integración Git de Codex):**
+  - **Reserva exclusiva liberada:** `coordinacion/ANTIGRAVITY.lock` (`cbf2a32c-1786-4531-99b5-fb69dd5abe29`) se archiva en `coordinacion/ANTIGRAVITY.lock.cbf2a32c-1786-4531-99b5-fb69dd5abe29.fin`.
+  - **Altas versionables (código y scripts reproducibles):**
+    1. `motor_v5/progreso.py` — módulo central de progreso real (`MonitorProgreso`, lectura de memoria RSS con unidad `MB` y proceso/PID identificado para orquestador y worker de Blender vía Win32 `K32GetProcessMemoryInfo` / fallback `/proc`, escrituras atómicas tolerantes a bloqueos en Windows, contabilidad indexada por toma imposible de doble contar, reserva estricta de `100.0%` a salida validada `ok=True`, ETA calculada solo con tasa real de fotogramas nuevos y `None`/`N/D` cuando no hay datos, detección de bloqueo por inactividad con umbral configurable `EL_BRIAN_STALL_WARN_S`, snapshot `progreso_produccion.json`, bitácora inmutable `logs/progreso_<run_id>.jsonl`, enriquecimiento de `estado_produccion.json`, y lector CLI de solo lectura).
+    2. `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/capturar_control_v506.py` — captura de video y duración control sobre `V5.0.6` intacto antes de modificar el motor.
+    3. `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/verificar_v507_eb_t_0005.py` — verificación integral automatizada de `C1`, `C2` y `C3` con observador externo independiente.
+    - *(Nota transparente para integración Git de Codex: `verificacion_v507/caso4_fallos/fake_blender_parcial_fallo.py` y `fake_blender_bloqueo_y_ruido.py` son fixtures generados dinámicamente en tiempo de ejecución por `verificar_v507_eb_t_0005.py`, no archivos fuente permanentes).*
+  - **Modificaciones (`V5.0.6` → `V5.0.7`, todas dentro de rutas declaradas en `EN_CURSO`):**
+    1. `motor_v5/__init__.py` (`5.0.6` → `5.0.7`).
+    2. `motor_v5/entorno.py` (registra `motor_v5/progreso.py` explícitamente en `_CORE_MOTOR_FILES`).
+    3. `motor_v5/ejecutor_render.py` (emite telemetría atómica no bloqueante `wprog_<sid>_<mode>_<run_hex>.json` por etapa real y por cada fotograma escrito vía `bpy.app.handlers.render_write` en `preview`/`final` y `write_still` en `storyboard`/`animatic`; usa conjuntos disjuntos `reused_set`/`rendered_set` eliminando cualquier posibilidad de doble conteo; añade `_get_rss_mb_optional()` sin inventar `0.0`).
+    4. `motor_v5/ensamblador_episodio.py` (añade callback opcional `progress_cb` por paso real de ensamblado sin alterar filtros FFmpeg, duración ni imagen).
+    5. `motor_v5/reporte_produccion.py` (añade campo opcional `progreso_local` enlazando snapshot, historial JSONL y pico de memoria).
+    6. `motor_v5/director_automatico.py` (integra `MonitorProgreso` de principio a fin; reemplaza `subprocess.run(..., capture_output=True)` por `subprocess.Popen` con `stdout`/`stderr` redirigidos a archivos en disco — cero pipes bloqueables en Windows — y sondeo no bloqueante cada `0.25 s` de `wprog_*.json` y del PID de Blender; conserva diagnósticos y último progreso en todos los fallos y excepciones; fija `100.0%` únicamente cuando `report["ok"] is True`).
+    7. `coordinacion/REPORTE_DESARROLLO.md` (`EN_CURSO` y `ENTREGADA` de `EB-T-0005/r02/e01`).
+  - **Bajas:** ninguna (`0` archivos eliminados).
+  - **Rutas liberadas:** **100% liberadas** (`0` bloqueos activos, `0` rutas en curso).
+  - **Exclusiones preservadas intactas:** personajes, escenarios, modelos, vestuario, props, recursos creativos, audio/voces, canon, `guiones/`, `producciones/`, `_backups/`, evidencias previas (`EB-T-0002` a `EB-T-0004`), registros de Codex y `.git/`.
+- **Huellas SHA-256 (`V5.0.6` sobre `a7028a22` → final `V5.0.7`):**
+  - `motor_v5/__init__.py`: `713AD455A2CF78220E23CAA0D9032B8C0BC00B5CA4D18B92524CDE835535F5D3` → `B92ADD66277913A9EA3DF25B256578C64698372A554110ECD2E8487E2BFB0AC7`
+  - `motor_v5/progreso.py` *(alta)*: `B6FD22E9F39C0FA18E23DE961F9C8558B80EEF74B37A20B51E97E3B226D9965D`
+  - `motor_v5/entorno.py`: `CE2D2E10E3700E521BC7958A6401C0E94D8B5DC1043F3D1C1F1D78AEBC6BB2C3` → `B4FEC994D6BE78A42FD646BF0C80F467DD7F3FC5E91C2FB01C79122B7BBF2076`
+  - `motor_v5/ejecutor_render.py`: `055804006598F7CCA93BF87E812EFA1B5BFE9FCEFC6CD03CA185DDBAA8318A4E` → `E332C15DA79DE9DD388586BC06E648D968F3F295C2996363220423FEC9BFF2AF`
+  - `motor_v5/ensamblador_episodio.py`: `70B16C099CDCE12DF2F8E074D0A9F2C00F168045D26E62ED6C39E55AF1766EF` → `806F1A4D298F67017778FF69502947FDE484764FEC0695F074AB8CD44102E93A`
+  - `motor_v5/reporte_produccion.py`: `AEF18AB37DF91DCE6B06C873F1C20A7360BCE3FE5D16DF2EE109431561E3EA29` → `BE115FD8031B728310A126E2307F1CEF84D81B7F19C7EAEBB1D77D573C5B5599`
+  - `motor_v5/director_automatico.py`: `8F056FF5D399D490FF33EA70F979CF92642DB7ACBC91A118F9DA138D30552B6F` → `50BA57530838DD1FB894DCF332D6CA78EB5CB91CC32CAB6B3D25B8F899396009`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de esta entrega): `17F171B3793939AD257ACD270E1DD06238B4CB1E1D8D31024E8587D1E629FB90`.
+- **Cómo observar el progreso en vivo y a posteriori (documentación operativa para Manuel y Codex):**
+  1. **En vivo en consola:** cualquier ejecución de `producir_episodio.py` imprime automáticamente en `stdout` con `flush=True` líneas `[PROGRESO] <episodio_id> | <run_id> | etapa=<etapa> | toma i/N <toma_id> | f proc/tot (+nuevos, cache) % | global=% | t=... | ETA=... | mem=<MB> (<proceso> PID <pid>) | cache_tomas=c/N` (más `[ALERTA_BLOQUEO]` o `[FALLO:<code_>]` cuando aplique).
+  2. **Registro local en disco (en vivo o posterior):** dentro de `<carpeta_episodio>/`:
+     - `progreso_produccion.json`: snapshot atómico actual con todos los contadores, detalle por toma, memoria por proceso, estado de bloqueo y diagnóstico de fallo.
+     - `logs/progreso_<run_id>.jsonl`: historial cronológico inmutable de todos los avances reales de esa ejecución (una línea JSON por evento con `secuencia` y `fecha_actualizacion_iso`/`utc`).
+     - `estado_produccion.json`: estado de ejecución enriquecido con los campos clave de progreso y enlaces a `progreso_produccion.json` y `logs/progreso_<run_id>.jsonl`.
+  3. **Consulta rápida de solo lectura desde otra terminal (sin iniciar ni modificar producción):**
+     - Con Python embebido o estándar: `python motor_v5/progreso.py <carpeta_episodio> [--watch] [--interval 1.0] [--json]`
+     - Con Python estándar en la raíz: `python -m motor_v5.progreso <carpeta_episodio> [--watch]`
+- **Resultados verificados sobre `V5.0.7` (`verificar_v507_eb_t_0005.py` → `verificacion_v507/resumen_verificacion_eb_t_0005.json`, `GLOBAL_OK = true`):**
+  1. **Caso 1 — Ejecución limpia + observador externo en vivo + control `V5.0.6` (`run_20261230_171641_849e0ec6`, `47.815 s`):**
+     - **Avances reales con Blender activo y timestamps externos (`C1`):** en `P01_TOMA_LARGA` (`127` frames), el observador externo capturó **`71` snapshots distintos con `blender_vivo_externo = true`** (PID `4948`, fotogramas crecientes `1, 2, 4, 6, 8, ..., 126`, timestamps externos de `17:16:56.141-06:00` en adelante) y **`20` líneas `[PROGRESO]` en vivo en consola** antes de terminar `P01`.
+     - **Tiempos, ETA, memoria y reserva de 100% (`C2`):** `eta_disponible = false` / `tiempo_restante_estimado_s = null` en los primeros 5 eventos antes del primer frame nuevo (sin inventar cifras); `eta_disponible = true` con ETA real durante `render_blender`; memoria reportada con `unidad = "MB"`, `worker_blender` (`1264.7 → 1282.8 MB`, PID `4948`) y `python_orquestador` (`27.4 MB`); máximo `porcentaje_global` en los `119` eventos previos a `completado` = **`99.0%`**, llegando a **`100.0%`** exclusivamente en `evento = "completado"` tras validar QC y reporte (`ok = true`).
+     - **Trabajo nuevo vs caché y control de imagen/duración (`C3`):** `0` reutilizados, `179/179` nuevos (`0` doble conteo); `motor_v5/progreso.py` consultó con éxito (`rc = 0`); comparación RGB cuadro a cuadro y duración frente al control intacto `V5.0.6` (`control_v506_preview.mp4`, `165` frames, `5.5 s`, `540×960`, `0` audio): **`165/165` cuadros RGB exactos (`max_mad = 0.0`) e idéntico SHA-256 de video (`fbc721ae049684849eee2616d97b713ed9bc82c921091e87a98f5124d3dd5fbe`)**!
+  2. **Caso 2 — Corte en vivo durante `P01_TOMA_LARGA` + reanudación `--resume` (`run_20261230_171735_bdd5c1be`):**
+     - Corte vía `JobObject` de Windows a las `17:17:35.712-06:00` al alcanzar `21` fotogramas nuevos en `P01_TOMA_LARGA` (PID `25216`): en disco quedó conservado `estado = "in_progress"`, `toma_fotogramas_procesados = 21`, `porcentaje_global = 11.1%` (`< 100%`).
+     - Al reanudar con `--resume`: `P01_TOMA_LARGA` distinguió **`21` reutilizados + `106` nuevos = `127/127`** y `P02_TOMA_CORTA` **`0` reutilizados + `52` nuevos = `52/52`** (**cero doble conteo**); `max_pct_antes_completado = 99.0%`; salida reanudada empató **`165/165` cuadros RGB exactos (`max_mad = 0.0`)** y `5.5 s` contra el control limpio `V5.0.7`.
+  3. **Caso 3 — Aciertos completos de caché (`--resume`, `run_20261230_171807_6a06e2bf`):**
+     - `tomas_reutilizadas_cache = 2/2`, `tomas_renderizadas_nuevas = 0`, `frames_nuevos = 0`, `frames_reutilizados = 179/179` (**cero doble conteo**), `eta_disponible = false` / `null` durante los aciertos de caché (sin inventar ETA), `max_pct_antes_completado = 99.0%`, `100.0%` solo al validar salida final (`165/165` RGB exactos).
+  4. **Caso 4 — Fallos controlados, alerta de bloqueo, salida masiva sin deadlock y rechazo de clip obsoleto:**
+     - **4a (fallo parcial Blender exit 1 sin reporte, `run_20261230_171810_7599ffb7`):** conserva `toma_fotogramas_procesados = 25/127`, `porcentaje_toma = 19.7%`, `porcentaje_global = 13.3%`, `estado = "failed"`, `ok = false`, `eta_disponible = false`, `error_code = "MISSING_OR_STALE_SHOT_REPORT"`, `attempt_id`, `fecha_fallo_iso`, `log_toma` y reporte inmutable por intento sin crear MP4.
+     - **4b (bloqueo por inactividad + >1.16 MB stdout/stderr sin deadlock):** con `EL_BRIAN_STALL_WARN_S=1.2` y `1,161,234` bytes emitidos por el worker, terminó en `3.035 s` sin bloqueo alguno, capturó el log íntegro, registró `evento = "alerta_bloqueo"` en JSONL y `[ALERTA_BLOQUEO]` en consola, y conservó `estado = "failed"` con `porcentaje_global = 1.6%` y `3` fotogramas.
+     - **4c (`--assemble-only` con guion modificado en `P02`):** rechazó `P02_TOMA_CORTA` con `STALE_OR_INVALID_CLIPS_FOR_ASSEMBLY` / `STALE_SHOT_CLIP`, MP4 destino **no creado**, `estado = "failed"`, `porcentaje_global = 25.0%` (`< 100%`) y diagnóstico completo conservado.
+- **Regresión conjunta completa sobre `V5.0.7` (todas `EXIT 0` / `GLOBAL_OK = true`, en salidas aisladas `regresion_v507/`):**
+  1. `EB-T-0003 e03` (`regresion_v507/eb_t_0003_e03/resumen_verificacion_eb_t_0003_e03.json`): **`GLOBAL_OK = true`** (selectividad `R`, `T`, matriz 7 módulos, end-to-end `fx_comedia.py` y `fx_narrativos.py` con rechazo `STALE_SHOT_CLIP` y reanudación `90/90`).
+  2. `EB-T-0003 e02` (`regresion_v507/eb_t_0003_e02/resumen_verificacion_eb_t_0003_e02.json`): **`GLOBAL_OK = true`** (bloqueo Windows `30/30`, reintento `30/30`, `FRAME_DIR_PURGE_FAILED`, selectividad `build_lineup`/`build_nuevos_5`/`rig_vivo`).
+  3. `EB-T-0004 e02` (`regresion_v507/eb_t_0004_e02/resumen_verificacion_eb_t_0004_e02.json`): **`GLOBAL_OK = true`** (`MISSING_CLIP_CHECKSUM`, `INVALID_CLIP_CHECKSUM`, `CLIP_CHECKSUM_MISMATCH`, recuperación `--resume` `60/60`, control vigente `60/60`).
+  4. `EB-T-0004 e01` (`regresion_v507/eb_t_0004_e01/resumen_verificacion_eb_t_0004.json`): **`GLOBAL_OK = true`** (`C1-a..d` `60/60`, `C2-a/b` exit 1 y exit 0 silencioso `MISSING_OR_STALE_SHOT_REPORT`).
+  5. Compilador (`guiones/*.json`): `EP_PRUEBA_R_REFRESCO.json` (`5` tomas) y `EP_PRUEBA_T_EPISODIO_LARGO.json` (`22` tomas) compilan `ok = true`.
+- **Evidencia entregada (`EB-T-0005/r02/e01`, rutas relativas y SHA-256):**
+  - `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/guion_eb_t_0005.json` — `301396B1C3C25D78201285A5506E1EF642AF81A20805B50CA42CDBAD498A48EF`
+  - `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/capturar_control_v506.py` — `97321EA821FE0CC4BE115D0EB6EBA32CAAF5C5AA1BF47B2AC005E43AD26C527E`
+  - `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/control_v506/resumen_control_v506.json` — `591371FE3EBC6FE0D772EA483153868C43CF597AFB9DE457D6430F50A5833FF9`
+  - `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/verificar_v507_eb_t_0005.py` — `382599B9FD9816156FC6A0CB0B1555021C9F3F2BEDA1A266DAF24A0B8A563C8C`
+  - `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/verificacion_v507/resumen_verificacion_eb_t_0005.json` — `48DA262FB089186ABF0E0ECC874E121C79000D6A2B8C6E34A21609BD978D4DD1`
+  - `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/regresion_v507/eb_t_0003_e03/resumen_verificacion_eb_t_0003_e03.json` — `B39549E30326033AD49C59690231120F6B9B4F9B241509EFC2FF707D7125C763`
+  - `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/regresion_v507/eb_t_0003_e02/resumen_verificacion_eb_t_0003_e02.json` — `C1AD0FD94A927F9B77FB4D5D3556DAB360164154BD1C5231C38405B626A57A2E`
+  - `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/regresion_v507/eb_t_0004_e02/resumen_verificacion_eb_t_0004_e02.json` — `E2DCB062CEEC69D9B0384DB1735E15A3F1D0C0FA5C56F7516104A9C6E5EA9B4D`
+  - `coordinacion/evidencias/EB-T-0005/r02/e01/antigravity/regresion_v507/eb_t_0004_e01/resumen_verificacion_eb_t_0004.json` — `8883DC192B23D8BE968BD3608EF52644D34A86E01F4A078CEBED8917F2CBAAD2`
+- **Resultado por criterio (`EB-T-0005/r02/e01`, propuesto para auditoría de Codex):**
+  - **`C1`:** **CUMPLIDO (propuesto)** — consola en vivo y registro local consultable (`progreso_produccion.json`, `logs/progreso_<run_id>.jsonl`, `estado_produccion.json`, CLI `motor_v5/progreso.py`) con `71` avances distintos registrados externamente con Blender activo y marcas de tiempo externas antes de concluir `P01_TOMA_LARGA`, distinguiendo trabajo nuevo y reutilizado.
+  - **`C2`:** **CUMPLIDO (propuesto)** — tiempo transcurrido real, ETA solo cuando existen fotogramas nuevos medidos (`null`/`N/D` sin inventar cifras al inicio o en caché pura), memoria en `MB` con proceso y PID identificados (`python_orquestador` y `blender_worker`), alerta de bloqueo por inactividad, conservación completa de avance y diagnóstico ante fallos y `100.0%` global reservado exclusivamente a la salida terminada y validada (`max = 99.0%` previo).
+  - **`C3`:** **CUMPLIDO (propuesto)** — ejecución limpia, reanudación tras corte en vivo (`21` reutilizados + `106` nuevos = `127/127`) y aciertos completos de caché (`2/2` tomas, `0` nuevos, `179` reutilizados) sin doble conteo; cero bloqueo ante `>1.16 MB` de salida de Blender; imagen y duración idénticas (`165/165` RGB exactos, `5.5 s`, mismo SHA-256 `fbc721ae...`) contra el control intacto `V5.0.6`; regresión completa de `EB-T-0003` y `EB-T-0004` (`4/4` suites `GLOBAL_OK = true`).
+- **Pruebas omitidas y limitaciones:** Las pruebas aisladas con Blender se ejecutaron en `--preview` (`540×960 @ 30fps`) sobre un episodio sintético pequeño de `2` tomas (`5.5 s`), sin producir episodios completos ni ejecutar `--final`. En el primer cuadro de una toma en frío, la ETA inicial incluye la compilación inicial de shaders EEVEE Next y converge rápidamente al ritmo real en los siguientes fotogramas.
+- **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Entrega **`EB-T-0005/r02/e01`** (`V5.0.7`) completada y todas las rutas y reserva liberadas. Siguiente acción: auditoría independiente de **Codex** e integración en Git si aprueba (ninguna entrega fue cerrada por Antigravity) · Destinatario: **Codex**.
+
+
+
+---
+
+## 2026-12-30T17:32:00-06:00 · AG-7b2f4e19-8a53-4c16-b90e-6d31f8a2c405 · Antigravity (sesión `bd666e0e-a87b-4215-8141-2d6b63e448d9`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0005/r02/e02 · EN_CURSO
+
+- **Base, entorno y versión prevista:** Base **`V5.0.7`** local sobre `main`, **`HEAD = a7028a22ffe0629dbafe157eda609230cadf4c7d`** (versión resultante prevista **`V5.0.8`**). Protocolo `1.2` vigente (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+- **Dependencias, auditoría y autorización:** `EB-D-0005` (`APROBADA`), `EB-T-0001` a `EB-T-0004` **`CERRADAS`**, reapertura **`EB-A-0010`** sobre `EB-T-0005/r02/e01` (`2026-12-30T17:28:59.4594895-06:00`).
+- **Estimación de tiempo:** `15–25 min` (reproducción sobre `V5.0.7`: `3–5 min`; corrección de estado en fallo de compilación y visibilidad de `attempt_id`/`N/D` en `V5.0.8`: `5–7 min`; verificación de los 6 escenarios de compilación, controles `C1`–`C3` con Blender real y regresión conjunta de `EB-T-0003`/`EB-T-0004`: `7–13 min`).
+- **Rutas reservadas y declaradas para escritura (`EB-T-0005/r02/e02`):**
+  - Reserva exclusiva activa: `coordinacion/ANTIGRAVITY.lock` (UUID `bd666e0e-a87b-4215-8141-2d6b63e448d9`, timestamp `2026-12-30T17:31:15.5725535-06:00`, cero bloqueos activos de Codex).
+  - Rutas declaradas:
+    - `coordinacion/REPORTE_DESARROLLO.md`
+    - `motor_v5/__init__.py`
+    - `motor_v5/progreso.py`
+    - `motor_v5/director_automatico.py`
+    - `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/` *(carpeta nueva aislada de evidencia)*
+  - **Exclusiones preservadas intactas:** evidencias `EB-T-0005/r02/e01` de Antigravity y Codex, módulos no afectados (`entorno.py`, `ejecutor_render.py`, `ensamblador_episodio.py`, `reporte_produccion.py`), originales, modelos, audio/voces, canon, producciones, registros de Codex y `.git/`. Sin commits ni push; sin `--clean-temp` ni `--confirm-canon`.
+- **Huellas SHA-256 base (`V5.0.7`, verificadas tras reservar):**
+  - `coordinacion/ESTADO_PROYECTO.md` (solo lectura): `82166EFCB5B76BFBE9B003F39FA6FAE013AF7111CC0D5582EAD77A0882993552`
+  - `coordinacion/ENCARGOS_TECNICOS.md` (solo lectura): `DAFF136C4B9D013A2B0C7D7791DBC23B7E0D7F80054B0B891A5E7340157F3D43`
+  - `coordinacion/AUDITORIA.md` (solo lectura): `6326FAF3EE7CAB26A9F3175699B3C20F3E9569CF976AB36C43C65E338F04F132`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de este asiento): `A3992C4A3ACE16C2445FA9F5DA61C01D77E22D2DFBE79DEA90AAB2D29840E7FE`
+  - `motor_v5/__init__.py`: `B92ADD66277913A9EA3DF25B256578C64698372A554110ECD2E8487E2BFB0AC7`
+  - `motor_v5/progreso.py`: `B6FD22E9F39C0FA18E23DE961F9C8558B80EEF74B37A20B51E97E3B226D9965D`
+  - `motor_v5/director_automatico.py`: `50BA57530838DD1FB894DCF332D6CA78EB5CB91CC32CAB6B3D25B8F899396009`
+- **Hallazgos de `EB-A-0010` a reproducir y corregir:**
+  1. **`C2` (fallo de compilación/validación):** `director_automatico.py` retorna antes de crear `MonitorProgreso` cuando `compilar_guion()` falla, dejando `progreso_produccion.json` y `estado_produccion.json` mostrando el `100%` y `ok=true` de una corrida anterior (o inexistentes si no había corrida previa) y haciendo que `progreso.py --watch` regrese `0`. Se corregirá para publicar el fallo actual con episodio identificable (`run_id`, `hora`, `error_code`, `causa`, `porcentaje_global = 0.0`, `estado = "failed"`, `logs/progreso_<run_id>.jsonl` y `logs/reporte_<run_id>.json`), conservando intacto el historial anterior.
+  2. **`C1` (visibilidad de `attempt_id`):** `_emitir_consola` y `_imprimir_consulta` en `motor_v5/progreso.py` omitían mostrar `attempt_id` explícitamente y mostraban `None` crudo cuando no había datos. Se mostrará `attempt=<attempt_id|N/D>` en consola y `Intento: <attempt_id|N/D>` (más `N/D` legible en campos no disponibles) en la consulta CLI, limpiando `attempt_id` al salir del intento de toma hacia etapas globales.
+- **Siguiente acción · destinatario:** Reproducir ambos hallazgos sobre `V5.0.7` en `reproduccion_v507/`, implementar `V5.0.8` y ejecutar verificación completa + regresión conjunta · Antigravity (misma sesión).
+
+
+
+---
+
+## 2026-12-30T17:44:30-06:00 · AG-c5e19a84-4d02-4f38-9b71-3e2a7d6f8b14 · Antigravity (sesión `bd666e0e-a87b-4215-8141-2d6b63e448d9`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0005/r02/e02 · ENTREGADA
+
+- **Base, entorno y versión resultante:**
+  - **Versión base → resultante:** `V5.0.7` → **`V5.0.8`** (`motor_v5/__init__.py`: `__version__ = "5.0.8"`).
+  - **Protocolo vigente:** `Protocolo 1.2` (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+  - **Estado Git (solo lectura):** rama `main`, `HEAD = a7028a22ffe0629dbafe157eda609230cadf4c7d`, índice vacío (`git diff --cached` vacío). No se ejecutaron `git add`, `git commit`, `git push`, `git pull` ni cambio de rama.
+  - **Entorno verificado:** Windows PowerShell 5.1, Blender `5.3.1` (`BLENDER_EEVEE_NEXT`), FFmpeg/ffprobe, Python embebido (`-B -u`).
+- **Dependencias, auditoría y decisión aplicable:** `EB-D-0005` (`APROBADA`), `EB-T-0001` a `EB-T-0004` **`CERRADAS`**, reapertura **`EB-A-0010`** sobre `EB-T-0005/r02/e01`.
+- **Altas, modificaciones, bajas y liberación de rutas (para segunda auditoría e integración Git de Codex):**
+  - **Reserva exclusiva liberada:** `coordinacion/ANTIGRAVITY.lock` (`bd666e0e-a87b-4215-8141-2d6b63e448d9`) se archiva en `coordinacion/ANTIGRAVITY.lock.bd666e0e-a87b-4215-8141-2d6b63e448d9.fin`.
+  - **Modificaciones en `EB-T-0005/r02/e02` (`V5.0.7` → `V5.0.8`, todas dentro de rutas declaradas en `EN_CURSO`):**
+    1. `motor_v5/__init__.py` (`5.0.7` → `5.0.8`).
+    2. `motor_v5/director_automatico.py` (en fallo de `compilar_guion()`, cuando `episodio_id` es identificable en el guion, prepara la carpeta sin tocar caché ni historiales previos, extrae `error_code`, resumen de causa y `toma_fallida` normalizando prefijo `$.tomas[i]`, instancia `MonitorProgreso` y publica `marcar_fallo(etapa_fallo="compilacion_y_validacion", ...)` dejando `progreso_produccion.json` y `estado_produccion.json` en `estado="failed"`, `ok=false`, `porcentaje_global=0.0` con el `run_id` actual, escribiendo nuevos `logs/progreso_<run_id>.jsonl` y `logs/reporte_<run_id>.json` inmutables y preservando íntegro todo el historial anterior).
+    3. `motor_v5/progreso.py` (muestra explícitamente `attempt=<attempt_id|N/D>` en cada línea `[PROGRESO]` de `_emitir_consola()` e `Intento: <attempt_id|N/D>` en `_imprimir_consulta()`, añadiendo `attempt_id` a la clave de deduplicación de consola; limpia `attempt_actual_id = None` al transicionar fuera de un intento de toma hacia etapas globales `planificacion`, `validacion_ensamblado`, `ensamblado_video`, `control_calidad`, `completado` o `compilacion_y_validacion`; formatea valores ausentes como `N/D` vía `_fmt_val()` eliminando `None` crudo en la consulta CLI).
+    4. `coordinacion/REPORTE_DESARROLLO.md` (`EN_CURSO` y `ENTREGADA` de `EB-T-0005/r02/e02`).
+  - **Altas reproducibles (`EB-T-0005/r02/e02`, versionables en Git):**
+    1. `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/reproducir_v507_eb_t_0005_e02.py`
+    2. `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/verificar_v508_eb_t_0005_e02.py`
+    - *(Nota transparente para integración Git de Codex: `verificacion_v508/caso4_fallos/sim_parcial_fallo.py` es un fixture efímero generado en tiempo de ejecución por `verificar_v508_eb_t_0005_e02.py`, no código fuente permanente. Los 7 módulos acumulados de `EB-T-0005/r02` en `motor_v5/` — `__init__.py`, `progreso.py`, `entorno.py`, `ejecutor_render.py`, `ensamblador_episodio.py`, `reporte_produccion.py`, `director_automatico.py` — quedan 100% liberados; `e01` de Antigravity y Codex permanece intacto).*
+  - **Bajas:** ninguna (`0` archivos eliminados).
+  - **Rutas liberadas:** **100% liberadas** (`0` bloqueos activos, `0` rutas en curso).
+- **Huellas SHA-256 finales sobre `V5.0.8` (base `V5.0.7` → final `V5.0.8`):**
+  - `motor_v5/__init__.py`: `B92ADD66277913A9EA3DF25B256578C64698372A554110ECD2E8487E2BFB0AC7` → `50BFD90F2A7D040DCF1A14928E40AE48FF66EE88E3633087726DB877133AF135`
+  - `motor_v5/progreso.py`: `B6FD22E9F39C0FA18E23DE961F9C8558B80EEF74B37A20B51E97E3B226D9965D` → `18E8BF81DD742C7CF9A16968A3851FB98865A0C35C5E3EB1D3D77C48793D3218`
+  - `motor_v5/director_automatico.py`: `50BA57530838DD1FB894DCF332D6CA78EB5CB91CC32CAB6B3D25B8F899396009` → `A875CA9BB47DF0789F6D440FCF8E942DD98451B283203EE667F5C8DB59A67ABC`
+  - `motor_v5/entorno.py` *(sin cambios desde V5.0.7)*: `B4FEC994D6BE78A42FD646BF0C80F467DD7F3FC5E91C2FB01C79122B7BBF2076`
+  - `motor_v5/ejecutor_render.py` *(sin cambios desde V5.0.7)*: `E332C15DA79DE9DD388586BC06E648D968F3F295C2996363220423FEC9BFF2AF`
+  - `motor_v5/ensamblador_episodio.py` *(sin cambios desde V5.0.7)*: `806F1A4D298F67017778FF69502947FDE484764FEC0695F074AB8CD44102E93A`
+  - `motor_v5/reporte_produccion.py` *(sin cambios desde V5.0.7)*: `BE115FD8031B728310A126E2307F1CEF84D81B7F19C7EAEBB1D77D573C5B5599`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de esta entrega): `0D510A195990EB6E770F0BF335982F8C60240408F87D19C59660812806AB7725`.
+- **Reproducción sobre `V5.0.7` (`reproducir_v507_eb_t_0005_e02.py` → `reproduccion_v507/resumen_reproduccion_v507.json`, `todos_reproducidos = true`):**
+  - Tras éxito `run_20261230_173146_556ae122`, el fallo `INVALID_CAMERA_YAW` en `run_20261230_173149_dfe8a020` dejó `progreso_produccion.json` en `run_20261230_173146_556ae122`, `ok`, `100.0%` y `progreso.py --watch` devolvió `rc = 0`. Consola y consulta carecían de `attempt=` / `Intento:`.
+- **Resultados verificados sobre `V5.0.8` (`verificar_v508_eb_t_0005_e02.py` → `verificacion_v508/resumen_verificacion_eb_t_0005_e02.json`, `GLOBAL_OK = true`):**
+  1. **Caso A — Fallo de compilación SIN ejecución anterior (`run_20261230_173617_15aa079c`):** `cli_rc = 1`, `watch_rc = 2`, `progreso_produccion.json` / `estado_produccion.json` / reporte / `logs/progreso_<run_id>.jsonl` / `logs/reporte_<run_id>.json` creados y concordantes en `run_id`, `estado = "failed"`, `porcentaje_global = 0.0%`, `error_code = "INVALID_CAMERA_YAW"`, `toma_fallida = "P01_TOMA_LARGA"`, `attempt=N/D` en consola, `Intento: N/D` y cero `"None"` en `--watch`.
+  2. **Caso B — Fallo de compilación DESPUÉS de ejecución exitosa (`run_ok` → `run_fail`):** `cli_rc = 1`, `watch_rc = 2`, MP4 no creado, `progreso_produccion.json` y `estado_produccion.json` actualizados al `run_fail` actual (`estado = "failed"`, `porcentaje_global = 0.0%`, `INVALID_CAMERA_YAW`), mientras `logs/progreso_<run_ok>.jsonl` y `logs/reporte_<run_ok>.json` anteriores permanecen **100% intactos** (comprobado por SHA-256).
+  3. **Caso C — Recuperación posterior con guion válido (`run_rec`):** `cli_rc = 0`, `watch_rc = 0`, `estado = "ok"`, `porcentaje_global = 100.0%`, `Intento: N/D`, los `3` historiales JSONL y `3` reportes inmutables preservados en `logs/`, y video recuperado **`165/165` cuadros RGB exactos (`max_mad = 0.0`)** frente al control `V5.0.6`.
+  4. **Caso 1 — Ejecución limpia `V5.0.8` + observador externo + `attempt_id` en vivo + control `V5.0.6`:** `70` avances externos con Blender vivo en `P01_TOMA_LARGA`, líneas `[PROGRESO]` con `attempt=<run_id>_P01_TOMA_LARGA` y `attempt=<run_id>_P02_TOMA_CORTA` durante render y `attempt=N/D` en etapas globales; consulta `motor_v5/progreso.py` ejecutada **en vivo durante `P01_TOMA_LARGA`** devolvió `Intento: <run_id>_P01_TOMA_LARGA` + memoria `MB` con PID de Blender; al cierre `--watch` devolvió `rc = 0` con `Intento: N/D` y cero `"None"`; salida idéntica **`165/165` RGB exactos (`max_mad = 0.0`, mismo SHA-256 `fbc721ae...`)** frente al control `V5.0.6`.
+  5. **Caso 2 — Corte en vivo + `--resume`:** `P01_TOMA_LARGA` contabilizó `22` reutilizados + `105` nuevos = `127/127` (`0` doble conteo, `165/165` RGB exactos).
+  6. **Caso 3 — Aciertos completos de caché (`--resume`):** `2/2` líneas `etapa=cache_toma` con `attempt=N/D`, `0` nuevos, `179/179` reutilizados, sin ETA inventada, `165/165` RGB exactos.
+  7. **Caso 4 — Fallo parcial + bloqueo + `>1 MB` sin deadlock:** `attempt=run_20261230_173753_2e685a89_P01_TOMA_LARGA` visible tanto en consola como en `progreso.py --watch` (`Intento:` y `intento=`, `watch_rc = 2`), `25` cuadros conservados (`< 100%`), `1,059,858` bytes capturados sin bloqueo y `alerta_bloqueo` registrada.
+- **Regresión conjunta completa sobre `V5.0.8` (todas `EXIT 0` / `GLOBAL_OK = true`, en salidas aisladas `regresion_v508/`):**
+  1. `EB-T-0003 e03` (`regresion_v508/eb_t_0003_e03/resumen_verificacion_eb_t_0003_e03.json`): **`GLOBAL_OK = true`**
+  2. `EB-T-0003 e02` (`regresion_v508/eb_t_0003_e02/resumen_verificacion_eb_t_0003_e02.json`): **`GLOBAL_OK = true`**
+  3. `EB-T-0004 e02` (`regresion_v508/eb_t_0004_e02/resumen_verificacion_eb_t_0004_e02.json`): **`GLOBAL_OK = true`**
+  4. `EB-T-0004 e01` (`regresion_v508/eb_t_0004_e01/resumen_verificacion_eb_t_0004.json`): **`GLOBAL_OK = true`**
+  5. Compilador (`guiones/*.json`): `EP_PRUEBA_R_REFRESCO.json` (`5` tomas) y `EP_PRUEBA_T_EPISODIO_LARGO.json` (`22` tomas) compilan `ok = true`.
+- **Evidencia entregada (`EB-T-0005/r02/e02`, rutas relativas y SHA-256):**
+  - `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/reproducir_v507_eb_t_0005_e02.py` — `17036999C443D87A201927B13B8E43F4F267FF41A528389DCE81C44D5E18F8EA`
+  - `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/reproduccion_v507/resumen_reproduccion_v507.json` — `4302531DA78E6DB9AEEBC2975D108179846BFD82B54ECDCFF2A5223F42A08449`
+  - `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/verificar_v508_eb_t_0005_e02.py` — `4B152F5B35566D2B5D562AA70AE3ED0D1BE1774D20ACD30B4B9D116BD04BBA22`
+  - `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/verificacion_v508/resumen_verificacion_eb_t_0005_e02.json` — `A113B316594A98EB43A02D05DC90F98B46DC0402AE40257BD7E546899BCBE0C0`
+  - `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/regresion_v508/eb_t_0003_e03/resumen_verificacion_eb_t_0003_e03.json` — `8D20C2CE29020816C7653AB1E7E04714757FF59A4CD66A97495EAB0F27F1F961`
+  - `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/regresion_v508/eb_t_0003_e02/resumen_verificacion_eb_t_0003_e02.json` — `E7C1985A83B9EE972100E0B07D6FD1DC4BAF9C82388F8B045A1CDC0225D788F7`
+  - `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/regresion_v508/eb_t_0004_e02/resumen_verificacion_eb_t_0004_e02.json` — `0807B1260721DB61813FB56A992A5F2A651F962A7C114876FBCD5246CFCF0E71`
+  - `coordinacion/evidencias/EB-T-0005/r02/e02/antigravity/regresion_v508/eb_t_0004_e01/resumen_verificacion_eb_t_0004.json` — `132FA5859628CA95E8F39AA7738B020D95528D943CB71807054B0632C161418C`
+- **Resultado por criterio (`EB-T-0005/r02/e02`, propuesto para segunda auditoría de Codex):**
+  - **`C1`:** **CUMPLIDO (propuesto)** — resuelto el hallazgo de `EB-A-0010`: consola (`attempt=<id|N/D>`) y consulta CLI (`Intento: <id|N/D>` y `N/D` en campos no disponibles) muestran el `attempt_id` exacto durante el intento de toma y `N/D` fuera de intento; `70` avances externos con Blender vivo.
+  - **`C2`:** **CUMPLIDO (propuesto)** — resuelto el hallazgo de `EB-A-0010`: todo fallo de compilación con episodio identificable publica el fallo actual (`run_id`, hora, causa, `toma_fallida`, `0.0%`, `failed`), crea historial/reporte nuevos conservando intacto el historial previo, evita falso `100%` y hace que `progreso.py --watch` regrese `rc = 2`.
+  - **`C3`:** **CUMPLIDO (propuesto)** — ejecución limpia, corte + `--resume`, caché completa, recuperación posterior válida, `165/165` RGB exactos frente al control `V5.0.6` y `4/4` suites de regresión de `EB-T-0003`/`EB-T-0004` + compilador en verde sobre `V5.0.8`.
+- **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Entrega **`EB-T-0005/r02/e02`** (`V5.0.8`) completada y todas las rutas y reserva liberadas. Siguiente acción: segunda auditoría independiente de **Codex** e integración en Git si aprueba (ninguna entrega fue cerrada por Antigravity) · Destinatario: **Codex**.
+
+
+
+---
+
+## 2026-12-30T17:58:00-06:00 · AG-2d8a6c51-9f14-4e72-b638-1a4c5e9d7f02 · Antigravity (sesión `74faf8dd-aea1-470b-9b05-71b405106c17`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0005/r02/e03 · EN_CURSO
+
+- **Base, entorno y versión prevista:** Base **`V5.0.8`** local sobre `main`, **`HEAD = a7028a22ffe0629dbafe157eda609230cadf4c7d`** (versión resultante prevista **`V5.0.9`**). Protocolo `1.2` vigente (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+- **Dependencias, auditoría y autorización:** `EB-D-0005` (`APROBADA`), `EB-T-0001` a `EB-T-0004` **`CERRADAS`**, reapertura **`EB-A-0011`** sobre `EB-T-0005/r02/e02` (`2026-12-30T17:54:07.7228077-06:00`).
+- **Estimación inicial de tiempo:** `15–25 min` (reproducción sobre `V5.0.8`: `3–4 min`; blindaje general de excepciones en compilación/validación/planificación temprana + validaciones estructuradas seguras en `V5.0.9`: `4–6 min`; prueba obligatoria de falso éxito + controles `C1`–`C3` con Blender real + regresión conjunta `EB-T-0003`/`EB-T-0004`: `8–15 min`).
+- **Rutas reservadas y declaradas para escritura (`EB-T-0005/r02/e03`):**
+  - Reserva exclusiva activa: `coordinacion/ANTIGRAVITY.lock` (UUID `74faf8dd-aea1-470b-9b05-71b405106c17`, timestamp `2026-12-30T17:57:01.2065430-06:00`, cero bloqueos activos de Codex).
+  - Rutas declaradas:
+    - `coordinacion/REPORTE_DESARROLLO.md`
+    - `motor_v5/__init__.py`
+    - `motor_v5/compilador_guion.py`
+    - `motor_v5/director_automatico.py`
+    - `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/` *(carpeta nueva aislada de evidencia)*
+  - **Exclusiones preservadas intactas:** evidencias `e01` y `e02` de Antigravity y Codex, módulos no afectados (`progreso.py`, `entorno.py`, `ejecutor_render.py`, `ensamblador_episodio.py`, `reporte_produccion.py`), originales, modelos, audio/voces, canon, producciones, registros de Codex y `.git/`. Sin commits ni push; sin `--clean-temp` ni `--confirm-canon`.
+- **Huellas SHA-256 base (`V5.0.8`, verificadas tras reservar):**
+  - `coordinacion/ESTADO_PROYECTO.md` (solo lectura): `D1128509027DCDB110175148C2EE9981D2200D56A4AA857A2544295F80E4C14B`
+  - `coordinacion/ENCARGOS_TECNICOS.md` (solo lectura): `AFAE2737EAE0A1F468AF9A6BF417C8DB53AA67B9438CF0C917A2724A8C7DD992`
+  - `coordinacion/AUDITORIA.md` (solo lectura): `DF2795107F6CDEA50F18E50409A63042E96C81425326DD5CF3E81A6D77BEA368`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de este asiento): `49DDE7F73D26313AC8CC62BE2957E7F5F8E2B77D4CF335F13D5ACF09833AB789`
+  - `motor_v5/__init__.py`: `50BFD90F2A7D040DCF1A14928E40AE48FF66EE88E3633087726DB877133AF135`
+  - `motor_v5/compilador_guion.py`: `25F320C19CE09863C23B890E83D6E2864A6EC27226A82281A9F09EBFC10BFA4A`
+  - `motor_v5/director_automatico.py`: `A875CA9BB47DF0789F6D440FCF8E942DD98451B283203EE667F5C8DB59A67ABC`
+- **Hallazgo de `EB-A-0011` a reproducir y corregir de forma general:**
+  - En `V5.0.8`, cualquier excepción no capturada durante compilación/validación/planificación temprana (como `ValueError` por `float("NO_VALIDO")` en `camara.altura_offset` o `int("NO_VALIDO")` en `fps`) aborta `producir_episodio()` antes de publicar en `MonitorProgreso` o escribir reporte de fallo, dejando en disco el `100.0%` y `ok=true` del `run_id` anterior y haciendo que `progreso.py --watch` devuelva `0`.
+  - Solución en dos capas en `V5.0.9`: (1) blindaje general `try ... except Exception` alrededor de toda la compilación, duraciones externas y planificación previa al bucle principal en `director_automatico.py` delegando a un único helper `_registrar_fallo_temprano(...)` que SIEMPRE actualiza `MonitorProgreso` (`estado="failed"`, `0.0%`, nuevo `run_id`, `attempt=N/D`), guarda `logs/progreso_<run_id>.jsonl` y `logs/reporte_<run_id>.json` preservando el historial anterior, y retorna fallo estructurado; y (2) validaciones numéricas estructuradas seguras en `compilador_guion.py` (`fps`, `semilla`, `altura_offset`, `look_room`) sin conversiones `int`/`float` desnudas.
+- **Siguiente acción · destinatario:** Reproducir `altura_offset` y `fps` inválidos sobre `V5.0.8`, implementar `V5.0.9` y ejecutar la prueba obligatoria de falso éxito + controles `C1`–`C3` + regresión conjunta · Antigravity (misma sesión).
+
+
+
+---
+
+## 2026-12-30T18:13:00-06:00 · AG-9f6d2c18-5e04-4b71-a38c-7d2e6f1a9b43 · Antigravity (sesión `74faf8dd-aea1-470b-9b05-71b405106c17`, conversación `c57152d7-c894-4218-ae50-337a1d9e5f2b`) · EB-T-0005/r02/e03 · ENTREGADA
+
+- **Base, entorno y versión resultante:**
+  - **Versión base → resultante:** `V5.0.8` → **`V5.0.9`** (`motor_v5/__init__.py`: `__version__ = "5.0.9"`).
+  - **Protocolo vigente:** `Protocolo 1.2` (`SHA-256 = B380BE6E905CC9807EF6EFC27853F3CE9A462BA5C55D32DADAFCDB01276F2554`, acuse propio `AG-731335cb-97cd-413b-a60f-dd90c1ec10b9`).
+  - **Estado Git (solo lectura):** rama `main`, `HEAD = a7028a22ffe0629dbafe157eda609230cadf4c7d`, índice vacío (`git diff --cached` vacío). No se ejecutaron `git add`, `git commit`, `git push`, `git pull` ni cambio de rama.
+  - **Entorno verificado:** Windows PowerShell 5.1, Blender `5.3.1` (`BLENDER_EEVEE_NEXT`), FFmpeg/ffprobe, Python embebido (`-B -u`).
+- **Dependencias, auditoría y decisión aplicable:** `EB-D-0005` (`APROBADA`), `EB-T-0001` a `EB-T-0004` **`CERRADAS`**, reapertura **`EB-A-0011`** sobre `EB-T-0005/r02/e02`.
+- **Altas, modificaciones, bajas y liberación de rutas (para tercera auditoría e integración Git de Codex):**
+  - **Reserva exclusiva liberada:** `coordinacion/ANTIGRAVITY.lock` (`74faf8dd-aea1-470b-9b05-71b405106c17`) se archiva en `coordinacion/ANTIGRAVITY.lock.74faf8dd-aea1-470b-9b05-71b405106c17.fin`.
+  - **Modificaciones en `EB-T-0005/r02/e03` (`V5.0.8` → `V5.0.9`, todas dentro de rutas declaradas en `EN_CURSO`):**
+    1. `motor_v5/__init__.py` (`5.0.8` → `5.0.9`).
+    2. `motor_v5/director_automatico.py` (introduce el helper general `_registrar_fallo_temprano(...)` y protege con `try ... except Exception` TODAS las etapas previas al bucle principal — `duraciones_audio`, `compilacion_y_validacion` y `planificacion` — de modo que cualquier fallo o excepción inesperada con episodio identificable publica inmediatamente `estado="failed"`, `ok=false`, `porcentaje_global=0.0`, `run_id` nuevo, `attempt=N/D`, `logs/progreso_<run_id>.jsonl` y `logs/reporte_<run_id>.json` inmutable, sin heredar nunca el `100%` previo y preservando intacto todo el historial anterior; además el `except` final del bloque principal también persiste el reporte de fallo inmutable).
+    3. `motor_v5/compilador_guion.py` (elimina las conversiones `int`/`float` desnudas en `fps`, `semilla`, `camara.altura_offset` y `camara.look_room`, sustituyéndolas por validaciones numéricas estructuradas seguras `INVALID_FPS`, `INVALID_SEED`, `INVALID_CAMERA_HEIGHT_OFFSET`, `INVALID_CAMERA_LOOK_ROOM` con `path` exacto).
+    4. `coordinacion/REPORTE_DESARROLLO.md` (`EN_CURSO` y `ENTREGADA` de `EB-T-0005/r02/e03`).
+  - **Altas reproducibles (`EB-T-0005/r02/e03`, versionables en Git):**
+    1. `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/reproducir_v508_eb_t_0005_e03.py`
+    2. `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/verificar_v509_eb_t_0005_e03.py`
+    - *(Nota transparente para integración Git de Codex: `verificacion_v509/parte4_fallo_ruido/sim_fallo_ruido.py` es un fixture efímero generado en tiempo de ejecución por `verificar_v509_eb_t_0005_e03.py`, no código fuente permanente. Los 8 módulos acumulados de `EB-T-0005/r02` en `motor_v5/` — `__init__.py`, `progreso.py`, `compilador_guion.py`, `entorno.py`, `ejecutor_render.py`, `ensamblador_episodio.py`, `reporte_produccion.py`, `director_automatico.py` — quedan 100% liberados; `e01` y `e02` de Antigravity y Codex permanecen intactas).*
+  - **Bajas:** ninguna (`0` archivos eliminados).
+  - **Rutas liberadas:** **100% liberadas** (`0` bloqueos activos, `0` rutas en curso).
+- **Huellas SHA-256 finales sobre `V5.0.9` (base `V5.0.8` → final `V5.0.9`):**
+  - `motor_v5/__init__.py`: `50BFD90F2A7D040DCF1A14928E40AE48FF66EE88E3633087726DB877133AF135` → `0BE22D026737807FCDD68000F3D79DC27B3297D220E2CF0247EE35B110E1EE3C`
+  - `motor_v5/compilador_guion.py`: `25F320C19CE09863C23B890E83D6E2864A6EC27226A82281A9F09EBFC10BFA4A` → `CA1AD67764E00BBDCBD7F545F30AB6ABD0DC750B4F3AF3ADD9368F226B138838`
+  - `motor_v5/director_automatico.py`: `A875CA9BB47DF0789F6D440FCF8E942DD98451B283203EE667F5C8DB59A67ABC` → `F5B06FEE1040299D2F832C72B5957559A14F073C29FA5A07DA2F4C737BDCE848`
+  - `motor_v5/progreso.py` *(sin cambios desde V5.0.8)*: `18E8BF81DD742C7CF9A16968A3851FB98865A0C35C5E3EB1D3D77C48793D3218`
+  - `motor_v5/entorno.py` *(sin cambios desde V5.0.7)*: `B4FEC994D6BE78A42FD646BF0C80F467DD7F3FC5E91C2FB01C79122B7BBF2076`
+  - `motor_v5/ejecutor_render.py` *(sin cambios desde V5.0.7)*: `E332C15DA79DE9DD388586BC06E648D968F3F295C2996363220423FEC9BFF2AF`
+  - `motor_v5/ensamblador_episodio.py` *(sin cambios desde V5.0.7)*: `806F1A4D298F67017778FF69502947FDE484764FEC0695F074AB8CD44102E93A`
+  - `motor_v5/reporte_produccion.py` *(sin cambios desde V5.0.7)*: `BE115FD8031B728310A126E2307F1CEF84D81B7F19C7EAEBB1D77D573C5B5599`
+  - `coordinacion/REPORTE_DESARROLLO.md` (antes de esta entrega): `EE471C5F7CC6B058019BB8DB83BD98CF3787FEA7A3DD05756ED97A21474338C7`.
+- **Reproducción sobre `V5.0.8` (`reproducir_v508_eb_t_0005_e03.py` → `reproduccion_v508/resumen_reproduccion_v508.json`, `todos_reproducidos = true`):**
+  - Partiendo del éxito `run_20261230_175742_245ad987`, tanto `altura_offset="NO_VALIDO"` como `fps="NO_VALIDO"` fallaron con `cli_rc = 1`, `reporte_creado = false`, dejando `progreso_produccion.json` en `run_20261230_175742_245ad987`, `ok`, `100.0%` y `progreso.py --watch` con `rc = 0`.
+- **Resultados verificados sobre `V5.0.9` (`verificar_v509_eb_t_0005_e03.py` → `verificacion_v509/resumen_verificacion_eb_t_0005_e03.json`, `GLOBAL_OK = true`):**
+  1. **Parte 1 — Fallos de compilación SIN éxito previo (`3/3 ok = true`):**
+     - `altura_offset="NO_VALIDO"` → `cli_rc = 1`, `watch_rc = 2`, `0.0%`, `INVALID_CAMERA_HEIGHT_OFFSET`, `toma_fallida = P01_TOMA_LARGA`, `Intento: N/D`.
+     - `fps="NO_VALIDO"` → `cli_rc = 1`, `watch_rc = 2`, `0.0%`, `INVALID_FPS`, `Intento: N/D`.
+     - `angulo_yaw="NO_VALIDO"` → `cli_rc = 1`, `watch_rc = 2`, `0.0%`, `INVALID_CAMERA_YAW`, `toma_fallida = P01_TOMA_LARGA`, `Intento: N/D`.
+  2. **Parte 2 — Ejecución limpia `V5.0.9` + observador externo + consulta en vivo + control `V5.0.6` (`ok = true`):**
+     - `126` avances externos distintos con Blender vivo en `P01_TOMA_LARGA`, consulta `progreso.py` en vivo mostró `Intento: <run_id>_P01_TOMA_LARGA` y memoria `MB`, `max_pct_antes_completado = 99.0%`, `100.0%` solo al validar, y **`165/165` cuadros RGB exactos (`max_mad = 0.0`, mismo SHA-256 `fbc721ae...`)** frente al control `V5.0.6`.
+  3. **Parte 3 — Prueba obligatoria de falso éxito (`11` pasos consecutivos en el mismo `--work-dir`, `ok = true`):**
+     - `01_exito_base (100%)` → `02_altura_offset_invalido (failed 0%, INVALID_CAMERA_HEIGHT_OFFSET, watch_rc=2)` → `03_exito (100%)` → `04_fps_invalido (failed 0%, INVALID_FPS, watch_rc=2)` → `05_exito (100%)` → `06_angulo_yaw_invalido (failed 0%, INVALID_CAMERA_YAW, watch_rc=2)` → `07_exito (100%)` → `08_excepcion_runtime_compilador (failed 0%, COMPILATION_EXCEPTION_RUNTIMEERROR, watch_rc=2)` → `09_exito (100%)` → `10_excepcion_type_compilador (failed 0%, COMPILATION_EXCEPTION_TYPEERROR, watch_rc=2)` → `11_recuperacion_final (100%, watch_rc=0, 165/165 RGB exactos vs control V5.0.6)`.
+     - En **todos** los fallos, el monitor identificó el nuevo `run_id` fallido, jamás mostró el `run_id` ni el `100%` anterior, y **`22` archivos históricos (`11` JSONL + `11` reportes inmutables)** permanecieron intactos byte-a-byte (SHA-256).
+  4. **Parte 4 — Regresiones `C1`–`C3` sobre `V5.0.9` (`4/4 ok = true`):**
+     - Corte en vivo + `--resume` (`0` doble conteo, `165/165` RGB exactos), caché completa (`2/2`, `0` nuevos, `165/165` RGB exactos), fallo parcial + `alerta_bloqueo` + `>1 MB` sin deadlock con `attempt_id` visible (`watch_rc = 2`), y rechazo `--assemble-only` de clip obsoleto (`STALE_OR_INVALID_CLIPS_FOR_ASSEMBLY`, sin MP4, `watch_rc = 2`).
+- **Regresión conjunta completa sobre `V5.0.9` (todas `EXIT 0` / `GLOBAL_OK = true`, en salidas aisladas `regresion_v509/`):**
+  1. `EB-T-0003 e03` (`regresion_v509/eb_t_0003_e03/resumen_verificacion_eb_t_0003_e03.json`): **`GLOBAL_OK = true`**
+  2. `EB-T-0003 e02` (`regresion_v509/eb_t_0003_e02/resumen_verificacion_eb_t_0003_e02.json`): **`GLOBAL_OK = true`**
+  3. `EB-T-0004 e02` (`regresion_v509/eb_t_0004_e02/resumen_verificacion_eb_t_0004_e02.json`): **`GLOBAL_OK = true`**
+  4. `EB-T-0004 e01` (`regresion_v509/eb_t_0004_e01/resumen_verificacion_eb_t_0004.json`): **`GLOBAL_OK = true`**
+  5. Compilador (`guiones/*.json`): `EP_PRUEBA_R_REFRESCO.json` (`5` tomas) y `EP_PRUEBA_T_EPISODIO_LARGO.json` (`22` tomas) compilan `ok = true`.
+- **Evidencia entregada (`EB-T-0005/r02/e03`, rutas relativas y SHA-256):**
+  - `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/reproducir_v508_eb_t_0005_e03.py` — `75E20643129193155463C0363F9D4463E2AC1817BC9765F94D11A295655A46E8`
+  - `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/reproduccion_v508/resumen_reproduccion_v508.json` — `B4E604B3176DD7AC4009BAC8E95A4CDE61A9F2A41EC7F3647A0A10F31F8065EE`
+  - `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/verificar_v509_eb_t_0005_e03.py` — `E7267013881298091064D0B250CD28FFBCA4AEAD701E96A27D3DFE62D92F5E9A`
+  - `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/verificacion_v509/resumen_verificacion_eb_t_0005_e03.json` — `1E9591082EF7238682C61115AB1922C666099B2F4DD85B645247DB21EEE164DB`
+  - `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/regresion_v509/eb_t_0003_e03/resumen_verificacion_eb_t_0003_e03.json` — `AE50BE3BFDA4DF4DBF3C42391F29E097F2099621F0DE94F897503D0D80B651ED`
+  - `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/regresion_v509/eb_t_0003_e02/resumen_verificacion_eb_t_0003_e02.json` — `0AF7D156AA95E424660EB10CAED545DEF49D4DAA350815526CBFD1CEFC790E78`
+  - `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/regresion_v509/eb_t_0004_e02/resumen_verificacion_eb_t_0004_e02.json` — `C6D0F5415156CADC6BC193EBBF75DE0D937DF97D439EE1CB476783BD7A90BF6E`
+  - `coordinacion/evidencias/EB-T-0005/r02/e03/antigravity/regresion_v509/eb_t_0004_e01/resumen_verificacion_eb_t_0004.json` — `079D788C5EBDF4C6078928F8C4F2E42EE22AA164EB8BC12E91B9131461D4D1A9`
+- **Resultado por criterio (`EB-T-0005/r02/e03`, propuesto para tercera auditoría de Codex):**
+  - **`C1`:** **CUMPLIDO (propuesto)** — `126` avances externos con Blender vivo, `attempt_id` visible en vivo en consola y consulta CLI, `N/D` fuera de intento.
+  - **`C2`:** **CUMPLIDO (propuesto)** — resuelto `EB-A-0011` de forma general (excepciones tempranas en compilación/validación/planificación + validaciones numéricas estructuradas); prueba obligatoria de falso éxito (`11` pasos: `altura_offset`, `fps`, `angulo_yaw`, `RuntimeError`, `TypeError` y recuperación final) + `3/3` sin éxito previo en verde, `22` archivos históricos intactos y `0` falsos `100%`.
+  - **`C3`:** **CUMPLIDO (propuesto)** — corte + `--resume`, caché completa, fallo parcial + bloqueo + `>1 MB` sin deadlock, clip obsoleto rechazado, `165/165` RGB exactos frente al control `V5.0.6` y `4/4` suites de regresión `EB-T-0003`/`EB-T-0004` + compilador en verde sobre `V5.0.9`.
+- **Bloqueo o siguiente acción · destinatario:** Sin bloqueos. Entrega **`EB-T-0005/r02/e03`** (`V5.0.9`) completada y todas las rutas y reserva liberadas. Siguiente acción: tercera auditoría independiente de **Codex** e integración en Git si aprueba (ninguna entrega fue cerrada por Antigravity) · Destinatario: **Codex**.
